@@ -61,15 +61,22 @@ Ghostly and Camouflaged,armor,Custom Legendary Modifications Remade.esp,A1ALMOMO
 Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_GlassCannon,Glass Cannon,uncommon,Custom Legendary Modifications Remade.esp
 Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_GlowingHeart,Glowing Heart,uncommon,Custom Legendary Modifications Remade.esp
 Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Ironclad,Ironclad,uncommon,Custom Legendary Modifications Remade.esp
+Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_JunkiesPlating,Junkie's Platin',uncommon,Custom Legendary Modifications Remade.esp
+Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Streaking,Streakin',uncommon,Custom Legendary Modifications Remade.esp
 Grit,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Underdogs,Underdog's,rare,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Fiddling,Fiddlin',common,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_GheedsFortunate,Gheed's Fortunate,common,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Scavengers,Scavenger's,common,Custom Legendary Modifications Remade.esp
+Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_LightFingered,Light-Fingered,uncommon,Custom Legendary Modifications Remade.esp
+Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PartPicking,Part Pickin',uncommon,Custom Legendary Modifications Remade.esp
+Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_SnackPowered_Food,Snack-Powered (Food),uncommon,Custom Legendary Modifications Remade.esp
+Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_SnackPowered_Nuka,Snack-Powered (Nuka),uncommon,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_DevilsDue,Devil's Due,OP,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Handy,Handy,OP,Custom Legendary Modifications Remade.esp
 Handiwork,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_SilverTonguedBusinessMan,Silver-Tongued Businessman,OP,Custom Legendary Modifications Remade.esp
 Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armour_Regenerative_Slow,Regenerative (Slow),common,Custom Legendary Modifications Remade.esp
 Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armour_StimpakSelfHeal_AidPatch,Aid Patch,common,Custom Legendary Modifications Remade.esp
+Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_AdrenalineRushing,Adrenaline Rushin',uncommon,Custom Legendary Modifications Remade.esp
 Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Bloodthirsty,Bloodthirsty,uncommon,Custom Legendary Modifications Remade.esp
 Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_FieldMedics,Field Medic's,uncommon,Custom Legendary Modifications Remade.esp
 Healing,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armour_StimpakSelfHeal,Auto-Medical,uncommon,Custom Legendary Modifications Remade.esp
@@ -134,6 +141,19 @@ Nimble,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor
 Nimble,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Nimble_250,Nimble (250%),OP,Custom Legendary Modifications Remade.esp
 Nimble,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Nimble_300,Nimble (300%),OP,Custom Legendary Modifications Remade.esp
 One Punch Man's,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_OnePunchMans,One Punch Man's,OP,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Bleed,Parryin' (Bleed),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Disarm,Parryin' (Disarm),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Elements,Parryin' (Elements),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Fire,Parryin' (Fire),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Freeze,Parryin' (Freeze),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Frenzy,Parryin' (Frenzy),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Knockdown,Parryin' (Knockdown),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Poison,Parryin' (Poison),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Rad,Parryin' (Rad),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Shock,Parryin' (Shock),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Spook,Parryin' (Spook),uncommon,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Pacify,Parryin' (Pacify),OP,Custom Legendary Modifications Remade.esp
+Parrying,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Parrying_Paralyze,Parryin' (Paralyzed),OP,Custom Legendary Modifications Remade.esp
 Plating,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_BallisticProtection_25P,Ballistic Protection (Light),common,Custom Legendary Modifications Remade.esp
 Plating,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_BallisticProtection_50P,Ballistic Protection (Basic),common,Custom Legendary Modifications Remade.esp
 Plating,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Titanium,Titanium,common,Custom Legendary Modifications Remade.esp
@@ -169,6 +189,16 @@ Radiatin',armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Ar
 Refilling,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Base_10P,Refilling (25%),uncommon,Custom Legendary Modifications Remade.esp
 Refilling,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Variant_100P,Refilling (100%),OP,Custom Legendary Modifications Remade.esp
 Refilling,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Variant_50P,Refilling (50%),OP,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Adapting,Adaptin',uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_BetterPartOfValour,Better Part of Valour,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_CallingInAFavour,Callin' in a Favour,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Cloaking,Cloakin',uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_ColdShoulder,Cold Shoulder,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_InspiringDefence,Inspirin' Defence,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PainFuelled,Pain-Fuelled,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PanicButton,Panic Button,uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Snitching,Snitchin',uncommon,Custom Legendary Modifications Remade.esp
+Reflexes,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Stinking,Stinkin',uncommon,Custom Legendary Modifications Remade.esp
 Shavka's Explosive Striking,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_ExplosiveMelee_Base_Explosive,Shavka's Explosive Striking,uncommon,Custom Legendary Modifications Remade.esp
 Shavka's Explosive Striking,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_ExplosiveMelee_Variant_Cryo,Shavka's Explosive Striking (Cryo),uncommon,Custom Legendary Modifications Remade.esp
 Shavka's Explosive Striking,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_ExplosiveMelee_Variant_Fire,Shavka's Explosive Striking (Fire),uncommon,Custom Legendary Modifications Remade.esp
@@ -214,6 +244,7 @@ Surroundings,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary
 Surroundings,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_Rallying,Rallyin',uncommon,Custom Legendary Modifications Remade.esp
 Surroundings,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_ShadowDwelling,Shadow Dwellin',uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_StaticCharged,Static Charged,uncommon,Custom Legendary Modifications Remade.esp
+Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed,Barbed Wirin',uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Disarm,Untouchable (Disarm),uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Electrified,Untouchable (Shock),uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Elements,Untouchable (Elements),uncommon,Custom Legendary Modifications Remade.esp
@@ -224,6 +255,7 @@ Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Poison,Untouchable (Poison),uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Rad,Untouchable (Rad),uncommon,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Spook,Untouchable (Spook),uncommon,Custom Legendary Modifications Remade.esp
+Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed_Razor,Razor-Plated,OP,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Pacify,Untouchable (Pacify),OP,Custom Legendary Modifications Remade.esp
 Untouchable,armor,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Paralyze,Untouchable (Paralyzed),OP,Custom Legendary Modifications Remade.esp
 Alien tech,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_AlienTechd,Alien-Tech'd,OP,Custom Legendary Modifications Remade.esp
@@ -260,6 +292,17 @@ Concentratin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legenda
 Concentratin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Time_Variant_Freeze_20s,Concentratin' Intensely,OP,Custom Legendary Modifications Remade.esp
 Concentratin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Time_Variant_Slow_20s,Concentratin' Harder,OP,Custom Legendary Modifications Remade.esp
 Concentratin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Time_Variant_Slow_Constant,Concentratin' (Constant),OP,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_BoneCollecting,Bone Collectin',uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_ChargedUp,Charged Up,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Frostbiting,Frostbitin',uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_KillingSpree,Killin' Spree,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Kindling,Kindlin',uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_LadyLucks,Lady Luck's,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_LongShot,Long Shot'n,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_MercyKilling,Mercy Killin',uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Outnumbered,Outnumbered,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_PointBlank,Point Blank,uncommon,Custom Legendary Modifications Remade.esp
+Conditional damage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_VenomChasing,Venom Chasin',uncommon,Custom Legendary Modifications Remade.esp
 Curios,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Assaultrons,Salvaged Assaultron's Beaming,uncommon,Custom Legendary Modifications Remade.esp
 Curios,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_HealingBeam,Healing Beam,uncommon,Custom Legendary Modifications Remade.esp
 Curios,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_LorenzosLegendary,Lorenzo's Legendary Artificial,uncommon,Custom Legendary Modifications Remade.esp
@@ -494,6 +537,7 @@ Savage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weap
 Savage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_MurderouslySilenced,Murderously Silenced,OP,Custom Legendary Modifications Remade.esp
 Savage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_Savage,Savage,OP,Custom Legendary Modifications Remade.esp
 Savage,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_SpecialOps,Special Operator's,OP,Custom Legendary Modifications Remade.esp
+Scattering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_ProtectronsGlare,Protectron's Glare,uncommon,Custom Legendary Modifications Remade.esp
 Scattering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Scattering_Base_RedLaser,Scattering (Red Laser),uncommon,Custom Legendary Modifications Remade.esp
 Scattering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Scattering_Variant_LtBlueLaser,Scattering (Blue Laser),uncommon,Custom Legendary Modifications Remade.esp
 Scattering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Scattering_Variant_Plasma,Scattering (Plasma),uncommon,Custom Legendary Modifications Remade.esp
@@ -665,12 +709,20 @@ Ultima Hecate's,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legen
 Ultima Hecate's,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_UltimaHecate_Variant_Limited,Ultima Hecate's (Limited),OP,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Beginner,Beginner,common,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_BloodyMessMaxed,Bloody Messy,common,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_CinematicExcellence,Cinematic Excellence,common,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Silenced,Pre-Suppressed,common,Custom Legendary Modifications Remade.esp
-Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_CinematicExcellence,Cinematic Excellence (CE Test),uncommon,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Disarming,Disarmin',uncommon,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Disheartening,Disheartenin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_DoomBringing,Doom-Bringin',uncommon,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Energizing,Energizin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Fracturing,Fracturin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Ghosting,Ghostin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Mesmerizing,Mesmerizin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_PartyPopping,Party Poppin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_ShockingReloads,Shockin' Reloads,uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Slagging,Slaggin',uncommon,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Terrifying,Terrifyin',uncommon,Custom Legendary Modifications Remade.esp
+Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_ArchimedesCalling,Archimedes Callin',OP,Custom Legendary Modifications Remade.esp
 Utility,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_DevilsDue,Devil's Due,OP,Custom Legendary Modifications Remade.esp
 Vampiric,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Vampiric,Vampiric,uncommon,Custom Legendary Modifications Remade.esp
 Vampiric,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Vampiric_Variant_ReapersEmbrace,Reaper's Embrace,uncommon,Custom Legendary Modifications Remade.esp

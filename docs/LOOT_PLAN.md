@@ -5,9 +5,11 @@ it shows that family's recipes at the workbench. Each legendary can also drop as
 how often it drops (common / uncommon / rare); **OP** legendaries also need the unique OP item for weapons or
 armour to craft.
 
-**680 legendaries in 118 families.** Tiers: common 136, uncommon 245, rare 40, OP 259.
+**732 legendaries in 121 families.** Tiers: common 137, uncommon 292, rare 40, OP 263.
 
 Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (Crouch) (duplicate, hidden in 2.1).
+
+Never dropped: the 115 summoning legendaries (the "Spawn: ..." families), neither as loose mods nor as holotapes (tools/loot/generate.py, `can_drop`). Their tiers below are kept but unused.
 
 ## Weapon families
 
@@ -21,6 +23,7 @@ Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (
 | Brawn | Cleavin' (uncommon); DragonBlade (OP); Face Bustin' (OP); Grand Slam (Melee) (OP); One Man Punchin' (OP); Titan's Wrath (OP) |
 | Cold | Slightly Freezing (common); Chilling (uncommon); Mr. Freeze's (OP) |
 | Concentratin' | Concentratin' (Brief) (common); Time Father's Bashful (Brief) (common); Concentratin' Intensely (Brief) (uncommon); Critically Concentratin' (uncommon); Concentratin' (Constant) (OP); Concentratin' Harder (OP); Concentratin' Intensely (OP); Time Father's Bashful (OP) |
+| Conditional damage | Bone Collectin' (uncommon); Charged Up (uncommon); Frostbitin' (uncommon); Killin' Spree (uncommon); Kindlin' (uncommon); Lady Luck's (uncommon); Long Shot'n (uncommon); Mercy Killin' (uncommon); Outnumbered (uncommon); Point Blank (uncommon); Venom Chasin' (uncommon) |
 | Curios | Healing Beam (uncommon); Lorenzo's Legendary Artificial (uncommon); Medic's (uncommon); Midas' (uncommon); Salvaged Assaultron's Beaming (uncommon); Angry Nerd's (OP); God Creator (OP); Liar's Compendium (OP); Necromancer's (OP); Radroachin' (OP); Shrinkin' (OP) |
 | Destroyer's | Destroyer's (OP); Destroyer's (3x) (OP); Destroyer's (4x) (OP); Destroyer's (5x) (OP) |
 | Disintegratin' | Disintegratin' (Blue) (uncommon); Disintegratin' (Deep Blue) (uncommon); Disintegratin' (Fire) (uncommon); Disintegratin' (Gold) (uncommon); Disintegratin' (Green) (uncommon); Disintegratin' (Meltin') (uncommon); Disintegratin' (Orange) (uncommon); Disintegratin' (Pink) (uncommon); Disintegratin' (Purple) (uncommon); Disintegratin' (Red) (uncommon) |
@@ -63,7 +66,7 @@ Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (
 | Rocketin' | Rocketin' (uncommon); Rocketin' (Cryo) (uncommon); Rocketin' (Fire) (uncommon); Rocketin' (Plasma) (uncommon); Rocketin' (Pulse) (uncommon) |
 | RoomClearing | Room Clearing (OP) |
 | Savage | Caged Savage (OP); Deathly Silenced (OP); Murderously Silenced (OP); Savage (OP); Savage (Limited) (OP); Silently Savage (Limited) (OP); Special Operator's (OP) |
-| Scattering | Scattering (Blue Laser) (uncommon); Scattering (Plasma) (uncommon); Scattering (Red Laser) (uncommon) |
+| Scattering | Protectron's Glare (uncommon); Scattering (Blue Laser) (uncommon); Scattering (Plasma) (uncommon); Scattering (Red Laser) (uncommon) |
 | Seekin' | Seekin' (uncommon); Seekin' (Cryo) (uncommon); Seekin' (Flame) (uncommon); Seekin' (Plasma) (uncommon) |
 | Shavka's Explosive Striking | Shavka's Explosive Striking (uncommon); Shavka's Explosive Striking (Cryo) (uncommon); Shavka's Explosive Striking (Fire) (uncommon); Shavka's Explosive Striking (Gauss) (uncommon); Shavka's Explosive Striking (Plasma) (uncommon); Shavka's Explosive Striking (Pulse) (uncommon); Shavka's Explosive Striking (Nuclear) (OP) |
 | Shock | Rayden's Fury (common); Harshly Shocking (uncommon); Jupiter's Wrathful (uncommon); Thor Blessed (OP) |
@@ -94,7 +97,7 @@ Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (
 | Thumpin' | Thumpin' (uncommon); Viciously Thumpin' (rare) |
 | Trappin' | Trappin' (Bear Trap - Bleeding) (uncommon); Trappin' (Bear Trap) (uncommon); Trappin' (Caltrop - Poisoned) (uncommon); Trappin' (Caltrop) (uncommon) |
 | Ultima Hecate's | Ultima Hecate's (OP); Ultima Hecate's (Limited) (OP) |
-| Utility | Beginner (common); Bloody Messy (common); Pre-Suppressed (common); Cinematic Excellence (CE Test) (uncommon); Disarmin' (uncommon); Disheartenin' (uncommon); Energizin' (uncommon); Terrifyin' (uncommon); Devil's Due (OP) |
+| Utility | Beginner (common); Bloody Messy (common); Cinematic Excellence (common); Pre-Suppressed (common); Disarmin' (uncommon); Disheartenin' (uncommon); Doom-Bringin' (uncommon); Energizin' (uncommon); Fracturin' (uncommon); Ghostin' (uncommon); Mesmerizin' (uncommon); Party Poppin' (uncommon); Shockin' Reloads (uncommon); Slaggin' (uncommon); Terrifyin' (uncommon); Archimedes Callin' (OP); Devil's Due (OP) |
 | Vampiric | Reaper's Embrace (uncommon); Vampiric (uncommon); Annihilating (OP); Reclaimer's (OP) |
 | Weather Altering | Weather Altering (Clear) (uncommon); Weather Altering (RadStorm) (uncommon); Weather Altering (Rain) (uncommon) |
 
@@ -113,9 +116,9 @@ Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (
 | Flaming | Burning Rage (OP); Constantly Flamin' Cloaked (OP); Enraged (OP) |
 | Forbidden (armour) | Cheater's (OP); God Father's (OP) |
 | Ghostly and Camouflaged | Escapist's (uncommon); Stealth (uncommon); Camouflaged (Always) (OP); Camouflaged (Crouch) (OP); Ghostly (Always) (OP); Ghostly (Crouch) (OP); Resistively Ghostly (OP); Stealth Boy'd (OP); Stealthy (OP) |
-| Grit | Glass Cannon (uncommon); Glowing Heart (uncommon); Ironclad (uncommon); Underdog's (rare) |
-| Handiwork | Fiddlin' (common); Gheed's Fortunate (common); Scavenger's (common); Devil's Due (OP); Handy (OP); Silver-Tongued Businessman (OP) |
-| Healing | Aid Patch (common); Regenerative (Slow) (common); Auto-Medical (uncommon); Bloodthirsty (uncommon); Field Medic's (uncommon); Vitality (uncommon); Phoenix (rare); Long Livin' (OP); Regenerative (OP); Ridiculously Absorbin' (OP) |
+| Grit | Glass Cannon (uncommon); Glowing Heart (uncommon); Ironclad (uncommon); Junkie's Platin' (uncommon); Streakin' (uncommon); Underdog's (rare) |
+| Handiwork | Fiddlin' (common); Gheed's Fortunate (common); Scavenger's (common); Light-Fingered (uncommon); Part Pickin' (uncommon); Snack-Powered (Food) (uncommon); Snack-Powered (Nuka) (uncommon); Devil's Due (OP); Handy (OP); Silver-Tongued Businessman (OP) |
+| Healing | Aid Patch (common); Regenerative (Slow) (common); Adrenaline Rushin' (uncommon); Auto-Medical (uncommon); Bloodthirsty (uncommon); Field Medic's (uncommon); Vitality (uncommon); Phoenix (rare); Long Livin' (OP); Regenerative (OP); Ridiculously Absorbin' (OP) |
 | Immunities | Cat Tailed (common); Waterbreathing (common); Resistance (Acid) (uncommon); Resistance (All) (uncommon); Resistance (Electric) (uncommon); Resistance (Explosion) (uncommon); Resistance (Limb Damage) (uncommon); Resistance (Poison) (uncommon); Resistance (Radiation) (uncommon); Biological Hazmat (OP); Hawkin's Experimental (OP); Immunity (Acid) (OP); Immunity (Electric) (OP); Immunity (Explosion) (OP); Immunity (Limb Damage) (OP); Immunity (Poison) (OP); Immunity (Radiation) (OP) |
 | Impact Landing | Impact Landing (Basic) (uncommon); Impact Landing (Cryo) (OP); Impact Landing (Fire) (OP); Impact Landing (Nuclear) (OP); Impact Landing (Plasma) (OP); Impact Landing (Pulse) (OP) |
 | Juggernaut | Alien Enhanced Nano-Coated (OP); Alien Nano-Coated (OP); Brutal (OP); God's Armour (OP); Mighty Nearly Unbreakable (OP); Super-Tankin' (OP); True Synth (OP); Yamamoto's Mighty (OP) |
@@ -124,15 +127,17 @@ Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (
 | Murderous | Murderous (x3) (uncommon); Murderous (x5) (OP) |
 | Nimble | Nimble (25%) (uncommon); Nimble (50%) (rare); Nimble (100%) (OP); Nimble (150%) (OP); Nimble (200%) (OP); Nimble (250%) (OP); Nimble (300%) (OP) |
 | One Punch Man's | One Punch Man's (OP) |
+| Parrying | Parryin' (Bleed) (uncommon); Parryin' (Disarm) (uncommon); Parryin' (Elements) (uncommon); Parryin' (Fire) (uncommon); Parryin' (Freeze) (uncommon); Parryin' (Frenzy) (uncommon); Parryin' (Knockdown) (uncommon); Parryin' (Poison) (uncommon); Parryin' (Rad) (uncommon); Parryin' (Shock) (uncommon); Parryin' (Spook) (uncommon); Parryin' (Pacify) (OP); Parryin' (Paralyzed) (OP) |
 | Plating | Ballistic Protection (Basic) (common); Ballistic Protection (Light) (common); Titanium (common); Admantium (OP); Advanced Titanium (OP); Ballistic Protection (Advanced) (OP); Ballistic Protection (Master-crafted) (OP); Plated Titanium (OP); Spooky (OP) |
 | Power armour | Battery Regeneratin' (Slow) (common); Damage Conversion (Power Armor) (uncommon); Overcharged (uncommon); Battery Regeneratin' (Extreme) (OP); Battery Regeneratin' (Normal) (OP); Enduring (OP) |
 | Punching | Punching (Disarm) (uncommon); Punching (Electrical) (uncommon); Punching (Fire) (uncommon); Punching (Freeze) (uncommon); Punching (Frenzy) (uncommon); Punching (Poison) (uncommon); Punching (Push) (uncommon); Punching (Radiation) (uncommon); Punching (Spook) (uncommon); Punching (Paralyze) (OP) |
 | Radiatin' | Radiatin' (Cryo) (uncommon); Radiatin' (Elements) (uncommon); Radiatin' (Fire) (uncommon); Radiatin' (Rads) (uncommon); Radiatin' (Shock) (uncommon); Radiatin' (Healing) (rare); Radiatin' (Inferno) (OP) |
 | Refilling | Refilling (25%) (uncommon); Refilling (100%) (OP); Refilling (50%) (OP) |
+| Reflexes | Adaptin' (uncommon); Better Part of Valour (uncommon); Callin' in a Favour (uncommon); Cloakin' (uncommon); Cold Shoulder (uncommon); Inspirin' Defence (uncommon); Pain-Fuelled (uncommon); Panic Button (uncommon); Snitchin' (uncommon); Stinkin' (uncommon) |
 | Shavka's Explosive Striking | Shavka's Explosive Striking (uncommon); Shavka's Explosive Striking (Cryo) (uncommon); Shavka's Explosive Striking (Fire) (uncommon); Shavka's Explosive Striking (Gauss) (uncommon); Shavka's Explosive Striking (Plasma) (uncommon); Shavka's Explosive Striking (Pulse) (uncommon); Shavka's Explosive Striking (Nuclear) (OP) |
 | Shields | Glow (uncommon); Shield (Constant) (OP); Shield (Emergency) (OP) |
 | Sight | Highlighting (common); Sensin' (common); Tactical Highlighting (uncommon); Tracker's Sight (uncommon); Tracker's Focused Sight (rare) |
 | Speedy | Chronos' (uncommon); Marathon Runnin' (uncommon); Momentum (uncommon); Speedy (10%) (uncommon); Speedy (25%) (rare); Flash (OP); Speedy (100%) (OP); Speedy (150%) (OP); Speedy (200%) (OP); Speedy (250%) (OP); Speedy (300%) (OP); Speedy (50%) (OP); Staminator (OP) |
 | Steady aim | Focused (Brief) (common); Aim Stabilized (50%) (uncommon); Critically Hurtin' (uncommon); Quick Hands (50%) (uncommon); Aim Stabilized (100%) (rare); Pinpoint Accuracy (OP); Weapon Mastery (OP) |
 | Surroundings | Home Turf (common); Night Owl's (common); Storm Chasin' (common); Sun-Kissed (common); Amphibious (uncommon); Entrenched (uncommon); Intimidatin' (uncommon); Rallyin' (uncommon); Shadow Dwellin' (uncommon) |
-| Untouchable | Static Charged (uncommon); Untouchable (Disarm) (uncommon); Untouchable (Elements) (uncommon); Untouchable (Fire) (uncommon); Untouchable (Freeze) (uncommon); Untouchable (Frenzy) (uncommon); Untouchable (Knockdown) (uncommon); Untouchable (Poison) (uncommon); Untouchable (Rad) (uncommon); Untouchable (Shock) (uncommon); Untouchable (Spook) (uncommon); Untouchable (Pacify) (OP); Untouchable (Paralyzed) (OP) |
+| Untouchable | Barbed Wirin' (uncommon); Static Charged (uncommon); Untouchable (Disarm) (uncommon); Untouchable (Elements) (uncommon); Untouchable (Fire) (uncommon); Untouchable (Freeze) (uncommon); Untouchable (Frenzy) (uncommon); Untouchable (Knockdown) (uncommon); Untouchable (Poison) (uncommon); Untouchable (Rad) (uncommon); Untouchable (Shock) (uncommon); Untouchable (Spook) (uncommon); Razor-Plated (OP); Untouchable (Pacify) (OP); Untouchable (Paralyzed) (OP) |

@@ -1,12 +1,11 @@
-CUSTOM LEGENDARY MODIFICATIONS REMADE 2.1
+CUSTOM LEGENDARY MODIFICATIONS REMADE 2.2
 
-Over 650 legendary effects for weapons and armour. Craft them at the workbench, or hunt for them as loot.
+Over 700 legendary effects for weapons and armour. Craft them at the workbench, or hunt for them as loot.
 
-WHAT'S NEW IN 2.1
-- Concise view: the workbench shows one balanced legendary per group of similar effects (82 instead of 316). Nothing is removed.
-- About 90 new legendaries: new armour effects, the lost 2016 legendaries, and requests once called impossible (CQC, DragonBlade, Necromancer's...).
-- Rebalanced: 56 very strong legendaries moved to OP; weak ones were brought up.
-- Many fixes. Spawning legendaries are hidden by default.
+WHAT'S NEW IN 2.2
+- 52 new legendaries: Doom-Bringin', Archimedes Callin', Party Poppin', Mesmerizin', Slaggin', Lady Luck's, Adaptin', Snitchin', Stinkin', 12 kinds of Parryin' (effects on a melee hit you block) and more.
+- Fixed: jump legendaries jumped far too high; spawning legendaries dropped in loot mode; several perks did not do what their names say; "X% less damage" was nearly immunity.
+- "Show spawning legendaries" alone shows or hides the spawning legendaries.
 
 REQUIREMENTS
 Automatron, Far Harbor, Contraptions Workshop and Nuka-World.
@@ -21,7 +20,7 @@ Settings are free "CLM Setting" items made at any chemistry station (CLM Setting
 After a change, leave the workbench and use it again. Something missing? Check your Misc tab.
 
 UPGRADING
-Your gear keeps its legendaries. Saves from before 2.1 get "Show all legendaries", so nothing disappears. To keep crafting the legendaries now OP, make "Show OP legendaries".
+Your gear keeps its legendaries. From 2.1: drop "Hide spawning legendaries" if you carry it; make "Show spawning legendaries" to see those. Saves from before 2.1 get "Show all legendaries", so nothing disappears.
 
 COMPATIBILITY
-CLM changes no vanilla records: it works with most mods, including Legendary Effect Overhaul (LEO).
+CLM adds its own records and changes almost nothing of the base game's: it works with most mods, including Legendary Effect Overhaul (LEO).

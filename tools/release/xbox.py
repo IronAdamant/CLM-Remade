@@ -62,13 +62,23 @@ def cmd_stage(data: Path) -> None:
     cmd_achlist(data)
 
 
-def cmd_achlist(data: Path) -> None:
+def write_achlist(out: Path) -> int:
+    """The file list for the Creation Kit's Generate, in its own format (a JSON array of Data-relative paths, CRLF,
+    tab-indented): every file of the PC archives, script sources left out. Generate still adds the vanilla scripts
+    CLM's scripts depend on (Form.pex, ScriptObject.pex: F4SE's loose copies on a PC with F4SE); remove them from
+    its list before generating. `check` refuses archives that have them."""
     with tempfile.TemporaryDirectory() as tmp:
         files = loose_files(stage(Path(tmp)))
     rels = sorted(rel for rel in files if not rel.lower().startswith('scripts/source/'))
-    ACHLIST.parent.mkdir(parents=True, exist_ok=True)
-    ACHLIST.write_text(json.dumps(['Data\\' + rel.replace('/', '\\') for rel in rels], indent='\t'), encoding='utf8')
-    print(f"{ACHLIST}: {len(rels)} files, to Import in the Creation Kit's Generate")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(('[\r\n' + ',\r\n'.join('\t' + json.dumps('Data\\' + rel.replace('/', '\\')) for rel in rels) +
+                     '\r\n]').encode('utf8'))
+    return len(rels)
+
+
+def cmd_achlist(data: Path) -> None:
+    n = write_achlist(ACHLIST)
+    print(f"{ACHLIST}: {n} files, to Import in the Creation Kit's Generate")
 
 
 def cmd_unstage(data: Path) -> None:

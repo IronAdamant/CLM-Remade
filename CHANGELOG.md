@@ -1,5 +1,82 @@
 # Changelog
 
+## 2.2.0 (2026-12-04)
+
+52 new legendaries (many of them Xiroim's requests), fixes from jtzeal's Nexus report, perks that now do what their
+names say, and a simpler F4SE menu.
+
+### New
+- **52 legendaries.** Balanced and shown by default unless marked OP. "(PC/Xbox)": the effect needs a script, so it
+  does nothing on PlayStation (see PlayStation below).
+  - Weapons: **Doom-Bringin'** (hits mark the target; 1.5 s later 60 extra damage with a flash) (PC/Xbox),
+    **Archimedes Callin'** (OP; the hit paints the target and 3 s later the sky answers: 400 damage around it, once a
+    minute, outdoors) (PC/Xbox), **Ghostin'** (one hit in ten cloaks you for 2 s) (PC/Xbox), **Party Poppin'** (kills
+    go out with a firework) (PC/Xbox), **Fracturin'** (crippling a limb bursts for 50 damage around the target)
+    (PC/Xbox), **Killin' Spree** (+10% damage per quick kill, up to +50%) (PC/Xbox), **Outnumbered** (+10% damage
+    per enemy within 15 m, up to +50%) (PC/Xbox), **Shockin' Reloads** (reloading stuns enemies within 4 m)
+    (PC/Xbox), **Charged Up** (melee: light hits store charge, the next power attack spends it for +40% per charge)
+    (PC/Xbox), **Mesmerizin'** (one hit in ten: a human stops fighting and stands dazed, glowing pink, for 10 s)
+    (PC/Xbox), **Mercy Killin'** (+50% below 40% health; below 10% ten times the damage), **Kindlin'**, **Venom
+    Chasin'**, **Frostbitin'** (+50% against burning, poisoned, chilled targets), **Bone Collectin'** (+20% per
+    crippled limb, compounding), **Lady Luck's** (half the hits do nothing, the rest double or triple), **Slaggin'**
+    (8 s of -50 resistances on the target, for everyone; it glows purple), **Long Shot'n** (+50% beyond 40 m), **Point
+    Blank** (+50% within 5 m, guns), **Protectron's Glare** (five laser beams per cell, half the fire rate).
+  - Armour: **Adrenaline Rushin'** (heal and lose rads every second; more below 40% health, plus speed and jump),
+    **Adaptin'** (+100 resistance to the damage type that just hit you, 10 s) (PC/Xbox), **Better Part of Valour**
+    (below 30% health, a hit from behind or the side halves damage for 6 s) (PC/Xbox), **Callin' in a Favour** (two
+    Minutemen arrive below 25% health, once every 5 minutes) (PC/Xbox), **Cloakin'** (a melee hit turns you
+    invisible for 3 s) (PC/Xbox), **Cold Shoulder** (a frost nova below half health) (PC/Xbox), **Pain-Fuelled** (AP
+    from every hit you take) (PC/Xbox), **Panic Button** (at 20% health you blink away and vanish, outdoors)
+    (PC/Xbox), **Snitchin'** (whoever hurts you is marked as by a Recon scope) (PC/Xbox), **Stinkin'** (a toxic
+    cloud when hit) (PC/Xbox), **Streakin'** (resistance and regeneration from quick kills) (PC/Xbox),
+    **Snack-Powered (Food)** and **(Nuka)** (PC/Xbox), **Junkie's Platin'** (+10 damage and energy resistance per
+    addiction in withdrawal), **Light-Fingered** (+25% pickpocket), **Part Pickin'** (robots and synths carry extra
+    parts).
+  - Blocking: **Barbed Wirin'** and **Razor-Plated** (OP) (melee attackers bleed) (PC/Xbox); **Parryin'** in 12
+    kinds (Bleed, Disarm, Elements, Fire, Freeze, Frenzy, Knockdown, Pacify (OP), Paralyzed (OP), Poison, Rad, Shock,
+    Spook): a melee hit you block does Untouchable's effect to the attacker (PC/Xbox); **Inspirin' Defence** (after a
+    block: faster unarmed attacks and half damage for 15 s (PC/Xbox); no stagger while blocking).
+- **F4SE menu: one strength at a time.** On the perk pages, turning on one strength of a perk turns off the others
+  (Jumpy, Speedy, Refilling, Lucky Hittin', Penetrating, Explosive Resistant, Harder Bashing, Slow Time Aim, Freeze
+  Time Aim and Freeze Time Bash). Kinds can still be combined (Untouchable (Fire) and (Shock), Punching...).
+- **F4SE menu: perk pages** are collapsed (each section lists the perks you have; "Show all" lists the rest), each
+  perk says what it does, and perks added elsewhere show up. A **Debug log** switch writes a log to send with bug
+  reports.
+
+### Changed
+- **"Show spawning legendaries" is the one switch for spawning legendaries:** on, they all show; off, none do.
+  "Show all legendaries" no longer shows them, the "Hide spawning legendaries" setting is gone (if you carry it, it
+  does nothing: drop it), and so is the concise view's "Legendary and boss spawns" group (32 groups now).
+- **Free crafting no longer hands out loose mods** (PC/Xbox): swapping a legendary off at the workbench gave its loose
+  mod back for free, to sell. Under Free crafting it is taken away at once. Costly crafting and Loot mode keep them.
+- **Spooky:** the description now says what it does: "Enemies run from you in fear, even before you attack them.
+  Ranged attacks cannot hurt you." Unchanged otherwise.
+
+### Fixed
+- **Jump height was a full 100% too high on every jump legendary** (jtzeal): Jumpy (50%) jumped two and a half times
+  as high, enough to clear a house. Jumpy, Combined Speed and Jump Boosts, the Jumpy perks, Adrenaline Rushin',
+  Jumper's (four times as high), One Punch Man's (ten times) and God Father's (twice) now give what they say.
+- **Spawning legendaries dropped in loot mode** (jtzeal): 67 of them and all 18 spawn-family holotapes dropped from
+  enemies, so loot mode filled settlements with summons. Spawning legendaries never drop now; craft them with "Show
+  spawning legendaries".
+- **Perks that did not match their names:** Unfeeling was a copy of Spooky (now: melee attacks do no damage);
+  Admantium gave ranged immunity (now melee); Spooky's targets never fled (now they do); Hardly Achin' gave 85% LESS
+  limb damage (now 15% more); Unmoving Tank (80%) gave 20% less (now 80%); Explosive Resistant (30%) worked only on
+  explosions while standing still (now weapons and explosions, always); Jedi Reflexible Sprint needed blocking AND
+  sprinting (now either); Bullet Escapist (perk) needed 30% health or more (now any); Slow Time Aim (20s), Freeze Time
+  Aim and Freeze Time Bash (perks) did nothing without the matching weapon legendary.
+- **"X% less damage" was nearly immunity:** these set the damage to 0.5 instead of halving it, so you took 0.5 a hit.
+  They now multiply, as their descriptions say: Partial Immunity (Explosives, Radiation), the Resistance legendaries
+  and Jumper's (50% less; Resistance (All) 25%), Explosive Resistant (90%), Near Invincible Fortress, Mountain Man's
+  (and the legendaries that include it) and Titanium (Advanced). **You take more damage from these than before.**
+  Full Invulnerability (cheat perk) is still near-immune on purpose.
+
+### PlayStation
+- The new legendaries marked PC/Xbox above are kept with a note in their description: their effect is a script, so
+  they do nothing there. Inspirin' Defence keeps "no stagger while blocking"; its 15-second boost needs a script.
+- Slaggin' works, with the base game's green poison glow (the purple glow is new art).
+- Free crafting still hands back loose mods there (taking them away needs a script).
+
 ## 2.1.0 (2026-10-17)
 
 A balance pass measured against the base game's own legendaries, new armour, the 2016 legendaries that went

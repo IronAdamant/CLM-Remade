@@ -1,8 +1,22 @@
-CUSTOM LEGENDARY MODIFICATIONS REMADE 2.1
+CUSTOM LEGENDARY MODIFICATIONS REMADE 2.2
 by Deadmansprice
 
-Over 650 legendary effects for weapons and armour: craft them at the workbench, or hunt for them as loot.
+Over 700 legendary effects for weapons and armour: craft them at the workbench, or hunt for them as loot.
 Everything is set up in game, at any chemistry station (or with the configuration holotape on PC and Xbox).
+
+
+WHAT'S NEW IN 2.2
+- 52 new legendaries: Doom-Bringin', Archimedes Callin', Party Poppin', Mesmerizin', Slaggin', Lady Luck's, Long
+  Shot'n, Adaptin', Cold Shoulder, Snitchin', Stinkin', Streakin', Barbed Wirin', 12 kinds of Parryin' (effects on a
+  melee hit you block), Inspirin' Defence and more. Many need scripts: PC and Xbox only (their descriptions say so).
+- Fixes: every jump legendary jumped a full 100% higher than it says; spawning legendaries dropped in loot mode;
+  several perks did not do what their names say; "X% less damage" effects were nearly immunity (you now take the
+  damage their descriptions say).
+- "Show spawning legendaries" alone shows or hides the spawning legendaries.
+- Free crafting no longer hands out loose mods to sell (PC and Xbox).
+- F4SE menu: perk pages list the perks you have, say what each does, and turning on one strength of a perk turns
+  the others off.
+The full list is in the changelog.
 
 
 WHAT'S NEW IN 2.1
@@ -17,7 +31,6 @@ WHAT'S NEW IN 2.1
 - Fixes: BioReactive Explosive explodes on every hit, not only on kills; Fisto's no longer multiplies across armour
   pieces; descriptions match what legendaries do.
 - Spawning legendaries are hidden by default ("CLM Setting: Show spawning legendaries").
-The full list is in the changelog.
 
 
 REQUIREMENTS
@@ -56,12 +69,11 @@ switches (with F4SE, the optional menu does all this for you instead: see F4SE M
     Hidden legendaries drop too   loot mode: the concise view's hidden legendaries drop too.
 
   What the workbench shows
-    Show all legendaries          every legendary. Without it: the concise view (see THE CONCISE VIEW).
+    Show all legendaries          every legendary except the spawning ones. Without it: the concise view.
     Show OP legendaries           the overpowered ones too. Without it: balanced legendaries only.
     Show variants                 every strength (Jumpy 10% to 300%...). Without it: the main ones.
     Hide perk-style legendaries   hides them. Without it: shown.
-    Show spawning legendaries     the creature and people spawns. Without it (and without Show all): hidden.
-    Hide spawning legendaries     hides them even with Show spawning / Show all legendaries.
+    Show spawning legendaries     the creature and people spawns. Without it: none, whatever else you carry.
     Picker mode                   only the families you pick. Without it: every family (see LEGENDARY PICKER).
 
 - A setting you already carry is not offered again. Free crafting and Loot mode replace each other: making one
@@ -75,12 +87,11 @@ switches (with F4SE, the optional menu does all this for you instead: see F4SE M
 
 
 THE CONCISE VIEW
-Many legendaries feel alike, so the workbench shows one balanced legendary per group of similar effects: 33
+Many legendaries feel alike, so the workbench shows one balanced legendary per group of similar effects: 32
 groups, such as "More damage" (Hurtin' (50%) shows; Hurtin' (25%), Hurtin' (100%), Devastating and Beginner are in
 the group) or "Grenades and mines". Where no single legendary stood for its group, a new balanced one does:
 Opportunist's, Elemental Strikin', Double Tappin', Resistance (All), Vitality, Untouchable (Elements) and Radiatin'
-(Elements). Spawning legendaries are hidden unless you make "Show spawning legendaries" (or Show all): then each creature's
-plain Random spawn shows; the Legendary and Boss spawns are a group of their own.
+(Elements). Spawning legendaries are not part of it: "Show spawning legendaries" shows all of them.
 - Nothing is removed: gear that has a hidden legendary keeps it.
 - "CLM Setting: Show all legendaries" shows every legendary again, as before 2.1.
 - A "CLM Group: ..." item (chemistry station, category "CLM Groups") shows one whole group; its description lists
@@ -110,7 +121,9 @@ from the pause menu (Mod Config > Custom Legendary Modifications) instead of hol
   Show spawning legendaries, Picker mode). Each option says what you get with it off.
 - Legendary Picker page: switch on the families the workbench shows in Picker mode.
 - Concise view page: switch on whole groups.
-- CLM Perks / Cheat Perks pages: add or remove any of the perk holotape's 110 perks.
+- CLM Perks / Cheat Perks pages: add or remove any of the perk holotape's 110 perks. Each section lists the perks
+  you have ("Show all" lists the rest); turning on one strength of a perk (Jumpy 50% to 300%...) turns the others
+  off.
 - Nothing to carry: no "CLM Setting", "CLM Pick" or "CLM Group" items (any you already have are turned into menu
   settings), and the chemistry station no longer lists them.
 - The holotapes are no longer given or craftable (and are taken back if you have them); turn "Holotapes" on in the
@@ -143,6 +156,8 @@ NOTES
 - Refilling legendaries and the Factoriums (Keltas', Synthesised) refill your magazine; they do not work together
   with rank 4 of the Scrounger perk.
 - Shavka's Explosive Striking (weapon and armour) explodes on melee hits, close to you: it can hurt you too.
+- Speed legendaries (Speedy, Combined Speed and Jump Boosts...) make you walk and run faster, not sprint faster:
+  the game keeps sprinting at a fixed speed that no speed effect changes, the base game's included.
 
 
 PLAYSTATION VERSION
@@ -161,19 +176,25 @@ PlayStation mods cannot use scripts or new assets, so this version differs a lit
   Momentum, Static Charged, CQC, Cinematic Excellence, Cleavin', Decimatin', Necromancer's and Radroachin' do nothing
   on PlayStation (their effect is a script); a few others (Jumper's jump, DragonBlade's dash, Shrinkin's shrinking)
   lose one scripted part. Their descriptions say so.
+- 2.2: the new legendaries that need scripts do nothing there either (Doom-Bringin', Archimedes Callin', Party
+  Poppin', Mesmerizin', Charged Up, Parryin', Barbed Wirin', Snitchin', Stinkin' and others; their descriptions say
+  so). Inspirin' Defence keeps "no stagger while blocking". Slaggin' glows green instead of purple. Free crafting
+  still hands back loose mods.
 
 
 UPGRADING
 - Your gear keeps its legendaries, DLC ones included.
 - From 1.09: your holotape settings are turned into setting items on the first load (PC and Xbox).
+- From 2.1: if you carry "CLM Setting: Hide spawning legendaries", drop it: it does nothing now. "Show all
+  legendaries" no longer shows the spawning ones: make "Show spawning legendaries" for those.
 - From 2.0 or 1.09: everything stays shown (the save gets "Show all legendaries"; on PlayStation, make it
   yourself). Some very strong legendaries are now OP: make "Show OP legendaries" to keep crafting them. See the
   changelog.
 
 
 COMPATIBILITY
-CLM adds its own legendary modifications and recipes and does not change vanilla records, so it works alongside
-most mods. The loot mode adds drops through a perk on the player, so it works with enemies from other mods too.
+CLM adds its own legendary modifications and recipes and changes almost nothing of the base game's (only the
+name of the legendary slot, as since 1.09), so it works alongside most mods. The loot mode adds drops through a perk on the player, so it works with enemies from other mods too.
 - Legendary Effect Overhaul (LEO): compatible, any load order (checked with LEO 2.1.3). CLM's legendaries use the
   normal legendary slot (LEO calls it "L1"); LEO's extra slots are for LEO's own effects. Both loot systems can run
   together. Crafting Framework patches made for 1.09 are not needed and no longer apply.

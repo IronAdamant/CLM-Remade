@@ -48,9 +48,8 @@ ITEMS = {
                  'Show every strength and variant of each legendary (Jumpy 10% to 300%...). Without it: the main ones.'),
     'noperk':   ('A1ALMSET_HidePerk', 'CLM Setting: Hide perk-style legendaries',
                  'Hide the legendaries that work like perks (Jumpy, Speedy, Nimble...). Without it: shown.'),
-    'nospawn':  ('A1ALMSET_HideSpawn', 'CLM Setting: Hide spawning legendaries',
-                 'Hide the legendaries that spawn creatures and people, even with "Show spawning legendaries" or "Show '
-                 'all legendaries" carried. (Since 2.1 they are hidden anyway unless one of those is carried.)'),
+    'nospawn':  ('A1ALMSET_HideSpawn', 'CLM Setting: Hide spawning legendaries (no longer used)',
+                 'No longer used since 2.2: "Show spawning legendaries" alone shows or hides them. You can drop this.'),
     'low':      ('A1ALMSET_DropLow', 'CLM Setting: Low drop rate',
                  'Loot mode: legendaries drop very rarely. With neither drop rate: Standard. Replaces Higher drop rate.'),
     'high':     ('A1ALMSET_DropHigh', 'CLM Setting: Higher drop rate',
@@ -60,19 +59,20 @@ ITEMS = {
                  'Armour, CLM Spawns and CLM Weapon categories. Without it: every family (tools/config/picker.py).'),
     # 2.1 concise view (tools/config/concise.py): appended, so the earlier keys keep their array positions
     'all':      ('A1ALMSET_ShowAll', 'CLM Setting: Show all legendaries',
-                 'Show every legendary, as before 2.1. Without it, the concise view: one legendary per group of similar '
+                 'Show every legendary, as before 2.1, except the spawning ones ("Show spawning legendaries"). Without '
+                 'it, the concise view: one legendary per group of similar '
                  'effects. To show just one group, make its "CLM Group" item (category CLM Groups).'),
     'loothidden': ('A1ALMSET_LootHidden', 'CLM Setting: Hidden legendaries drop too',
                    'Loot mode: the legendaries the concise view hides drop and unlock too. Without it (and without Show '
                    "all legendaries): only the concise view's legendaries."),
     # 2.1: spawning legendaries hidden by default (author's decision 2026-10-15)
     'spawn':    ('A1ALMSET_ShowSpawn', 'CLM Setting: Show spawning legendaries',
-                 "Show the legendaries that spawn creatures and people: each creature's plain Random spawn (its "
-                 '"CLM Group: Legendary and boss spawns" item adds the rest). Without it (and without "Show all '
-                 'legendaries"): hidden.'),
+                 'Show every legendary that spawns creatures and people. Without it: none of them, whatever else is '
+                 'carried (2.2: this one setting decides). They never drop in loot mode.'),
 }
 # mutually exclusive settings: crafting one takes the other back
 EXCLUSIVE = {'free': 'loot', 'loot': 'free', 'low': 'high', 'high': 'low'}
+RETIRED = {'nospawn'}    # 2.2: no recipe checks it any more; its chemistry station recipe never shows
 NEEDS = {'low': 'loot', 'high': 'loot', 'loothidden': 'loot'}   # offered at the chemistry station only with this setting carried
 OLD = {'A1ALMAFREE', 'A1ALMAPERK', 'A1ALMASPAWN', 'A1ALMAVAR', 'A1ALMABALANCED', 'A1ALMAWPN'}
 
@@ -212,7 +212,7 @@ def migrate_script() -> str:
         f'\tIf A1ALMABALANCED.GetValue() == 1\n\t\tGive(player, {keys.index("op")})\n\tEndIf',
         f'\tIf A1ALMAVAR.GetValue() == 1\n\t\tGive(player, {keys.index("variants")})\n\tEndIf',
         f'\tIf A1ALMAPERK.GetValue() == 0\n\t\tGive(player, {keys.index("noperk")})\n\tEndIf',
-        f'\tIf A1ALMASPAWN.GetValue() == 0\n\t\tGive(player, {keys.index("nospawn")})\n\tElse\n'
+        f'\tIf A1ALMASPAWN.GetValue() != 0\n'
         f'\t\tGive(player, {keys.index("spawn")})  ; 1.09 showed them; since 2.1 that takes a setting\n\tEndIf',
         '\tA1ALMAFREE.SetValue(-1)',
         'EndEvent', '',
@@ -283,6 +283,8 @@ def cmd_items(ack: Path, game: Path) -> None:
                 comps = [Subrecord('FVPA', struct.pack('<II', o, 1))]
             elif key in EXCLUSIVE:
                 conds.append(Subrecord('CTDA', ctda(OP_EQ, 0.0, FN_GET_ITEM_COUNT, fid(ITEMS[EXCLUSIVE[key]][0]))))
+            if key in RETIRED:    # carried and not carried at once: never shown
+                conds.append(Subrecord('CTDA', ctda(OP_GE, 1.0, FN_GET_ITEM_COUNT, item)))
             if key in NEEDS:
                 conds.append(Subrecord('CTDA', ctda(OP_GE, 1.0, FN_GET_ITEM_COUNT, fid(ITEMS[NEEDS[key]][0]))))
             if p.by_edid(MCM_GLOBAL) is not None:     # hidden while the F4SE menu runs
@@ -336,8 +338,7 @@ def cmd_conditions(ack: Path, game: Path) -> None:
                 new.append(ctda(OP_GE, 1, FN_GET_ITEM_COUNT, item('variants')))
             if settings.get('A1ALMAPERK') == 1:
                 new.append(ctda(OP_EQ, 0, FN_GET_ITEM_COUNT, item('noperk')))
-            if settings.get('A1ALMASPAWN') == 1:
-                new.append(ctda(OP_EQ, 0, FN_GET_ITEM_COUNT, item('nospawn')))
+            # A1ALMASPAWN (1.09 "hide spawns") is not carried over: since 2.2 "Show spawning legendaries" alone decides
             at = next(i for i, s in enumerate(subs) if s.sig == 'CTDA')
             rest = [s for s in subs if s.sig != 'CTDA']
             at = sum(1 for s in subs[:at] if s.sig != 'CTDA')

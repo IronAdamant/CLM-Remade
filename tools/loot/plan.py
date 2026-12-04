@@ -28,6 +28,21 @@ MAIN = 'Custom Legendary Modifications Remade.esp'
 
 # (kind, family from editor ID) -> theme family name. Unlisted families keep their own name.
 THEMES = {
+    # --- 2.2 (tools/edits/gen_new_22.py) ---
+    **{('weapon', k): 'Conditional damage' for k in (
+        'MercyKilling', 'Kindling', 'VenomChasing', 'Frostbiting', 'BoneCollecting', 'LongShot',
+        'PointBlank', 'LadyLucks', 'KillingSpree', 'Outnumbered', 'ChargedUp')},
+    **{('weapon', k): 'Utility' for k in (
+        'Slagging', 'Mesmerizing', 'Ghosting', 'PartyPopping', 'Fracturing', 'ShockingReloads', 'DoomBringing',
+        'ArchimedesCalling')},
+    **{('armor', k): 'Reflexes' for k in (
+        'Cloaking', 'Stinking', 'ColdShoulder', 'PainFuelled', 'Snitching', 'PanicButton', 'BetterPartOfValour',
+        'CallingInAFavour', 'Adapting', 'InspiringDefence')},
+    ('armor', 'AdrenalineRushing'): 'Healing',
+    ('weapon', 'ProtectronsGlare'): 'Scattering',
+    ('armor', 'Streaking'): 'Grit', ('armor', 'JunkiesPlating'): 'Grit',
+    ('armor', 'LightFingered'): 'Handiwork', ('armor', 'PartPicking'): 'Handiwork',
+    ('armor', 'SnackPowered'): 'Handiwork',
     # --- weapons ---
     ('weapon', 'LesserBleed'): 'Bleeding', ('weapon', 'GreaterBleeding'): 'Bleeding',
     ('weapon', 'WoundinglyEnraging'): 'Bleeding', ('weapon', 'WoundinglyInstigating'): 'Bleeding',
@@ -295,6 +310,10 @@ def main():
         '',
         'Left out of loot: ' + ', '.join(f"{clean(r['name'])} ({'test item, stays craftable' if r['family'] == 'Test' else 'duplicate, hidden in 2.1' if r['edid'] in HIDDEN else 'unfinished draft, no recipe'})"
                                           for r in excluded) + '.',
+        '',
+        f"Never dropped: the {sum(len(xs) for (k, f), xs in members.items() if f.startswith('Spawn: '))} summoning "
+        "legendaries (the \"Spawn: ...\" families), neither as loose mods nor as holotapes "
+        '(tools/loot/generate.py, `can_drop`). Their tiers below are kept but unused.',
         '',
     ]
     for kind, title in (('weapon', 'Weapon families'), ('armor', 'Armour families')):

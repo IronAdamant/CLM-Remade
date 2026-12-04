@@ -36,9 +36,7 @@ Event OnInit()
 	If A1ALMAPERK.GetValue() == 0
 		Give(player, 4)
 	EndIf
-	If A1ALMASPAWN.GetValue() == 0
-		Give(player, 5)
-	Else
+	If A1ALMASPAWN.GetValue() != 0
 		Give(player, 11)  ; 1.09 showed them; since 2.1 that takes a setting
 	EndIf
 	A1ALMAFREE.SetValue(-1)

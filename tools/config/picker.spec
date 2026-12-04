@@ -234,6 +234,15 @@ remove | A1ALMPICK_Armor_OnePunchManS | KSIZ
 set | A1ALMPICK_Armor_OnePunchManS | DATA\Weight | 0
 set | A1ALMPICK_Armor_OnePunchManS | DATA\Value | 0
 new | COBJ | co_A1ALMPICK_Armor_OnePunchManS
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Armor_Parrying
+set | A1ALMPICK_Armor_Parrying | FULL | CLM Pick: Parrying (Armour)
+set | A1ALMPICK_Armor_Parrying | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMPICK_Armor_Parrying | Model\MODT
+remove | A1ALMPICK_Armor_Parrying | KWDA
+remove | A1ALMPICK_Armor_Parrying | KSIZ
+set | A1ALMPICK_Armor_Parrying | DATA\Weight | 0
+set | A1ALMPICK_Armor_Parrying | DATA\Value | 0
+new | COBJ | co_A1ALMPICK_Armor_Parrying
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Armor_Plating
 set | A1ALMPICK_Armor_Plating | FULL | CLM Pick: Plating (Armour)
 set | A1ALMPICK_Armor_Plating | Model\MODL | Props\Holotape_Prop.nif
@@ -279,6 +288,15 @@ remove | A1ALMPICK_Armor_Refilling | KSIZ
 set | A1ALMPICK_Armor_Refilling | DATA\Weight | 0
 set | A1ALMPICK_Armor_Refilling | DATA\Value | 0
 new | COBJ | co_A1ALMPICK_Armor_Refilling
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Armor_Reflexes
+set | A1ALMPICK_Armor_Reflexes | FULL | CLM Pick: Reflexes (Armour)
+set | A1ALMPICK_Armor_Reflexes | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMPICK_Armor_Reflexes | Model\MODT
+remove | A1ALMPICK_Armor_Reflexes | KWDA
+remove | A1ALMPICK_Armor_Reflexes | KSIZ
+set | A1ALMPICK_Armor_Reflexes | DATA\Weight | 0
+set | A1ALMPICK_Armor_Reflexes | DATA\Value | 0
+new | COBJ | co_A1ALMPICK_Armor_Reflexes
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Armor_ShavkaSExplosiveStriking
 set | A1ALMPICK_Armor_ShavkaSExplosiveStriking | FULL | CLM Pick: Shavka's Explosive Striking (Armour)
 set | A1ALMPICK_Armor_ShavkaSExplosiveStriking | Model\MODL | Props\Holotape_Prop.nif
@@ -414,6 +432,15 @@ remove | A1ALMPICK_Weapon_Concentratin | KSIZ
 set | A1ALMPICK_Weapon_Concentratin | DATA\Weight | 0
 set | A1ALMPICK_Weapon_Concentratin | DATA\Value | 0
 new | COBJ | co_A1ALMPICK_Weapon_Concentratin
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Weapon_ConditionalDamage
+set | A1ALMPICK_Weapon_ConditionalDamage | FULL | CLM Pick: Conditional damage (Weapon)
+set | A1ALMPICK_Weapon_ConditionalDamage | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMPICK_Weapon_ConditionalDamage | Model\MODT
+remove | A1ALMPICK_Weapon_ConditionalDamage | KWDA
+remove | A1ALMPICK_Weapon_ConditionalDamage | KSIZ
+set | A1ALMPICK_Weapon_ConditionalDamage | DATA\Weight | 0
+set | A1ALMPICK_Weapon_ConditionalDamage | DATA\Value | 0
+new | COBJ | co_A1ALMPICK_Weapon_ConditionalDamage
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMPICK_Weapon_Curios
 set | A1ALMPICK_Weapon_Curios | FULL | CLM Pick: Curios (Weapon)
 set | A1ALMPICK_Weapon_Curios | Model\MODL | Props\Holotape_Prop.nif

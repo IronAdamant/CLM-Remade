@@ -193,6 +193,14 @@ remove | A1ALMMISC_Unlock_Armor_OnePunchManS | KWDA
 remove | A1ALMMISC_Unlock_Armor_OnePunchManS | KSIZ
 set | A1ALMMISC_Unlock_Armor_OnePunchManS | DATA\Value | 25
 set | A1ALMMISC_Unlock_Armor_OnePunchManS | DATA\Weight | 0
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Armor_Parrying
+set | A1ALMMISC_Unlock_Armor_Parrying | FULL | CLM Holotape: Parrying (Armour)
+set | A1ALMMISC_Unlock_Armor_Parrying | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMMISC_Unlock_Armor_Parrying | Model\MODT
+remove | A1ALMMISC_Unlock_Armor_Parrying | KWDA
+remove | A1ALMMISC_Unlock_Armor_Parrying | KSIZ
+set | A1ALMMISC_Unlock_Armor_Parrying | DATA\Value | 25
+set | A1ALMMISC_Unlock_Armor_Parrying | DATA\Weight | 0
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Armor_Plating
 set | A1ALMMISC_Unlock_Armor_Plating | FULL | CLM Holotape: Plating (Armour)
 set | A1ALMMISC_Unlock_Armor_Plating | Model\MODL | Props\Holotape_Prop.nif
@@ -233,6 +241,14 @@ remove | A1ALMMISC_Unlock_Armor_Refilling | KWDA
 remove | A1ALMMISC_Unlock_Armor_Refilling | KSIZ
 set | A1ALMMISC_Unlock_Armor_Refilling | DATA\Value | 25
 set | A1ALMMISC_Unlock_Armor_Refilling | DATA\Weight | 0
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Armor_Reflexes
+set | A1ALMMISC_Unlock_Armor_Reflexes | FULL | CLM Holotape: Reflexes (Armour)
+set | A1ALMMISC_Unlock_Armor_Reflexes | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMMISC_Unlock_Armor_Reflexes | Model\MODT
+remove | A1ALMMISC_Unlock_Armor_Reflexes | KWDA
+remove | A1ALMMISC_Unlock_Armor_Reflexes | KSIZ
+set | A1ALMMISC_Unlock_Armor_Reflexes | DATA\Value | 25
+set | A1ALMMISC_Unlock_Armor_Reflexes | DATA\Weight | 0
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Armor_ShavkaSExplosiveStriking
 set | A1ALMMISC_Unlock_Armor_ShavkaSExplosiveStriking | FULL | CLM Holotape: Shavka's Explosive Striking (Armour)
 set | A1ALMMISC_Unlock_Armor_ShavkaSExplosiveStriking | Model\MODL | Props\Holotape_Prop.nif
@@ -353,6 +369,14 @@ remove | A1ALMMISC_Unlock_Weapon_Concentratin | KWDA
 remove | A1ALMMISC_Unlock_Weapon_Concentratin | KSIZ
 set | A1ALMMISC_Unlock_Weapon_Concentratin | DATA\Value | 25
 set | A1ALMMISC_Unlock_Weapon_Concentratin | DATA\Weight | 0
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Weapon_ConditionalDamage
+set | A1ALMMISC_Unlock_Weapon_ConditionalDamage | FULL | CLM Holotape: Conditional damage (Weapon)
+set | A1ALMMISC_Unlock_Weapon_ConditionalDamage | Model\MODL | Props\Holotape_Prop.nif
+remove | A1ALMMISC_Unlock_Weapon_ConditionalDamage | Model\MODT
+remove | A1ALMMISC_Unlock_Weapon_ConditionalDamage | KWDA
+remove | A1ALMMISC_Unlock_Weapon_ConditionalDamage | KSIZ
+set | A1ALMMISC_Unlock_Weapon_ConditionalDamage | DATA\Value | 25
+set | A1ALMMISC_Unlock_Weapon_ConditionalDamage | DATA\Weight | 0
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_Unlock_Weapon_Curios
 set | A1ALMMISC_Unlock_Weapon_Curios | FULL | CLM Holotape: Curios (Weapon)
 set | A1ALMMISC_Unlock_Weapon_Curios | Model\MODL | Props\Holotape_Prop.nif
@@ -1271,6 +1295,16 @@ set | A1ALMMISC_LooseMod_Armor_Ironclad | FULL | CLM: Ironclad
 set | A1ALMMISC_LooseMod_Armor_Ironclad | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Armor_Ironclad | LNAM | @A1ALMMISC_LooseMod_Armor_Ironclad
 copy | @co_A1ALMOMOD_Legendary_Armor_Ironclad | co_A1ALMOMOD_Legendary_Armor_Ironclad_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_JunkiesPlating
+set | A1ALMMISC_LooseMod_Armor_JunkiesPlating | FULL | CLM: Junkie's Platin'
+set | A1ALMMISC_LooseMod_Armor_JunkiesPlating | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_JunkiesPlating | LNAM | @A1ALMMISC_LooseMod_Armor_JunkiesPlating
+copy | @co_A1ALMOMOD_Legendary_Armor_JunkiesPlating | co_A1ALMOMOD_Legendary_Armor_JunkiesPlating_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Streaking
+set | A1ALMMISC_LooseMod_Armor_Streaking | FULL | CLM: Streakin'
+set | A1ALMMISC_LooseMod_Armor_Streaking | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Streaking | LNAM | @A1ALMMISC_LooseMod_Armor_Streaking
+copy | @co_A1ALMOMOD_Legendary_Armor_Streaking | co_A1ALMOMOD_Legendary_Armor_Streaking_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Underdogs
 set | A1ALMMISC_LooseMod_Armor_Underdogs | FULL | CLM: Underdog's
 set | A1ALMMISC_LooseMod_Armor_Underdogs | DATA\Value | 500
@@ -1291,6 +1325,26 @@ set | A1ALMMISC_LooseMod_Armor_Scavengers | FULL | CLM: Scavenger's
 set | A1ALMMISC_LooseMod_Armor_Scavengers | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Armor_Scavengers | LNAM | @A1ALMMISC_LooseMod_Armor_Scavengers
 copy | @co_A1ALMOMOD_Legendary_Armor_Scavengers | co_A1ALMOMOD_Legendary_Armor_Scavengers_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_LightFingered
+set | A1ALMMISC_LooseMod_Armor_LightFingered | FULL | CLM: Light-Fingered
+set | A1ALMMISC_LooseMod_Armor_LightFingered | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_LightFingered | LNAM | @A1ALMMISC_LooseMod_Armor_LightFingered
+copy | @co_A1ALMOMOD_Legendary_Armor_LightFingered | co_A1ALMOMOD_Legendary_Armor_LightFingered_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PartPicking
+set | A1ALMMISC_LooseMod_Armor_PartPicking | FULL | CLM: Part Pickin'
+set | A1ALMMISC_LooseMod_Armor_PartPicking | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_PartPicking | LNAM | @A1ALMMISC_LooseMod_Armor_PartPicking
+copy | @co_A1ALMOMOD_Legendary_Armor_PartPicking | co_A1ALMOMOD_Legendary_Armor_PartPicking_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_SnackPowered_Food
+set | A1ALMMISC_LooseMod_Armor_SnackPowered_Food | FULL | CLM: Snack-Powered (Food)
+set | A1ALMMISC_LooseMod_Armor_SnackPowered_Food | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_SnackPowered_Food | LNAM | @A1ALMMISC_LooseMod_Armor_SnackPowered_Food
+copy | @co_A1ALMOMOD_Legendary_Armor_SnackPowered_Food | co_A1ALMOMOD_Legendary_Armor_SnackPowered_Food_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_SnackPowered_Nuka
+set | A1ALMMISC_LooseMod_Armor_SnackPowered_Nuka | FULL | CLM: Snack-Powered (Nuka)
+set | A1ALMMISC_LooseMod_Armor_SnackPowered_Nuka | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_SnackPowered_Nuka | LNAM | @A1ALMMISC_LooseMod_Armor_SnackPowered_Nuka
+copy | @co_A1ALMOMOD_Legendary_Armor_SnackPowered_Nuka | co_A1ALMOMOD_Legendary_Armor_SnackPowered_Nuka_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_DevilsDue
 set | A1ALMMISC_LooseMod_Armor_DevilsDue | FULL | CLM: Devil's Due
 set | A1ALMMISC_LooseMod_Armor_DevilsDue | DATA\Value | 1500
@@ -1316,6 +1370,11 @@ set | A1ALMMISC_LooseMod_Armour_StimpakSelfHeal_AidPatch | FULL | CLM: Aid Patch
 set | A1ALMMISC_LooseMod_Armour_StimpakSelfHeal_AidPatch | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Armour_StimpakSelfHeal_AidPatch | LNAM | @A1ALMMISC_LooseMod_Armour_StimpakSelfHeal_AidPatch
 copy | @co_A1ALMOMOD_Legendary_Armour_StimpakSelfHeal_AidPatch | co_A1ALMOMOD_Legendary_Armour_StimpakSelfHeal_AidPatch_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_AdrenalineRushing
+set | A1ALMMISC_LooseMod_Armor_AdrenalineRushing | FULL | CLM: Adrenaline Rushin'
+set | A1ALMMISC_LooseMod_Armor_AdrenalineRushing | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_AdrenalineRushing | LNAM | @A1ALMMISC_LooseMod_Armor_AdrenalineRushing
+copy | @co_A1ALMOMOD_Legendary_Armor_AdrenalineRushing | co_A1ALMOMOD_Legendary_Armor_AdrenalineRushing_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Bloodthirsty
 set | A1ALMMISC_LooseMod_Armor_Bloodthirsty | FULL | CLM: Bloodthirsty
 set | A1ALMMISC_LooseMod_Armor_Bloodthirsty | DATA\Value | 200
@@ -1636,6 +1695,71 @@ set | A1ALMMISC_LooseMod_Armor_OnePunchMans | FULL | CLM: One Punch Man's
 set | A1ALMMISC_LooseMod_Armor_OnePunchMans | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Armor_OnePunchMans | LNAM | @A1ALMMISC_LooseMod_Armor_OnePunchMans
 copy | @co_A1ALMOMOD_Legendary_Armor_OnePunchMans | co_A1ALMOMOD_Legendary_Armor_OnePunchMans_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Bleed
+set | A1ALMMISC_LooseMod_Armor_Parrying_Bleed | FULL | CLM: Parryin' (Bleed)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Bleed | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Bleed | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Bleed
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Bleed | co_A1ALMOMOD_Legendary_Armor_Parrying_Bleed_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Disarm
+set | A1ALMMISC_LooseMod_Armor_Parrying_Disarm | FULL | CLM: Parryin' (Disarm)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Disarm | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Disarm | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Disarm
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Disarm | co_A1ALMOMOD_Legendary_Armor_Parrying_Disarm_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Elements
+set | A1ALMMISC_LooseMod_Armor_Parrying_Elements | FULL | CLM: Parryin' (Elements)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Elements | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Elements | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Elements
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Elements | co_A1ALMOMOD_Legendary_Armor_Parrying_Elements_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Fire
+set | A1ALMMISC_LooseMod_Armor_Parrying_Fire | FULL | CLM: Parryin' (Fire)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Fire | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Fire | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Fire
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Fire | co_A1ALMOMOD_Legendary_Armor_Parrying_Fire_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Freeze
+set | A1ALMMISC_LooseMod_Armor_Parrying_Freeze | FULL | CLM: Parryin' (Freeze)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Freeze | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Freeze | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Freeze
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Freeze | co_A1ALMOMOD_Legendary_Armor_Parrying_Freeze_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Frenzy
+set | A1ALMMISC_LooseMod_Armor_Parrying_Frenzy | FULL | CLM: Parryin' (Frenzy)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Frenzy | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Frenzy | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Frenzy
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Frenzy | co_A1ALMOMOD_Legendary_Armor_Parrying_Frenzy_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Knockdown
+set | A1ALMMISC_LooseMod_Armor_Parrying_Knockdown | FULL | CLM: Parryin' (Knockdown)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Knockdown | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Knockdown | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Knockdown
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Knockdown | co_A1ALMOMOD_Legendary_Armor_Parrying_Knockdown_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Poison
+set | A1ALMMISC_LooseMod_Armor_Parrying_Poison | FULL | CLM: Parryin' (Poison)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Poison | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Poison | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Poison
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Poison | co_A1ALMOMOD_Legendary_Armor_Parrying_Poison_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Rad
+set | A1ALMMISC_LooseMod_Armor_Parrying_Rad | FULL | CLM: Parryin' (Rad)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Rad | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Rad | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Rad
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Rad | co_A1ALMOMOD_Legendary_Armor_Parrying_Rad_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Shock
+set | A1ALMMISC_LooseMod_Armor_Parrying_Shock | FULL | CLM: Parryin' (Shock)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Shock | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Shock | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Shock
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Shock | co_A1ALMOMOD_Legendary_Armor_Parrying_Shock_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Spook
+set | A1ALMMISC_LooseMod_Armor_Parrying_Spook | FULL | CLM: Parryin' (Spook)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Spook | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Parrying_Spook | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Spook
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Spook | co_A1ALMOMOD_Legendary_Armor_Parrying_Spook_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Pacify
+set | A1ALMMISC_LooseMod_Armor_Parrying_Pacify | FULL | CLM: Parryin' (Pacify)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Pacify | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Armor_Parrying_Pacify | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Pacify
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Pacify | co_A1ALMOMOD_Legendary_Armor_Parrying_Pacify_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Parrying_Paralyze
+set | A1ALMMISC_LooseMod_Armor_Parrying_Paralyze | FULL | CLM: Parryin' (Paralyzed)
+set | A1ALMMISC_LooseMod_Armor_Parrying_Paralyze | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Armor_Parrying_Paralyze | LNAM | @A1ALMMISC_LooseMod_Armor_Parrying_Paralyze
+copy | @co_A1ALMOMOD_Legendary_Armor_Parrying_Paralyze | co_A1ALMOMOD_Legendary_Armor_Parrying_Paralyze_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_BallisticProtection_25P
 set | A1ALMMISC_LooseMod_Armor_BallisticProtection_25P | FULL | CLM: Ballistic Protection (Light)
 set | A1ALMMISC_LooseMod_Armor_BallisticProtection_25P | DATA\Value | 75
@@ -1811,6 +1935,56 @@ set | A1ALMMISC_LooseMod_Armor_PerkV_Refilling_Variant_50P | FULL | CLM: Refilli
 set | A1ALMMISC_LooseMod_Armor_PerkV_Refilling_Variant_50P | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Variant_50P | LNAM | @A1ALMMISC_LooseMod_Armor_PerkV_Refilling_Variant_50P
 copy | @co_A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Variant_50P | co_A1ALMOMOD_Legendary_Armor_PerkV_Refilling_Variant_50P_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Adapting
+set | A1ALMMISC_LooseMod_Armor_Adapting | FULL | CLM: Adaptin'
+set | A1ALMMISC_LooseMod_Armor_Adapting | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Adapting | LNAM | @A1ALMMISC_LooseMod_Armor_Adapting
+copy | @co_A1ALMOMOD_Legendary_Armor_Adapting | co_A1ALMOMOD_Legendary_Armor_Adapting_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_BetterPartOfValour
+set | A1ALMMISC_LooseMod_Armor_BetterPartOfValour | FULL | CLM: Better Part of Valour
+set | A1ALMMISC_LooseMod_Armor_BetterPartOfValour | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_BetterPartOfValour | LNAM | @A1ALMMISC_LooseMod_Armor_BetterPartOfValour
+copy | @co_A1ALMOMOD_Legendary_Armor_BetterPartOfValour | co_A1ALMOMOD_Legendary_Armor_BetterPartOfValour_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_CallingInAFavour
+set | A1ALMMISC_LooseMod_Armor_CallingInAFavour | FULL | CLM: Callin' in a Favour
+set | A1ALMMISC_LooseMod_Armor_CallingInAFavour | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_CallingInAFavour | LNAM | @A1ALMMISC_LooseMod_Armor_CallingInAFavour
+copy | @co_A1ALMOMOD_Legendary_Armor_CallingInAFavour | co_A1ALMOMOD_Legendary_Armor_CallingInAFavour_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Cloaking
+set | A1ALMMISC_LooseMod_Armor_Cloaking | FULL | CLM: Cloakin'
+set | A1ALMMISC_LooseMod_Armor_Cloaking | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Cloaking | LNAM | @A1ALMMISC_LooseMod_Armor_Cloaking
+copy | @co_A1ALMOMOD_Legendary_Armor_Cloaking | co_A1ALMOMOD_Legendary_Armor_Cloaking_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_ColdShoulder
+set | A1ALMMISC_LooseMod_Armor_ColdShoulder | FULL | CLM: Cold Shoulder
+set | A1ALMMISC_LooseMod_Armor_ColdShoulder | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_ColdShoulder | LNAM | @A1ALMMISC_LooseMod_Armor_ColdShoulder
+copy | @co_A1ALMOMOD_Legendary_Armor_ColdShoulder | co_A1ALMOMOD_Legendary_Armor_ColdShoulder_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_InspiringDefence
+set | A1ALMMISC_LooseMod_Armor_InspiringDefence | FULL | CLM: Inspirin' Defence
+set | A1ALMMISC_LooseMod_Armor_InspiringDefence | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_InspiringDefence | LNAM | @A1ALMMISC_LooseMod_Armor_InspiringDefence
+copy | @co_A1ALMOMOD_Legendary_Armor_InspiringDefence | co_A1ALMOMOD_Legendary_Armor_InspiringDefence_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PainFuelled
+set | A1ALMMISC_LooseMod_Armor_PainFuelled | FULL | CLM: Pain-Fuelled
+set | A1ALMMISC_LooseMod_Armor_PainFuelled | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_PainFuelled | LNAM | @A1ALMMISC_LooseMod_Armor_PainFuelled
+copy | @co_A1ALMOMOD_Legendary_Armor_PainFuelled | co_A1ALMOMOD_Legendary_Armor_PainFuelled_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PanicButton
+set | A1ALMMISC_LooseMod_Armor_PanicButton | FULL | CLM: Panic Button
+set | A1ALMMISC_LooseMod_Armor_PanicButton | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_PanicButton | LNAM | @A1ALMMISC_LooseMod_Armor_PanicButton
+copy | @co_A1ALMOMOD_Legendary_Armor_PanicButton | co_A1ALMOMOD_Legendary_Armor_PanicButton_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Snitching
+set | A1ALMMISC_LooseMod_Armor_Snitching | FULL | CLM: Snitchin'
+set | A1ALMMISC_LooseMod_Armor_Snitching | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Snitching | LNAM | @A1ALMMISC_LooseMod_Armor_Snitching
+copy | @co_A1ALMOMOD_Legendary_Armor_Snitching | co_A1ALMOMOD_Legendary_Armor_Snitching_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_Stinking
+set | A1ALMMISC_LooseMod_Armor_Stinking | FULL | CLM: Stinkin'
+set | A1ALMMISC_LooseMod_Armor_Stinking | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_Stinking | LNAM | @A1ALMMISC_LooseMod_Armor_Stinking
+copy | @co_A1ALMOMOD_Legendary_Armor_Stinking | co_A1ALMOMOD_Legendary_Armor_Stinking_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_ExplosiveMelee_Base_Explosive
 set | A1ALMMISC_LooseMod_Armor_ExplosiveMelee_Base_Explosive | FULL | CLM: Shavka's Explosive Striking
 set | A1ALMMISC_LooseMod_Armor_ExplosiveMelee_Base_Explosive | DATA\Value | 200
@@ -2036,6 +2210,11 @@ set | A1ALMMISC_LooseMod_Armor_StaticCharged | FULL | CLM: Static Charged
 set | A1ALMMISC_LooseMod_Armor_StaticCharged | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Armor_StaticCharged | LNAM | @A1ALMMISC_LooseMod_Armor_StaticCharged
 copy | @co_A1ALMOMOD_Legendary_Armor_StaticCharged | co_A1ALMOMOD_Legendary_Armor_StaticCharged_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed
+set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed | FULL | CLM: Barbed Wirin'
+set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed | LNAM | @A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed
+copy | @co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed | co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Disarm
 set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Disarm | FULL | CLM: Untouchable (Disarm)
 set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Disarm | DATA\Value | 200
@@ -2086,6 +2265,11 @@ set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Spook | FULL | CLM: Untouchable
 set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Spook | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Spook | LNAM | @A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Spook
 copy | @co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Spook | co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Spook_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed_Razor
+set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed_Razor | FULL | CLM: Razor-Plated
+set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed_Razor | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed_Razor | LNAM | @A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Bleed_Razor
+copy | @co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed_Razor | co_A1ALMOMOD_Legendary_Armor_PerkV_Untouchable_Bleed_Razor_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Pacify
 set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Pacify | FULL | CLM: Untouchable (Pacify)
 set | A1ALMMISC_LooseMod_Armor_PerkV_Untouchable_Pacify | DATA\Value | 1500
@@ -2266,6 +2450,61 @@ set | A1ALMMISC_LooseMod_Weapon_Time_Variant_Slow_Constant | FULL | CLM: Concent
 set | A1ALMMISC_LooseMod_Weapon_Time_Variant_Slow_Constant | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Weapon_Time_Variant_Slow_Constant | LNAM | @A1ALMMISC_LooseMod_Weapon_Time_Variant_Slow_Constant
 copy | @co_A1ALMOMOD_Legendary_Weapon_Time_Variant_Slow_Constant | co_A1ALMOMOD_Legendary_Weapon_Time_Variant_Slow_Constant_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_BoneCollecting
+set | A1ALMMISC_LooseMod_Weapon_BoneCollecting | FULL | CLM: Bone Collectin'
+set | A1ALMMISC_LooseMod_Weapon_BoneCollecting | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_BoneCollecting | LNAM | @A1ALMMISC_LooseMod_Weapon_BoneCollecting
+copy | @co_A1ALMOMOD_Legendary_Weapon_BoneCollecting | co_A1ALMOMOD_Legendary_Weapon_BoneCollecting_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_ChargedUp
+set | A1ALMMISC_LooseMod_Weapon_ChargedUp | FULL | CLM: Charged Up
+set | A1ALMMISC_LooseMod_Weapon_ChargedUp | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_ChargedUp | LNAM | @A1ALMMISC_LooseMod_Weapon_ChargedUp
+copy | @co_A1ALMOMOD_Legendary_Weapon_ChargedUp | co_A1ALMOMOD_Legendary_Weapon_ChargedUp_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Frostbiting
+set | A1ALMMISC_LooseMod_Weapon_Frostbiting | FULL | CLM: Frostbitin'
+set | A1ALMMISC_LooseMod_Weapon_Frostbiting | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Frostbiting | LNAM | @A1ALMMISC_LooseMod_Weapon_Frostbiting
+copy | @co_A1ALMOMOD_Legendary_Weapon_Frostbiting | co_A1ALMOMOD_Legendary_Weapon_Frostbiting_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_KillingSpree
+set | A1ALMMISC_LooseMod_Weapon_KillingSpree | FULL | CLM: Killin' Spree
+set | A1ALMMISC_LooseMod_Weapon_KillingSpree | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_KillingSpree | LNAM | @A1ALMMISC_LooseMod_Weapon_KillingSpree
+copy | @co_A1ALMOMOD_Legendary_Weapon_KillingSpree | co_A1ALMOMOD_Legendary_Weapon_KillingSpree_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Kindling
+set | A1ALMMISC_LooseMod_Weapon_Kindling | FULL | CLM: Kindlin'
+set | A1ALMMISC_LooseMod_Weapon_Kindling | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Kindling | LNAM | @A1ALMMISC_LooseMod_Weapon_Kindling
+copy | @co_A1ALMOMOD_Legendary_Weapon_Kindling | co_A1ALMOMOD_Legendary_Weapon_Kindling_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_LadyLucks
+set | A1ALMMISC_LooseMod_Weapon_LadyLucks | FULL | CLM: Lady Luck's
+set | A1ALMMISC_LooseMod_Weapon_LadyLucks | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_LadyLucks | LNAM | @A1ALMMISC_LooseMod_Weapon_LadyLucks
+copy | @co_A1ALMOMOD_Legendary_Weapon_LadyLucks | co_A1ALMOMOD_Legendary_Weapon_LadyLucks_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_LongShot
+set | A1ALMMISC_LooseMod_Weapon_LongShot | FULL | CLM: Long Shot'n
+set | A1ALMMISC_LooseMod_Weapon_LongShot | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_LongShot | LNAM | @A1ALMMISC_LooseMod_Weapon_LongShot
+copy | @co_A1ALMOMOD_Legendary_Weapon_LongShot | co_A1ALMOMOD_Legendary_Weapon_LongShot_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_MercyKilling
+set | A1ALMMISC_LooseMod_Weapon_MercyKilling | FULL | CLM: Mercy Killin'
+set | A1ALMMISC_LooseMod_Weapon_MercyKilling | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_MercyKilling | LNAM | @A1ALMMISC_LooseMod_Weapon_MercyKilling
+copy | @co_A1ALMOMOD_Legendary_Weapon_MercyKilling | co_A1ALMOMOD_Legendary_Weapon_MercyKilling_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Outnumbered
+set | A1ALMMISC_LooseMod_Weapon_Outnumbered | FULL | CLM: Outnumbered
+set | A1ALMMISC_LooseMod_Weapon_Outnumbered | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Outnumbered | LNAM | @A1ALMMISC_LooseMod_Weapon_Outnumbered
+copy | @co_A1ALMOMOD_Legendary_Weapon_Outnumbered | co_A1ALMOMOD_Legendary_Weapon_Outnumbered_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_PointBlank
+set | A1ALMMISC_LooseMod_Weapon_PointBlank | FULL | CLM: Point Blank
+set | A1ALMMISC_LooseMod_Weapon_PointBlank | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_PointBlank | LNAM | @A1ALMMISC_LooseMod_Weapon_PointBlank
+copy | @co_A1ALMOMOD_Legendary_Weapon_PointBlank | co_A1ALMOMOD_Legendary_Weapon_PointBlank_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_VenomChasing
+set | A1ALMMISC_LooseMod_Weapon_VenomChasing | FULL | CLM: Venom Chasin'
+set | A1ALMMISC_LooseMod_Weapon_VenomChasing | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_VenomChasing | LNAM | @A1ALMMISC_LooseMod_Weapon_VenomChasing
+copy | @co_A1ALMOMOD_Legendary_Weapon_VenomChasing | co_A1ALMOMOD_Legendary_Weapon_VenomChasing_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Assaultrons
 set | A1ALMMISC_LooseMod_Weapon_Assaultrons | FULL | CLM: Salvaged Assaultron's Beaming
 set | A1ALMMISC_LooseMod_Weapon_Assaultrons | DATA\Value | 200
@@ -3436,6 +3675,11 @@ set | A1ALMMISC_LooseMod_Weapon_Recoilless_Variant_SpecialOps | FULL | CLM: Spec
 set | A1ALMMISC_LooseMod_Weapon_Recoilless_Variant_SpecialOps | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_SpecialOps | LNAM | @A1ALMMISC_LooseMod_Weapon_Recoilless_Variant_SpecialOps
 copy | @co_A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_SpecialOps | co_A1ALMOMOD_Legendary_Weapon_Recoilless_Variant_SpecialOps_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_ProtectronsGlare
+set | A1ALMMISC_LooseMod_Weapon_ProtectronsGlare | FULL | CLM: Protectron's Glare
+set | A1ALMMISC_LooseMod_Weapon_ProtectronsGlare | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_ProtectronsGlare | LNAM | @A1ALMMISC_LooseMod_Weapon_ProtectronsGlare
+copy | @co_A1ALMOMOD_Legendary_Weapon_ProtectronsGlare | co_A1ALMOMOD_Legendary_Weapon_ProtectronsGlare_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Scattering_Base_RedLaser
 set | A1ALMMISC_LooseMod_Weapon_Scattering_Base_RedLaser | FULL | CLM: Scattering (Red Laser)
 set | A1ALMMISC_LooseMod_Weapon_Scattering_Base_RedLaser | DATA\Value | 200
@@ -4291,16 +4535,16 @@ set | A1ALMMISC_LooseMod_Weapon_BloodyMessMaxed | FULL | CLM: Bloody Messy
 set | A1ALMMISC_LooseMod_Weapon_BloodyMessMaxed | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Weapon_BloodyMessMaxed | LNAM | @A1ALMMISC_LooseMod_Weapon_BloodyMessMaxed
 copy | @co_A1ALMOMOD_Legendary_Weapon_BloodyMessMaxed | co_A1ALMOMOD_Legendary_Weapon_BloodyMessMaxed_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_CinematicExcellence
+set | A1ALMMISC_LooseMod_Weapon_CinematicExcellence | FULL | CLM: Cinematic Excellence
+set | A1ALMMISC_LooseMod_Weapon_CinematicExcellence | DATA\Value | 75
+set | A1ALMOMOD_Legendary_Weapon_CinematicExcellence | LNAM | @A1ALMMISC_LooseMod_Weapon_CinematicExcellence
+copy | @co_A1ALMOMOD_Legendary_Weapon_CinematicExcellence | co_A1ALMOMOD_Legendary_Weapon_CinematicExcellence_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Silenced
 set | A1ALMMISC_LooseMod_Weapon_Silenced | FULL | CLM: Pre-Suppressed
 set | A1ALMMISC_LooseMod_Weapon_Silenced | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Weapon_Silenced | LNAM | @A1ALMMISC_LooseMod_Weapon_Silenced
 copy | @co_A1ALMOMOD_Legendary_Weapon_Silenced | co_A1ALMOMOD_Legendary_Weapon_Silenced_Unlocked
-copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_CinematicExcellence
-set | A1ALMMISC_LooseMod_Weapon_CinematicExcellence | FULL | CLM: Cinematic Excellence (CE Test)
-set | A1ALMMISC_LooseMod_Weapon_CinematicExcellence | DATA\Value | 200
-set | A1ALMOMOD_Legendary_Weapon_CinematicExcellence | LNAM | @A1ALMMISC_LooseMod_Weapon_CinematicExcellence
-copy | @co_A1ALMOMOD_Legendary_Weapon_CinematicExcellence | co_A1ALMOMOD_Legendary_Weapon_CinematicExcellence_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Disarming
 set | A1ALMMISC_LooseMod_Weapon_Disarming | FULL | CLM: Disarmin'
 set | A1ALMMISC_LooseMod_Weapon_Disarming | DATA\Value | 200
@@ -4311,16 +4555,56 @@ set | A1ALMMISC_LooseMod_Weapon_Disheartening | FULL | CLM: Disheartenin'
 set | A1ALMMISC_LooseMod_Weapon_Disheartening | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Weapon_Disheartening | LNAM | @A1ALMMISC_LooseMod_Weapon_Disheartening
 copy | @co_A1ALMOMOD_Legendary_Weapon_Disheartening | co_A1ALMOMOD_Legendary_Weapon_Disheartening_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_DoomBringing
+set | A1ALMMISC_LooseMod_Weapon_DoomBringing | FULL | CLM: Doom-Bringin'
+set | A1ALMMISC_LooseMod_Weapon_DoomBringing | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_DoomBringing | LNAM | @A1ALMMISC_LooseMod_Weapon_DoomBringing
+copy | @co_A1ALMOMOD_Legendary_Weapon_DoomBringing | co_A1ALMOMOD_Legendary_Weapon_DoomBringing_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Energizing
 set | A1ALMMISC_LooseMod_Weapon_Energizing | FULL | CLM: Energizin'
 set | A1ALMMISC_LooseMod_Weapon_Energizing | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Weapon_Energizing | LNAM | @A1ALMMISC_LooseMod_Weapon_Energizing
 copy | @co_A1ALMOMOD_Legendary_Weapon_Energizing | co_A1ALMOMOD_Legendary_Weapon_Energizing_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Fracturing
+set | A1ALMMISC_LooseMod_Weapon_Fracturing | FULL | CLM: Fracturin'
+set | A1ALMMISC_LooseMod_Weapon_Fracturing | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Fracturing | LNAM | @A1ALMMISC_LooseMod_Weapon_Fracturing
+copy | @co_A1ALMOMOD_Legendary_Weapon_Fracturing | co_A1ALMOMOD_Legendary_Weapon_Fracturing_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Ghosting
+set | A1ALMMISC_LooseMod_Weapon_Ghosting | FULL | CLM: Ghostin'
+set | A1ALMMISC_LooseMod_Weapon_Ghosting | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Ghosting | LNAM | @A1ALMMISC_LooseMod_Weapon_Ghosting
+copy | @co_A1ALMOMOD_Legendary_Weapon_Ghosting | co_A1ALMOMOD_Legendary_Weapon_Ghosting_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Mesmerizing
+set | A1ALMMISC_LooseMod_Weapon_Mesmerizing | FULL | CLM: Mesmerizin'
+set | A1ALMMISC_LooseMod_Weapon_Mesmerizing | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Mesmerizing | LNAM | @A1ALMMISC_LooseMod_Weapon_Mesmerizing
+copy | @co_A1ALMOMOD_Legendary_Weapon_Mesmerizing | co_A1ALMOMOD_Legendary_Weapon_Mesmerizing_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_PartyPopping
+set | A1ALMMISC_LooseMod_Weapon_PartyPopping | FULL | CLM: Party Poppin'
+set | A1ALMMISC_LooseMod_Weapon_PartyPopping | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_PartyPopping | LNAM | @A1ALMMISC_LooseMod_Weapon_PartyPopping
+copy | @co_A1ALMOMOD_Legendary_Weapon_PartyPopping | co_A1ALMOMOD_Legendary_Weapon_PartyPopping_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_ShockingReloads
+set | A1ALMMISC_LooseMod_Weapon_ShockingReloads | FULL | CLM: Shockin' Reloads
+set | A1ALMMISC_LooseMod_Weapon_ShockingReloads | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_ShockingReloads | LNAM | @A1ALMMISC_LooseMod_Weapon_ShockingReloads
+copy | @co_A1ALMOMOD_Legendary_Weapon_ShockingReloads | co_A1ALMOMOD_Legendary_Weapon_ShockingReloads_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Slagging
+set | A1ALMMISC_LooseMod_Weapon_Slagging | FULL | CLM: Slaggin'
+set | A1ALMMISC_LooseMod_Weapon_Slagging | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_Slagging | LNAM | @A1ALMMISC_LooseMod_Weapon_Slagging
+copy | @co_A1ALMOMOD_Legendary_Weapon_Slagging | co_A1ALMOMOD_Legendary_Weapon_Slagging_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Terrifying
 set | A1ALMMISC_LooseMod_Weapon_Terrifying | FULL | CLM: Terrifyin'
 set | A1ALMMISC_LooseMod_Weapon_Terrifying | DATA\Value | 200
 set | A1ALMOMOD_Legendary_Weapon_Terrifying | LNAM | @A1ALMMISC_LooseMod_Weapon_Terrifying
 copy | @co_A1ALMOMOD_Legendary_Weapon_Terrifying | co_A1ALMOMOD_Legendary_Weapon_Terrifying_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_ArchimedesCalling
+set | A1ALMMISC_LooseMod_Weapon_ArchimedesCalling | FULL | CLM: Archimedes Callin'
+set | A1ALMMISC_LooseMod_Weapon_ArchimedesCalling | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Weapon_ArchimedesCalling | LNAM | @A1ALMMISC_LooseMod_Weapon_ArchimedesCalling
+copy | @co_A1ALMOMOD_Legendary_Weapon_ArchimedesCalling | co_A1ALMOMOD_Legendary_Weapon_ArchimedesCalling_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_DevilsDue
 set | A1ALMMISC_LooseMod_Weapon_DevilsDue | FULL | CLM: Devil's Due
 set | A1ALMMISC_LooseMod_Weapon_DevilsDue | DATA\Value | 1500
@@ -4419,6 +4703,8 @@ new | LVLI | A1ALMLL_Drop_Common_Standard_All
 new | LVLI | A1ALMLL_Gate_Common_Higher_All
 new | LVLI | A1ALMLL_Drop_Common_Higher_All
 new | LVLI | A1ALMLL_Pool_Uncommon_All
+new | LVLI | A1ALMLL_Pool_Uncommon_All_Part1
+new | LVLI | A1ALMLL_Pool_Uncommon_All_Part2
 new | LVLI | A1ALMLL_Gate_Uncommon_Low_All
 new | LVLI | A1ALMLL_Drop_Uncommon_Low_All
 new | LVLI | A1ALMLL_Gate_Uncommon_Standard_All

@@ -20,7 +20,11 @@
       "type": "text"
     },
     {
-      "text": "CLM Perks / Cheat Perks: add or remove the perks of the perk holotape.",
+      "text": "Perks / Cheat Perks: add or remove the perks of the perk holotape.",
+      "type": "text"
+    },
+    {
+      "text": "Debug log: record what happens to a text file, for a bug report. Off by default.",
       "type": "text"
     }
   ],
@@ -82,7 +86,7 @@
           "text": "Show all legendaries",
           "type": "switcher",
           "id": "bShowAll:Settings",
-          "help": "On: every legendary, as before 2.1. Off (default): the concise view, one legendary per group of similar effects; turn on single groups in the Concise view page.",
+          "help": "On: every legendary, as before 2.1, except the spawning ones (Show spawning legendaries). Off (default): the concise view, one legendary per group of similar effects; turn on single groups in the Concise view page.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -118,16 +122,7 @@
           "text": "Show spawning legendaries",
           "type": "switcher",
           "id": "bShowSpawn:Settings",
-          "help": "Show the legendaries that spawn creatures and people (each creature's plain Random spawn; the Concise view page's Legendary and boss spawns adds the rest). Off (default): hidden, unless Show all legendaries is on.",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Never show spawning legendaries",
-          "type": "switcher",
-          "id": "bHideSpawn:Settings",
-          "help": "Hide the legendaries that spawn creatures and people even with Show spawning legendaries or Show all legendaries on. Off (default).",
+          "help": "On: every legendary that spawns creatures and people. Off (default): none of them, whatever else is on. They never drop in loot mode.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -186,7 +181,7 @@
         {
           "text": "Plating",
           "type": "switcher",
-          "id": "bPick22:Picks",
+          "id": "bPick23:Picks",
           "help": "Show the 9 Plating legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -204,7 +199,7 @@
         {
           "text": "Shields",
           "type": "switcher",
-          "id": "bPick28:Picks",
+          "id": "bPick30:Picks",
           "help": "Show the 3 Shields legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -244,8 +239,8 @@
         {
           "text": "Untouchable",
           "type": "switcher",
-          "id": "bPick33:Picks",
-          "help": "Show the 13 Untouchable legendaries (armour) while Picker mode is on.",
+          "id": "bPick35:Picks",
+          "help": "Show the 15 Untouchable legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -253,7 +248,7 @@
         {
           "text": "Punching",
           "type": "switcher",
-          "id": "bPick24:Picks",
+          "id": "bPick25:Picks",
           "help": "Show the 10 Punching legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -262,7 +257,7 @@
         {
           "text": "Shavka's Explosive Striking",
           "type": "switcher",
-          "id": "bPick27:Picks",
+          "id": "bPick29:Picks",
           "help": "Show the 7 Shavka's Explosive Striking legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -280,7 +275,7 @@
         {
           "text": "Radiatin'",
           "type": "switcher",
-          "id": "bPick25:Picks",
+          "id": "bPick26:Picks",
           "help": "Show the 7 Radiatin' legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -305,6 +300,24 @@
           }
         },
         {
+          "text": "Parrying",
+          "type": "switcher",
+          "id": "bPick22:Picks",
+          "help": "Show the 13 Parrying legendaries (armour) while Picker mode is on.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "text": "Reflexes",
+          "type": "switcher",
+          "id": "bPick28:Picks",
+          "help": "Show the 10 Reflexes legendaries (armour) while Picker mode is on.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
           "text": "CLM Armour: Movement",
           "type": "section"
         },
@@ -320,7 +333,7 @@
         {
           "text": "Speedy",
           "type": "switcher",
-          "id": "bPick30:Picks",
+          "id": "bPick32:Picks",
           "help": "Show the 13 Speedy legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -360,7 +373,7 @@
         {
           "text": "Sight",
           "type": "switcher",
-          "id": "bPick29:Picks",
+          "id": "bPick31:Picks",
           "help": "Show the 5 Sight legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -369,7 +382,7 @@
         {
           "text": "Steady aim",
           "type": "switcher",
-          "id": "bPick31:Picks",
+          "id": "bPick33:Picks",
           "help": "Show the 7 Steady aim legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -428,7 +441,7 @@
           "text": "Grit",
           "type": "switcher",
           "id": "bPick11:Picks",
-          "help": "Show the 4 Grit legendaries (armour) while Picker mode is on.",
+          "help": "Show the 6 Grit legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -450,7 +463,7 @@
           "text": "Healing",
           "type": "switcher",
           "id": "bPick13:Picks",
-          "help": "Show the 10 Healing legendaries (armour) while Picker mode is on.",
+          "help": "Show the 11 Healing legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -477,7 +490,7 @@
           "text": "Handiwork",
           "type": "switcher",
           "id": "bPick12:Picks",
-          "help": "Show the 6 Handiwork legendaries (armour) while Picker mode is on.",
+          "help": "Show the 10 Handiwork legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -485,7 +498,7 @@
         {
           "text": "Power armour",
           "type": "switcher",
-          "id": "bPick23:Picks",
+          "id": "bPick24:Picks",
           "help": "Show the 6 Power armour legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -494,7 +507,7 @@
         {
           "text": "Refilling",
           "type": "switcher",
-          "id": "bPick26:Picks",
+          "id": "bPick27:Picks",
           "help": "Show the 3 Refilling legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -503,7 +516,7 @@
         {
           "text": "Surroundings",
           "type": "switcher",
-          "id": "bPick32:Picks",
+          "id": "bPick34:Picks",
           "help": "Show the 9 Surroundings legendaries (armour) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -516,7 +529,7 @@
         {
           "text": "Hurtin'",
           "type": "switcher",
-          "id": "bPick57:Picks",
+          "id": "bPick60:Picks",
           "help": "Show the 13 Hurtin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -525,7 +538,7 @@
         {
           "text": "Heavy hitters",
           "type": "switcher",
-          "id": "bPick56:Picks",
+          "id": "bPick59:Picks",
           "help": "Show the 10 Heavy hitters legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -534,7 +547,7 @@
         {
           "text": "Destroyer's",
           "type": "switcher",
-          "id": "bPick43:Picks",
+          "id": "bPick46:Picks",
           "help": "Show the 4 Destroyer's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -543,7 +556,7 @@
         {
           "text": "Savage",
           "type": "switcher",
-          "id": "bPick83:Picks",
+          "id": "bPick86:Picks",
           "help": "Show the 7 Savage legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -552,7 +565,7 @@
         {
           "text": "Forcible",
           "type": "switcher",
-          "id": "bPick50:Picks",
+          "id": "bPick53:Picks",
           "help": "Show the 3 Forcible legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -561,7 +574,7 @@
         {
           "text": "Fury",
           "type": "switcher",
-          "id": "bPick51:Picks",
+          "id": "bPick54:Picks",
           "help": "Show the 2 Fury legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -570,7 +583,7 @@
         {
           "text": "Slayer's",
           "type": "switcher",
-          "id": "bPick89:Picks",
+          "id": "bPick92:Picks",
           "help": "Show the 2 Slayer's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -579,7 +592,7 @@
         {
           "text": "Backstabbing",
           "type": "switcher",
-          "id": "bPick36:Picks",
+          "id": "bPick38:Picks",
           "help": "Show the 2 Backstabbing legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -588,7 +601,7 @@
         {
           "text": "Limb Breaker's",
           "type": "switcher",
-          "id": "bPick61:Picks",
+          "id": "bPick64:Picks",
           "help": "Show the 4 Limb Breaker's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -597,7 +610,7 @@
         {
           "text": "Relentless",
           "type": "switcher",
-          "id": "bPick80:Picks",
+          "id": "bPick83:Picks",
           "help": "Show the 3 Relentless legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -606,7 +619,7 @@
         {
           "text": "Forbidden (weapon)",
           "type": "switcher",
-          "id": "bPick49:Picks",
+          "id": "bPick52:Picks",
           "help": "Show the 5 Forbidden (weapon) legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -615,8 +628,17 @@
         {
           "text": "RoomClearing",
           "type": "switcher",
-          "id": "bPick82:Picks",
+          "id": "bPick85:Picks",
           "help": "Show the 1 RoomClearing legendaries (weapon) while Picker mode is on.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "text": "Conditional damage",
+          "type": "switcher",
+          "id": "bPick44:Picks",
+          "help": "Show the 11 Conditional damage legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -628,7 +650,7 @@
         {
           "text": "Elemental",
           "type": "switcher",
-          "id": "bPick45:Picks",
+          "id": "bPick48:Picks",
           "help": "Show the 10 Elemental legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -637,7 +659,7 @@
         {
           "text": "Fire",
           "type": "switcher",
-          "id": "bPick48:Picks",
+          "id": "bPick51:Picks",
           "help": "Show the 5 Fire legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -646,7 +668,7 @@
         {
           "text": "Cold",
           "type": "switcher",
-          "id": "bPick40:Picks",
+          "id": "bPick42:Picks",
           "help": "Show the 3 Cold legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -655,7 +677,7 @@
         {
           "text": "Shock",
           "type": "switcher",
-          "id": "bPick87:Picks",
+          "id": "bPick90:Picks",
           "help": "Show the 4 Shock legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -664,7 +686,7 @@
         {
           "text": "Poison and acid",
           "type": "switcher",
-          "id": "bPick73:Picks",
+          "id": "bPick76:Picks",
           "help": "Show the 3 Poison and acid legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -673,7 +695,7 @@
         {
           "text": "Bleeding",
           "type": "switcher",
-          "id": "bPick38:Picks",
+          "id": "bPick40:Picks",
           "help": "Show the 4 Bleeding legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -682,7 +704,7 @@
         {
           "text": "Energy",
           "type": "switcher",
-          "id": "bPick47:Picks",
+          "id": "bPick50:Picks",
           "help": "Show the 4 Energy legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -691,7 +713,7 @@
         {
           "text": "Alien tech",
           "type": "switcher",
-          "id": "bPick34:Picks",
+          "id": "bPick36:Picks",
           "help": "Show the 2 Alien tech legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -704,7 +726,7 @@
         {
           "text": "BioReactive Explosive",
           "type": "switcher",
-          "id": "bPick37:Picks",
+          "id": "bPick39:Picks",
           "help": "Show the 6 BioReactive Explosive legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -713,7 +735,7 @@
         {
           "text": "Havoc",
           "type": "switcher",
-          "id": "bPick55:Picks",
+          "id": "bPick58:Picks",
           "help": "Show the 8 Havoc legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -722,7 +744,7 @@
         {
           "text": "Rebounding",
           "type": "switcher",
-          "id": "bPick78:Picks",
+          "id": "bPick81:Picks",
           "help": "Show the 4 Rebounding legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -731,7 +753,7 @@
         {
           "text": "Spikes",
           "type": "switcher",
-          "id": "bPick108:Picks",
+          "id": "bPick111:Picks",
           "help": "Show the 2 Spikes legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -740,7 +762,7 @@
         {
           "text": "Garm's",
           "type": "switcher",
-          "id": "bPick52:Picks",
+          "id": "bPick55:Picks",
           "help": "Show the 2 Garm's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -749,7 +771,7 @@
         {
           "text": "Ultima Hecate's",
           "type": "switcher",
-          "id": "bPick114:Picks",
+          "id": "bPick117:Picks",
           "help": "Show the 2 Ultima Hecate's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -758,7 +780,7 @@
         {
           "text": "Liberty Prime's",
           "type": "switcher",
-          "id": "bPick60:Picks",
+          "id": "bPick63:Picks",
           "help": "Show the 2 Liberty Prime's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -771,7 +793,7 @@
         {
           "text": "Lobbin'",
           "type": "switcher",
-          "id": "bPick62:Picks",
+          "id": "bPick65:Picks",
           "help": "Show the 12 Lobbin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -780,7 +802,7 @@
         {
           "text": "Mine launchin'",
           "type": "switcher",
-          "id": "bPick65:Picks",
+          "id": "bPick68:Picks",
           "help": "Show the 6 Mine launchin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -789,7 +811,7 @@
         {
           "text": "Rocketin'",
           "type": "switcher",
-          "id": "bPick81:Picks",
+          "id": "bPick84:Picks",
           "help": "Show the 5 Rocketin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -798,7 +820,7 @@
         {
           "text": "Rainman's",
           "type": "switcher",
-          "id": "bPick77:Picks",
+          "id": "bPick80:Picks",
           "help": "Show the 5 Rainman's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -807,7 +829,7 @@
         {
           "text": "Splinterin'",
           "type": "switcher",
-          "id": "bPick109:Picks",
+          "id": "bPick112:Picks",
           "help": "Show the 6 Splinterin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -816,7 +838,7 @@
         {
           "text": "Seekin'",
           "type": "switcher",
-          "id": "bPick85:Picks",
+          "id": "bPick88:Picks",
           "help": "Show the 4 Seekin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -825,7 +847,7 @@
         {
           "text": "Ordnance",
           "type": "switcher",
-          "id": "bPick70:Picks",
+          "id": "bPick73:Picks",
           "help": "Show the 7 Ordnance legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -834,7 +856,7 @@
         {
           "text": "Hydra's Fang",
           "type": "switcher",
-          "id": "bPick58:Picks",
+          "id": "bPick61:Picks",
           "help": "Show the 4 Hydra's Fang legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -843,7 +865,7 @@
         {
           "text": "Nuka-Infused",
           "type": "switcher",
-          "id": "bPick68:Picks",
+          "id": "bPick71:Picks",
           "help": "Show the 4 Nuka-Infused legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -856,7 +878,7 @@
         {
           "text": "Paintball",
           "type": "switcher",
-          "id": "bPick71:Picks",
+          "id": "bPick74:Picks",
           "help": "Show the 6 Paintball legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -865,7 +887,7 @@
         {
           "text": "Pyrotechnical",
           "type": "switcher",
-          "id": "bPick75:Picks",
+          "id": "bPick78:Picks",
           "help": "Show the 9 Pyrotechnical legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -874,7 +896,7 @@
         {
           "text": "Trappin'",
           "type": "switcher",
-          "id": "bPick113:Picks",
+          "id": "bPick116:Picks",
           "help": "Show the 4 Trappin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -883,7 +905,7 @@
         {
           "text": "Weather Altering",
           "type": "switcher",
-          "id": "bPick117:Picks",
+          "id": "bPick120:Picks",
           "help": "Show the 3 Weather Altering legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -892,7 +914,7 @@
         {
           "text": "Moby-Dick's",
           "type": "switcher",
-          "id": "bPick66:Picks",
+          "id": "bPick69:Picks",
           "help": "Show the 1 Moby-Dick's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -905,7 +927,7 @@
         {
           "text": "Energized",
           "type": "switcher",
-          "id": "bPick46:Picks",
+          "id": "bPick49:Picks",
           "help": "Show the 10 Energized legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -914,7 +936,7 @@
         {
           "text": "Disintegratin'",
           "type": "switcher",
-          "id": "bPick44:Picks",
+          "id": "bPick47:Picks",
           "help": "Show the 10 Disintegratin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -923,7 +945,7 @@
         {
           "text": "Gauss conversions",
           "type": "switcher",
-          "id": "bPick53:Picks",
+          "id": "bPick56:Picks",
           "help": "Show the 4 Gauss conversions legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -932,7 +954,7 @@
         {
           "text": "Strikers",
           "type": "switcher",
-          "id": "bPick110:Picks",
+          "id": "bPick113:Picks",
           "help": "Show the 3 Strikers legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -941,8 +963,8 @@
         {
           "text": "Scattering",
           "type": "switcher",
-          "id": "bPick84:Picks",
-          "help": "Show the 3 Scattering legendaries (weapon) while Picker mode is on.",
+          "id": "bPick87:Picks",
+          "help": "Show the 4 Scattering legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -950,7 +972,7 @@
         {
           "text": "Curios",
           "type": "switcher",
-          "id": "bPick42:Picks",
+          "id": "bPick45:Picks",
           "help": "Show the 11 Curios legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -963,7 +985,7 @@
         {
           "text": "Performance tuning",
           "type": "switcher",
-          "id": "bPick72:Picks",
+          "id": "bPick75:Picks",
           "help": "Show the 8 Performance tuning legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -972,7 +994,7 @@
         {
           "text": "Quicker",
           "type": "switcher",
-          "id": "bPick76:Picks",
+          "id": "bPick79:Picks",
           "help": "Show the 6 Quicker legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -981,7 +1003,7 @@
         {
           "text": "Automatic",
           "type": "switcher",
-          "id": "bPick35:Picks",
+          "id": "bPick37:Picks",
           "help": "Show the 3 Automatic legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -990,7 +1012,7 @@
         {
           "text": "Recoilless",
           "type": "switcher",
-          "id": "bPick79:Picks",
+          "id": "bPick82:Picks",
           "help": "Show the 9 Recoilless legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -999,7 +1021,7 @@
         {
           "text": "Marksman",
           "type": "switcher",
-          "id": "bPick64:Picks",
+          "id": "bPick67:Picks",
           "help": "Show the 7 Marksman legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1008,7 +1030,7 @@
         {
           "text": "Gunslingers",
           "type": "switcher",
-          "id": "bPick54:Picks",
+          "id": "bPick57:Picks",
           "help": "Show the 3 Gunslingers legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1017,7 +1039,7 @@
         {
           "text": "Operator's",
           "type": "switcher",
-          "id": "bPick69:Picks",
+          "id": "bPick72:Picks",
           "help": "Show the 3 Operator's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1026,7 +1048,7 @@
         {
           "text": "Multi-shot",
           "type": "switcher",
-          "id": "bPick67:Picks",
+          "id": "bPick70:Picks",
           "help": "Show the 5 Multi-shot legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1035,7 +1057,7 @@
         {
           "text": "Shotgun Surgeon's",
           "type": "switcher",
-          "id": "bPick88:Picks",
+          "id": "bPick91:Picks",
           "help": "Show the 11 Shotgun Surgeon's legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1048,7 +1070,7 @@
         {
           "text": "Keltas' Factorium",
           "type": "switcher",
-          "id": "bPick59:Picks",
+          "id": "bPick62:Picks",
           "help": "Show the 5 Keltas' Factorium legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1057,7 +1079,7 @@
         {
           "text": "Synthesised Factorium",
           "type": "switcher",
-          "id": "bPick111:Picks",
+          "id": "bPick114:Picks",
           "help": "Show the 4 Synthesised Factorium legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1066,7 +1088,7 @@
         {
           "text": "Concentratin'",
           "type": "switcher",
-          "id": "bPick41:Picks",
+          "id": "bPick43:Picks",
           "help": "Show the 8 Concentratin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1075,7 +1097,7 @@
         {
           "text": "Vampiric",
           "type": "switcher",
-          "id": "bPick116:Picks",
+          "id": "bPick119:Picks",
           "help": "Show the 4 Vampiric legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1084,8 +1106,8 @@
         {
           "text": "Utility",
           "type": "switcher",
-          "id": "bPick115:Picks",
-          "help": "Show the 9 Utility legendaries (weapon) while Picker mode is on.",
+          "id": "bPick118:Picks",
+          "help": "Show the 17 Utility legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -1097,7 +1119,7 @@
         {
           "text": "Shavka's Explosive Striking",
           "type": "switcher",
-          "id": "bPick86:Picks",
+          "id": "bPick89:Picks",
           "help": "Show the 7 Shavka's Explosive Striking legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1106,7 +1128,7 @@
         {
           "text": "Thumpin'",
           "type": "switcher",
-          "id": "bPick112:Picks",
+          "id": "bPick115:Picks",
           "help": "Show the 2 Thumpin' legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1115,7 +1137,7 @@
         {
           "text": "Brawn",
           "type": "switcher",
-          "id": "bPick39:Picks",
+          "id": "bPick41:Picks",
           "help": "Show the 6 Brawn legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1124,7 +1146,7 @@
         {
           "text": "Majestically Swaggering",
           "type": "switcher",
-          "id": "bPick63:Picks",
+          "id": "bPick66:Picks",
           "help": "Show the 2 Majestically Swaggering legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1133,7 +1155,7 @@
         {
           "text": "Pushing",
           "type": "switcher",
-          "id": "bPick74:Picks",
+          "id": "bPick77:Picks",
           "help": "Show the 2 Pushing legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1146,7 +1168,7 @@
         {
           "text": "Aliens",
           "type": "switcher",
-          "id": "bPick90:Picks",
+          "id": "bPick93:Picks",
           "help": "Show the 1 Spawn: Aliens legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1155,7 +1177,7 @@
         {
           "text": "Far Harbor creatures",
           "type": "switcher",
-          "id": "bPick94:Picks",
+          "id": "bPick97:Picks",
           "help": "Show the 9 Spawn: Far Harbor creatures legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1164,7 +1186,7 @@
         {
           "text": "Ghouls",
           "type": "switcher",
-          "id": "bPick96:Picks",
+          "id": "bPick99:Picks",
           "help": "Show the 5 Spawn: Ghouls legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1173,7 +1195,7 @@
         {
           "text": "Insects",
           "type": "switcher",
-          "id": "bPick97:Picks",
+          "id": "bPick100:Picks",
           "help": "Show the 13 Spawn: Insects legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1182,7 +1204,7 @@
         {
           "text": "Mirelurks",
           "type": "switcher",
-          "id": "bPick100:Picks",
+          "id": "bPick103:Picks",
           "help": "Show the 9 Spawn: Mirelurks legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1191,7 +1213,7 @@
         {
           "text": "Nuka-World creatures",
           "type": "switcher",
-          "id": "bPick101:Picks",
+          "id": "bPick104:Picks",
           "help": "Show the 3 Spawn: Nuka-World creatures legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1200,7 +1222,7 @@
         {
           "text": "Super mutants",
           "type": "switcher",
-          "id": "bPick106:Picks",
+          "id": "bPick109:Picks",
           "help": "Show the 7 Spawn: Super mutants legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1209,7 +1231,7 @@
         {
           "text": "Wasteland beasts",
           "type": "switcher",
-          "id": "bPick107:Picks",
+          "id": "bPick110:Picks",
           "help": "Show the 14 Spawn: Wasteland beasts legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1222,7 +1244,7 @@
         {
           "text": "Automatron robots",
           "type": "switcher",
-          "id": "bPick91:Picks",
+          "id": "bPick94:Picks",
           "help": "Show the 14 Spawn: Automatron robots legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1231,7 +1253,7 @@
         {
           "text": "Brotherhood of Steel",
           "type": "switcher",
-          "id": "bPick92:Picks",
+          "id": "bPick95:Picks",
           "help": "Show the 6 Spawn: Brotherhood of Steel legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1240,7 +1262,7 @@
         {
           "text": "Friendly robots",
           "type": "switcher",
-          "id": "bPick95:Picks",
+          "id": "bPick98:Picks",
           "help": "Show the 4 Spawn: Friendly robots legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1249,7 +1271,7 @@
         {
           "text": "Institute",
           "type": "switcher",
-          "id": "bPick98:Picks",
+          "id": "bPick101:Picks",
           "help": "Show the 4 Spawn: Institute legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1258,7 +1280,7 @@
         {
           "text": "Nuka-World gangs",
           "type": "switcher",
-          "id": "bPick102:Picks",
+          "id": "bPick105:Picks",
           "help": "Show the 3 Spawn: Nuka-World gangs legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1267,7 +1289,7 @@
         {
           "text": "Raiders and gangs",
           "type": "switcher",
-          "id": "bPick103:Picks",
+          "id": "bPick106:Picks",
           "help": "Show the 11 Spawn: Raiders and gangs legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1276,7 +1298,7 @@
         {
           "text": "Railroad",
           "type": "switcher",
-          "id": "bPick104:Picks",
+          "id": "bPick107:Picks",
           "help": "Show the 1 Spawn: Railroad legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1285,7 +1307,7 @@
         {
           "text": "Robots",
           "type": "switcher",
-          "id": "bPick105:Picks",
+          "id": "bPick108:Picks",
           "help": "Show the 9 Spawn: Robots legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1294,7 +1316,7 @@
         {
           "text": "Minutemen",
           "type": "switcher",
-          "id": "bPick99:Picks",
+          "id": "bPick102:Picks",
           "help": "Show the 1 Spawn: Minutemen legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1303,7 +1325,7 @@
         {
           "text": "Children of Atom",
           "type": "switcher",
-          "id": "bPick93:Picks",
+          "id": "bPick96:Picks",
           "help": "Show the 1 Spawn: Children of Atom legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1326,7 +1348,7 @@
         {
           "text": "More damage (Weapon)",
           "type": "switcher",
-          "id": "bPick118:Picks",
+          "id": "bPick121:Picks",
           "help": "Show the whole \"More damage\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1335,7 +1357,7 @@
         {
           "text": "Situational damage (Weapon)",
           "type": "switcher",
-          "id": "bPick119:Picks",
+          "id": "bPick122:Picks",
           "help": "Show the whole \"Situational damage\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1344,7 +1366,7 @@
         {
           "text": "Elemental hits (Weapon)",
           "type": "switcher",
-          "id": "bPick120:Picks",
+          "id": "bPick123:Picks",
           "help": "Show the whole \"Elemental hits\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1353,7 +1375,7 @@
         {
           "text": "Lightning guns (Weapon)",
           "type": "switcher",
-          "id": "bPick121:Picks",
+          "id": "bPick124:Picks",
           "help": "Show the whole \"Lightning guns\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1362,7 +1384,7 @@
         {
           "text": "Handling (Weapon)",
           "type": "switcher",
-          "id": "bPick122:Picks",
+          "id": "bPick125:Picks",
           "help": "Show the whole \"Handling\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1371,7 +1393,7 @@
         {
           "text": "Recoil and range (Weapon)",
           "type": "switcher",
-          "id": "bPick123:Picks",
+          "id": "bPick126:Picks",
           "help": "Show the whole \"Recoil and range\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1380,7 +1402,7 @@
         {
           "text": "Armour piercing (Weapon)",
           "type": "switcher",
-          "id": "bPick124:Picks",
+          "id": "bPick127:Picks",
           "help": "Show the whole \"Armour piercing\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1389,7 +1411,7 @@
         {
           "text": "Extra projectiles (Weapon)",
           "type": "switcher",
-          "id": "bPick125:Picks",
+          "id": "bPick128:Picks",
           "help": "Show the whole \"Extra projectiles\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1398,7 +1420,7 @@
         {
           "text": "Self-loading ammo (Weapon)",
           "type": "switcher",
-          "id": "bPick126:Picks",
+          "id": "bPick129:Picks",
           "help": "Show the whole \"Self-loading ammo\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1407,7 +1429,7 @@
         {
           "text": "Explosive rounds (Weapon)",
           "type": "switcher",
-          "id": "bPick127:Picks",
+          "id": "bPick130:Picks",
           "help": "Show the whole \"Explosive rounds\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1416,7 +1438,7 @@
         {
           "text": "Missiles (Weapon)",
           "type": "switcher",
-          "id": "bPick128:Picks",
+          "id": "bPick131:Picks",
           "help": "Show the whole \"Missiles\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1425,7 +1447,7 @@
         {
           "text": "Grenades and mines (Weapon)",
           "type": "switcher",
-          "id": "bPick129:Picks",
+          "id": "bPick132:Picks",
           "help": "Show the whole \"Grenades and mines\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1434,7 +1456,7 @@
         {
           "text": "Traps (Weapon)",
           "type": "switcher",
-          "id": "bPick130:Picks",
+          "id": "bPick133:Picks",
           "help": "Show the whole \"Traps\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1443,7 +1465,7 @@
         {
           "text": "Laser conversions (Weapon)",
           "type": "switcher",
-          "id": "bPick131:Picks",
+          "id": "bPick134:Picks",
           "help": "Show the whole \"Laser conversions\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1452,7 +1474,7 @@
         {
           "text": "Weather (Weapon)",
           "type": "switcher",
-          "id": "bPick132:Picks",
+          "id": "bPick135:Picks",
           "help": "Show the whole \"Weather\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1461,7 +1483,7 @@
         {
           "text": "Frenzy (Weapon)",
           "type": "switcher",
-          "id": "bPick133:Picks",
+          "id": "bPick136:Picks",
           "help": "Show the whole \"Frenzy\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1470,7 +1492,7 @@
         {
           "text": "Knockback (Weapon)",
           "type": "switcher",
-          "id": "bPick134:Picks",
+          "id": "bPick137:Picks",
           "help": "Show the whole \"Knockback\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1479,17 +1501,8 @@
         {
           "text": "Healing others (Weapon)",
           "type": "switcher",
-          "id": "bPick135:Picks",
+          "id": "bPick138:Picks",
           "help": "Show the whole \"Healing others\" group. Off (default): only its main legendary.",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Legendary and boss spawns",
-          "type": "switcher",
-          "id": "bPick150:Picks",
-          "help": "Show the whole \"Legendary and boss spawns\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
@@ -1501,7 +1514,7 @@
         {
           "text": "Damage resistance (Armour)",
           "type": "switcher",
-          "id": "bPick136:Picks",
+          "id": "bPick139:Picks",
           "help": "Show the whole \"Damage resistance\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1510,7 +1523,7 @@
         {
           "text": "Healing (Armour)",
           "type": "switcher",
-          "id": "bPick137:Picks",
+          "id": "bPick140:Picks",
           "help": "Show the whole \"Healing\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1519,7 +1532,7 @@
         {
           "text": "Healing on a kill (Armour)",
           "type": "switcher",
-          "id": "bPick138:Picks",
+          "id": "bPick141:Picks",
           "help": "Show the whole \"Healing on a kill\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1528,7 +1541,7 @@
         {
           "text": "Resistances (Armour)",
           "type": "switcher",
-          "id": "bPick139:Picks",
+          "id": "bPick142:Picks",
           "help": "Show the whole \"Resistances\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1537,7 +1550,7 @@
         {
           "text": "Movement (Armour)",
           "type": "switcher",
-          "id": "bPick140:Picks",
+          "id": "bPick143:Picks",
           "help": "Show the whole \"Movement\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1546,7 +1559,7 @@
         {
           "text": "Slow time (Armour)",
           "type": "switcher",
-          "id": "bPick141:Picks",
+          "id": "bPick144:Picks",
           "help": "Show the whole \"Slow time\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1555,7 +1568,7 @@
         {
           "text": "Steady aim (Armour)",
           "type": "switcher",
-          "id": "bPick142:Picks",
+          "id": "bPick145:Picks",
           "help": "Show the whole \"Steady aim\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1564,7 +1577,7 @@
         {
           "text": "Damage (armour) (Armour)",
           "type": "switcher",
-          "id": "bPick143:Picks",
+          "id": "bPick146:Picks",
           "help": "Show the whole \"Damage (armour)\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1573,7 +1586,7 @@
         {
           "text": "Stealth (Armour)",
           "type": "switcher",
-          "id": "bPick144:Picks",
+          "id": "bPick147:Picks",
           "help": "Show the whole \"Stealth\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1582,7 +1595,7 @@
         {
           "text": "Seeing enemies (Armour)",
           "type": "switcher",
-          "id": "bPick145:Picks",
+          "id": "bPick148:Picks",
           "help": "Show the whole \"Seeing enemies\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1591,7 +1604,7 @@
         {
           "text": "Melee reactions (Armour)",
           "type": "switcher",
-          "id": "bPick146:Picks",
+          "id": "bPick149:Picks",
           "help": "Show the whole \"Melee reactions\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1600,7 +1613,7 @@
         {
           "text": "Avoiding hits (Armour)",
           "type": "switcher",
-          "id": "bPick147:Picks",
+          "id": "bPick150:Picks",
           "help": "Show the whole \"Avoiding hits\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1609,7 +1622,7 @@
         {
           "text": "Damaging auras (Armour)",
           "type": "switcher",
-          "id": "bPick148:Picks",
+          "id": "bPick151:Picks",
           "help": "Show the whole \"Damaging auras\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1618,7 +1631,7 @@
         {
           "text": "Exploding kills (Armour)",
           "type": "switcher",
-          "id": "bPick149:Picks",
+          "id": "bPick152:Picks",
           "help": "Show the whole \"Exploding kills\" group. Off (default): only its main legendary.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
@@ -1627,1019 +1640,1690 @@
       ]
     },
     {
-      "pageDisplayName": "CLM Perks",
+      "pageDisplayName": "Perks: Protection",
       "content": [
         {
-          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options).</font>",
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
           "type": "text",
           "html": true
         },
         {
-          "text": "Untouchable",
+          "text": "Less damage",
           "type": "section"
+        },
+        {
+          "text": "Show all 7",
+          "type": "switcher",
+          "id": "bOpen0:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
+        },
+        {
+          "text": "Explosive Resistant (30%)",
+          "type": "switcher",
+          "id": "bPerk57:Perks",
+          "help": "You take 30% less damage from weapons and explosions.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 3,
+          "groupCondition": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Explosive Resistant (90%)",
+          "type": "switcher",
+          "id": "bPerk58:Perks",
+          "help": "You will receive 90% less damage from all explosive sources.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 4,
+          "groupCondition": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Near Invincible Fortress",
+          "type": "switcher",
+          "id": "bPerk59:Perks",
+          "help": "You will take 99% less damage when not moving.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Unmoving Tank (80% - Weapon)",
+          "type": "switcher",
+          "id": "bPerk60:Perks",
+          "help": "While you stand still, you take 80% less weapon damage.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "Unmoving Tank (80% - Explosive)",
+          "type": "switcher",
+          "id": "bPerk61:Perks",
+          "help": "While you stand still, you take 80% less damage from explosions.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "Partial Immunity [50% - Radiation]",
+          "type": "switcher",
+          "id": "bPerk77:Perks",
+          "help": "As the name states, you are 50% immune to radiation.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "Partial Immunity [50% - Explosives]",
+          "type": "switcher",
+          "id": "bPerk78:Perks",
+          "help": "As the name states, you are 50% immune to explosives.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 9,
+          "groupCondition": [
+            1,
+            9
+          ]
+        },
+        {
+          "text": "Immunity",
+          "type": "section"
+        },
+        {
+          "text": "Show all 10",
+          "type": "switcher",
+          "id": "bOpen1:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 2
+        },
+        {
+          "text": "Unfeeling",
+          "type": "switcher",
+          "id": "bPerk42:Perks",
+          "help": "Melee attacks cannot hurt you: no weapon damage from an attacker making a melee attack.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 10,
+          "groupCondition": [
+            2,
+            10
+          ]
+        },
+        {
+          "text": "Spooky",
+          "type": "switcher",
+          "id": "bPerk41:Perks",
+          "help": "Ranged attacks cannot hurt you, and whoever you hit flees from you in terror for 5 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 11,
+          "groupCondition": [
+            2,
+            11
+          ]
+        },
+        {
+          "text": "Unbreakable Limbs",
+          "type": "switcher",
+          "id": "bPerk68:Perks",
+          "help": "Your limbs won't take any damage at all. In fact, your bones would be unbreakable!",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 12,
+          "groupCondition": [
+            2,
+            12
+          ]
+        },
+        {
+          "text": "Unaffected (Explosives)",
+          "type": "switcher",
+          "id": "bPerk69:Perks",
+          "help": "As the name states, you are 100% immune to explosives.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 13,
+          "groupCondition": [
+            2,
+            13
+          ]
+        },
+        {
+          "text": "Unaffected (Rad)",
+          "type": "switcher",
+          "id": "bPerk70:Perks",
+          "help": "You are immune to any and all forms of radiation from all sources.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 14,
+          "groupCondition": [
+            2,
+            14
+          ]
+        },
+        {
+          "text": "Unaffected (Poison)",
+          "type": "switcher",
+          "id": "bPerk71:Perks",
+          "help": "You are immune to any and all forms of poisonous attacks from all sources.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 15,
+          "groupCondition": [
+            2,
+            15
+          ]
+        },
+        {
+          "text": "Unaffected (Electric)",
+          "type": "switcher",
+          "id": "bPerk72:Perks",
+          "help": "You are immune to any and all forms of electrical damage from all sources.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 16,
+          "groupCondition": [
+            2,
+            16
+          ]
+        },
+        {
+          "text": "Unaffected (Acid)",
+          "type": "switcher",
+          "id": "bPerk73:Perks",
+          "help": "You are immune to any and all forms of acid attacks from all sources.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 17,
+          "groupCondition": [
+            2,
+            17
+          ]
+        },
+        {
+          "text": "Biological Hazmat",
+          "type": "switcher",
+          "id": "bPerk74:Perks",
+          "help": "You are immune to Acid, Rad and Poison damage from any and all sources, as if you are wearing a featherlight and invisible hazmat suit.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 18,
+          "groupCondition": [
+            2,
+            18
+          ]
+        },
+        {
+          "text": "Cat Tailed",
+          "type": "switcher",
+          "id": "bPerk56:Perks",
+          "help": "No matter how far, how deep or how hard you fall, you will never be damaged by the fall.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 19,
+          "groupCondition": [
+            2,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Perks: Retaliation",
+      "content": [
+        {
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
+          "type": "text",
+          "html": true
+        },
+        {
+          "text": "Untouchable: when enemies hit you in melee",
+          "type": "section"
+        },
+        {
+          "text": "Show all 11",
+          "type": "switcher",
+          "id": "bOpen2:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
         },
         {
           "text": "Untouchable (Spooky)",
           "type": "switcher",
           "id": "bPerk1:Perks",
-          "help": "Add or remove the perk \"Untouchable (Spooky)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" end up feeling so scared of you that they'll run off screaming.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 3,
+          "groupCondition": [
+            1,
+            3
+          ]
         },
         {
           "text": "Untouchable (Rad)",
           "type": "switcher",
           "id": "bPerk2:Perks",
-          "help": "Add or remove the perk \"Untouchable (Rad)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" irradiate themselves somehow.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 4,
+          "groupCondition": [
+            1,
+            4
+          ]
         },
         {
           "text": "Untouchable (Poison)",
           "type": "switcher",
           "id": "bPerk3:Perks",
-          "help": "Add or remove the perk \"Untouchable (Poison)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" poison themselves somehow.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
         },
         {
           "text": "Untouchable (Paralyze)",
           "type": "switcher",
           "id": "bPerk4:Perks",
-          "help": "Add or remove the perk \"Untouchable (Paralyze)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" locked down themselves, effectively paralyzing themselves.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
         },
         {
           "text": "Untouchable (Pacified)",
           "type": "switcher",
           "id": "bPerk5:Perks",
-          "help": "Add or remove the perk \"Untouchable (Pacified)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" end up feeling peaceful.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
         },
         {
           "text": "Untouchable (Knockdown)",
           "type": "switcher",
           "id": "bPerk6:Perks",
-          "help": "Add or remove the perk \"Untouchable (Knockdown)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" trip over nothing somehow.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
         },
         {
           "text": "Untouchable (Frenzy)",
           "type": "switcher",
           "id": "bPerk7:Perks",
-          "help": "Add or remove the perk \"Untouchable (Frenzy)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" get mad at their buddies and will attack anyone closest to them no matter who.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 9,
+          "groupCondition": [
+            1,
+            9
+          ]
         },
         {
           "text": "Untouchable (Freeze)",
           "type": "switcher",
           "id": "bPerk8:Perks",
-          "help": "Add or remove the perk \"Untouchable (Freeze)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" freeze themselves.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 10,
+          "groupCondition": [
+            1,
+            10
+          ]
         },
         {
           "text": "Untouchable (Fire)",
           "type": "switcher",
           "id": "bPerk9:Perks",
-          "help": "Add or remove the perk \"Untouchable (Fire)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" burn themselves.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 11,
+          "groupCondition": [
+            1,
+            11
+          ]
         },
         {
           "text": "Untouchable (Shock)",
           "type": "switcher",
           "id": "bPerk10:Perks",
-          "help": "Add or remove the perk \"Untouchable (Shock)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" shock themselves.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 12,
+          "groupCondition": [
+            1,
+            12
+          ]
         },
         {
           "text": "Untouchable (Disarm)",
           "type": "switcher",
           "id": "bPerk11:Perks",
-          "help": "Add or remove the perk \"Untouchable (Disarm)\".",
+          "help": "When your enemies melee-attack you, they \"accidentally\" drop their weapons.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 13,
+          "groupCondition": [
+            1,
+            13
+          ]
         },
         {
-          "text": "Speedy",
+          "text": "Reflecting",
           "type": "section"
         },
         {
-          "text": "Speedy (50%)",
+          "text": "Show all 5",
           "type": "switcher",
-          "id": "bPerk13:Perks",
-          "help": "Add or remove the perk \"Speedy (50%)\".",
+          "id": "bOpen3:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 2
         },
         {
-          "text": "Speedy (100%)",
+          "text": "Sadistic Brawler's",
           "type": "switcher",
-          "id": "bPerk14:Perks",
-          "help": "Add or remove the perk \"Speedy (100%)\".",
+          "id": "bPerk38:Perks",
+          "help": "You have 100% to reflect all damage back to your enemies. Your enemies have 30% of \"slipping\". Also they have a 100% chance, regardless of weapons they use, whether they be ranged or melee, of dropping their weapons.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 14,
+          "groupCondition": [
+            2,
+            14
+          ]
         },
         {
-          "text": "Speedy (150%)",
+          "text": "Bouncing",
           "type": "switcher",
-          "id": "bPerk15:Perks",
-          "help": "Add or remove the perk \"Speedy (150%)\".",
+          "id": "bPerk84:Perks",
+          "help": "What goes around comes around! An enemy's ranged attack will always ricochet back and harm them.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 15,
+          "groupCondition": [
+            2,
+            15
+          ]
         },
         {
-          "text": "Speedy (200%)",
+          "text": "Jedi Reflexes",
           "type": "switcher",
-          "id": "bPerk16:Perks",
-          "help": "Add or remove the perk \"Speedy (200%)\".",
+          "id": "bPerk85:Perks",
+          "help": "What goes around comes around! An enemy's ranged attack will always ricochet back and harm them when you block.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 16,
+          "groupCondition": [
+            2,
+            16
+          ]
         },
         {
-          "text": "Speedy (250%)",
+          "text": "Jedi Reflexible Sprint",
           "type": "switcher",
-          "id": "bPerk17:Perks",
-          "help": "Add or remove the perk \"Speedy (250%)\".",
+          "id": "bPerk86:Perks",
+          "help": "An enemy's ranged attack always ricochets back at them while you block or sprint.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 17,
+          "groupCondition": [
+            2,
+            17
+          ]
         },
         {
-          "text": "Speedy (300%)",
+          "text": "Bullet Escapist",
           "type": "switcher",
-          "id": "bPerk18:Perks",
-          "help": "Add or remove the perk \"Speedy (300%)\".",
+          "id": "bPerk87:Perks",
+          "help": "While you sprint, 30% of the projectiles coming at you bounce off.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
-        },
+          },
+          "groupControl": 18,
+          "groupCondition": [
+            2,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Perks: Melee",
+      "content": [
         {
-          "text": "Jumpy",
-          "type": "section"
-        },
-        {
-          "text": "Jumpy (50%)",
-          "type": "switcher",
-          "id": "bPerk19:Perks",
-          "help": "Add or remove the perk \"Jumpy (50%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jumpy (100%)",
-          "type": "switcher",
-          "id": "bPerk20:Perks",
-          "help": "Add or remove the perk \"Jumpy (100%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jumpy (150%)",
-          "type": "switcher",
-          "id": "bPerk21:Perks",
-          "help": "Add or remove the perk \"Jumpy (150%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jumpy (200%)",
-          "type": "switcher",
-          "id": "bPerk22:Perks",
-          "help": "Add or remove the perk \"Jumpy (200%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jumpy (250%)",
-          "type": "switcher",
-          "id": "bPerk23:Perks",
-          "help": "Add or remove the perk \"Jumpy (250%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jumpy (300%)",
-          "type": "switcher",
-          "id": "bPerk24:Perks",
-          "help": "Add or remove the perk \"Jumpy (300%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Slow Time Aim",
-          "type": "section"
-        },
-        {
-          "text": "Slow Time Aim (3s)",
-          "type": "switcher",
-          "id": "bPerk28:Perks",
-          "help": "Add or remove the perk \"Slow Time Aim (3s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Slow Time Aim (20s)",
-          "type": "switcher",
-          "id": "bPerk29:Perks",
-          "help": "Add or remove the perk \"Slow Time Aim (20s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Freeze Time Aim",
-          "type": "section"
-        },
-        {
-          "text": "Freeze Time Aim (3s)",
-          "type": "switcher",
-          "id": "bPerk30:Perks",
-          "help": "Add or remove the perk \"Freeze Time Aim (3s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Freeze Time Aim (20s)",
-          "type": "switcher",
-          "id": "bPerk31:Perks",
-          "help": "Add or remove the perk \"Freeze Time Aim (20s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Freeze Time Bash",
-          "type": "section"
-        },
-        {
-          "text": "Freeze Time Bash (3s)",
-          "type": "switcher",
-          "id": "bPerk32:Perks",
-          "help": "Add or remove the perk \"Freeze Time Bash (3s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Freeze Time Bash (20s)",
-          "type": "switcher",
-          "id": "bPerk33:Perks",
-          "help": "Add or remove the perk \"Freeze Time Bash (20s)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Refilling",
-          "type": "section"
-        },
-        {
-          "text": "Refilling (10%)",
-          "type": "switcher",
-          "id": "bPerk39:Perks",
-          "help": "Add or remove the perk \"Refilling (10%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Refilling (50%)",
-          "type": "switcher",
-          "id": "bPerk40:Perks",
-          "help": "Add or remove the perk \"Refilling (50%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
+          "type": "text",
+          "html": true
         },
         {
           "text": "Punching",
           "type": "section"
         },
         {
+          "text": "Show all 11",
+          "type": "switcher",
+          "id": "bOpen4:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
+        },
+        {
           "text": "Punching (Spook)",
           "type": "switcher",
           "id": "bPerk43:Perks",
-          "help": "Add or remove the perk \"Punching (Spook)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being spooked.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 4,
+          "groupCondition": [
+            1,
+            4
+          ]
         },
         {
           "text": "Punching (Rad)",
           "type": "switcher",
           "id": "bPerk44:Perks",
-          "help": "Add or remove the perk \"Punching (Rad)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being irradiated.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
         },
         {
           "text": "Punching (Poison)",
           "type": "switcher",
           "id": "bPerk45:Perks",
-          "help": "Add or remove the perk \"Punching (Poison)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being poisoned.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
         },
         {
           "text": "Punching (Paralyze)",
           "type": "switcher",
           "id": "bPerk46:Perks",
-          "help": "Add or remove the perk \"Punching (Paralyze)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being paralyzed.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
         },
         {
           "text": "Punching (Frenzy)",
           "type": "switcher",
           "id": "bPerk47:Perks",
-          "help": "Add or remove the perk \"Punching (Frenzy)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being frenzied.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
         },
         {
           "text": "Punching (Freeze)",
           "type": "switcher",
           "id": "bPerk48:Perks",
-          "help": "Add or remove the perk \"Punching (Freeze)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being frozen.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 9,
+          "groupCondition": [
+            1,
+            9
+          ]
         },
         {
           "text": "Punching (Fire)",
           "type": "switcher",
           "id": "bPerk49:Perks",
-          "help": "Add or remove the perk \"Punching (Fire)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being burnt.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 10,
+          "groupCondition": [
+            1,
+            10
+          ]
         },
         {
           "text": "Punching (Electrical)",
           "type": "switcher",
           "id": "bPerk50:Perks",
-          "help": "Add or remove the perk \"Punching (Electrical)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being electrified.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 11,
+          "groupCondition": [
+            1,
+            11
+          ]
         },
         {
           "text": "Punching (Disarm)",
           "type": "switcher",
           "id": "bPerk51:Perks",
-          "help": "Add or remove the perk \"Punching (Disarm)\".",
+          "help": "When you punch your enemies, they have a 100% chance of dropping their weapons.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 12,
+          "groupCondition": [
+            1,
+            12
+          ]
         },
         {
           "text": "Punching (Push)",
           "type": "switcher",
           "id": "bPerk52:Perks",
-          "help": "Add or remove the perk \"Punching (Push)\".",
+          "help": "When you punch your enemies, they have a 100% chance of being pushed.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 13,
+          "groupCondition": [
+            1,
+            13
+          ]
         },
         {
-          "text": "Penetrating",
+          "text": "Exploding Fists",
+          "type": "switcher",
+          "id": "bPerk82:Perks",
+          "help": "Punching attacks now do 40% more damage and can disarm your opponent. When your targets die, they will disintegrate.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 14,
+          "groupCondition": [
+            1,
+            14
+          ]
+        },
+        {
+          "text": "Strikes and bashing",
           "type": "section"
+        },
+        {
+          "text": "Show all 6",
+          "type": "switcher",
+          "id": "bOpen5:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 2
+        },
+        {
+          "text": "Fiery Strikes",
+          "type": "switcher",
+          "id": "bPerk34:Perks",
+          "help": "When you attack, you cause fiery damage to your enemies.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 15,
+          "groupCondition": [
+            2,
+            15
+          ]
+        },
+        {
+          "text": "Harder Bashing (100%)",
+          "type": "switcher",
+          "id": "bPerk75:Perks",
+          "help": "Your bashes do 100% more limb damage (x2).",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 16,
+          "groupCondition": [
+            2,
+            16
+          ]
+        },
+        {
+          "text": "Harder Bashing (250%)",
+          "type": "switcher",
+          "id": "bPerk76:Perks",
+          "help": "Your bashes do 250% more limb damage (x3.5).",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 17,
+          "groupCondition": [
+            2,
+            17
+          ]
+        },
+        {
+          "text": "Greater Gunbashing [5x]",
+          "type": "switcher",
+          "id": "bPerk80:Perks",
+          "help": "Your gunbashing damage goes up by 5x.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 18,
+          "groupCondition": [
+            2,
+            18
+          ]
+        },
+        {
+          "text": "Freeze Time Bash (3s)",
+          "type": "switcher",
+          "id": "bPerk32:Perks",
+          "help": "When you power attack, time all but stops around you (1% speed), for 3 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 19,
+          "groupCondition": [
+            2,
+            19
+          ]
+        },
+        {
+          "text": "Freeze Time Bash (20s)",
+          "type": "switcher",
+          "id": "bPerk33:Perks",
+          "help": "When you power attack, time all but stops around you (1% speed), for 20 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 20,
+          "groupCondition": [
+            2,
+            20
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking",
+          "type": "section"
+        },
+        {
+          "text": "Show all 7",
+          "type": "switcher",
+          "id": "bOpen6:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 3
+        },
+        {
+          "text": "Shavka's Explosive Striking",
+          "type": "switcher",
+          "id": "bPerk96:Perks",
+          "help": "Your melee hits cause an explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 21,
+          "groupCondition": [
+            3,
+            21
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Cryo)",
+          "type": "switcher",
+          "id": "bPerk97:Perks",
+          "help": "Your melee hits cause a cryo explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 22,
+          "groupCondition": [
+            3,
+            22
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Fire)",
+          "type": "switcher",
+          "id": "bPerk98:Perks",
+          "help": "Your melee hits cause a fire explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 23,
+          "groupCondition": [
+            3,
+            23
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Gauss)",
+          "type": "switcher",
+          "id": "bPerk99:Perks",
+          "help": "Your melee hits cause a gauss explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 24,
+          "groupCondition": [
+            3,
+            24
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Nuke)",
+          "type": "switcher",
+          "id": "bPerk100:Perks",
+          "help": "Your melee hits cause a nuclear explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 25,
+          "groupCondition": [
+            3,
+            25
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Plasm)",
+          "type": "switcher",
+          "id": "bPerk101:Perks",
+          "help": "Your melee hits cause a plasma explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 26,
+          "groupCondition": [
+            3,
+            26
+          ]
+        },
+        {
+          "text": "Shavka's Explosive Striking (Pulse)",
+          "type": "switcher",
+          "id": "bPerk102:Perks",
+          "help": "Your melee hits cause a pulse explosion on the target. Risky: the blast can hurt you too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 27,
+          "groupCondition": [
+            3,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Perks: Guns, utility",
+      "content": [
+        {
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
+          "type": "text",
+          "html": true
+        },
+        {
+          "text": "Aiming",
+          "type": "section"
+        },
+        {
+          "text": "Show all 9",
+          "type": "switcher",
+          "id": "bOpen7:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
+        },
+        {
+          "text": "Aim Stabilized (100%)",
+          "type": "switcher",
+          "id": "bPerk0:Perks",
+          "help": "Your aim through a scope is twice as steady (scope stability x2).",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 4,
+          "groupCondition": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Dangerously Focusing (2x)",
+          "type": "switcher",
+          "id": "bPerk12:Perks",
+          "help": "When you aim, you deal 2x damage to your targets.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Slow Time Aim (3s)",
+          "type": "switcher",
+          "id": "bPerk28:Perks",
+          "help": "Time itself slows down around you while you aim, for three seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "Slow Time Aim (20s)",
+          "type": "switcher",
+          "id": "bPerk29:Perks",
+          "help": "While you aim down sights, time slows to 15% speed around you, for 20 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "Freeze Time Aim (3s)",
+          "type": "switcher",
+          "id": "bPerk30:Perks",
+          "help": "While you aim down sights, time all but stops around you (1% speed), for 3 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "Freeze Time Aim (20s)",
+          "type": "switcher",
+          "id": "bPerk31:Perks",
+          "help": "While you aim down sights, time all but stops around you (1% speed), for 20 seconds.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 9,
+          "groupCondition": [
+            1,
+            9
+          ]
+        },
+        {
+          "text": "Great Sight",
+          "type": "switcher",
+          "id": "bPerk81:Perks",
+          "help": "This perk massively increases your VATS hit chance.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 10,
+          "groupCondition": [
+            1,
+            10
+          ]
+        },
+        {
+          "text": "Tracker's Sight",
+          "type": "switcher",
+          "id": "bPerk90:Perks",
+          "help": "You will always track your targets. Your aim will be completely stable and your sneak attacks will be increased.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 11,
+          "groupCondition": [
+            1,
+            11
+          ]
+        },
+        {
+          "text": "Tracker's Sight (Aim)",
+          "type": "switcher",
+          "id": "bPerk91:Perks",
+          "help": "You will always track your targets. Your aim will be completely stable and your sneak attacks will be increased. However these will only be functional while you are aiming.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 12,
+          "groupCondition": [
+            1,
+            12
+          ]
+        },
+        {
+          "text": "Damage and ammo",
+          "type": "section"
+        },
+        {
+          "text": "Show all 10",
+          "type": "switcher",
+          "id": "bOpen8:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 2
+        },
+        {
+          "text": "Refilling (10%)",
+          "type": "switcher",
+          "id": "bPerk39:Perks",
+          "help": "After emptying your entire ammo and reloading, you will have a 10% chance of refilling your clip.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 13,
+          "groupCondition": [
+            2,
+            13
+          ]
+        },
+        {
+          "text": "Refilling (50%)",
+          "type": "switcher",
+          "id": "bPerk40:Perks",
+          "help": "After emptying your entire ammo and reloading, you will have a 50% chance of refilling your clip.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 14,
+          "groupCondition": [
+            2,
+            14
+          ]
         },
         {
           "text": "Penetrating (90%)",
           "type": "switcher",
           "id": "bPerk53:Perks",
-          "help": "Add or remove the perk \"Penetrating (90%)\".",
+          "help": "Your rounds, regardless of projectiles, will penetrate 90% of your target's armor.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 15,
+          "groupCondition": [
+            2,
+            15
+          ]
         },
         {
           "text": "Penetrating (100%)",
           "type": "switcher",
           "id": "bPerk54:Perks",
-          "help": "Add or remove the perk \"Penetrating (100%)\".",
+          "help": "Your rounds, regardless of projectiles, will penetrate 100% of your target's armor.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 16,
+          "groupCondition": [
+            2,
+            16
+          ]
         },
         {
-          "text": "Explosive Resistant",
+          "text": "Hardly Achin'",
+          "type": "switcher",
+          "id": "bPerk55:Perks",
+          "help": "You do 15% more limb damage.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 17,
+          "groupCondition": [
+            2,
+            17
+          ]
+        },
+        {
+          "text": "Lucky Hittin' (10%)",
+          "type": "switcher",
+          "id": "bPerk92:Perks",
+          "help": "You gain 10% chance to score critical hits, whether you're in VATS or outside. It doesn't matter.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 18,
+          "groupCondition": [
+            2,
+            18
+          ]
+        },
+        {
+          "text": "Lucky Hittin' (25%)",
+          "type": "switcher",
+          "id": "bPerk93:Perks",
+          "help": "You gain 25% chance to score critical hits, whether you're in VATS or outside. It doesn't matter.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 19,
+          "groupCondition": [
+            2,
+            19
+          ]
+        },
+        {
+          "text": "Lucky Hittin' (50%)",
+          "type": "switcher",
+          "id": "bPerk94:Perks",
+          "help": "You gain 50% chance to score critical hits, whether you're in VATS or outside. It doesn't matter.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 20,
+          "groupCondition": [
+            2,
+            20
+          ]
+        },
+        {
+          "text": "Lucky Hittin' (75%)",
+          "type": "switcher",
+          "id": "bPerk95:Perks",
+          "help": "You gain 75% chance to score critical hits, whether you're in VATS or outside. It doesn't matter.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 21,
+          "groupCondition": [
+            2,
+            21
+          ]
+        },
+        {
+          "text": "Combined Bloody Mess",
+          "type": "switcher",
+          "id": "bPerk83:Perks",
+          "help": "All four ranks of Bloody Mess in one: 30% more weapon damage, enemies you kill can burst into a bloody mess, and nearby enemies may explode too.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 22,
+          "groupCondition": [
+            2,
+            22
+          ]
+        },
+        {
+          "text": "Utility",
           "type": "section"
         },
         {
-          "text": "Explosive Resistant (30%)",
+          "text": "Show all 3",
           "type": "switcher",
-          "id": "bPerk57:Perks",
-          "help": "Add or remove the perk \"Explosive Resistant (30%)\".",
+          "id": "bOpen9:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 3
         },
         {
-          "text": "Explosive Resistant (90%)",
+          "text": "Chem Duration Boost (85%)",
           "type": "switcher",
-          "id": "bPerk58:Perks",
-          "help": "Add or remove the perk \"Explosive Resistant (90%)\".",
+          "id": "bPerk25:Perks",
+          "help": "Any chems you take last 85% longer.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 23,
+          "groupCondition": [
+            3,
+            23
+          ]
         },
         {
-          "text": "Unmoving Tank",
+          "text": "Silvertongued Businessman",
+          "type": "switcher",
+          "id": "bPerk37:Perks",
+          "help": "You are now a silvertongued businessman! You buy for 95% lower and sell for 95% higher.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 24,
+          "groupCondition": [
+            3,
+            24
+          ]
+        },
+        {
+          "text": "Greater Lockpicking (5x)",
+          "type": "switcher",
+          "id": "bPerk79:Perks",
+          "help": "Your lockpicking sweetspot is increased by 5x.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 25,
+          "groupCondition": [
+            3,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Perks: Movement, stealth",
+      "content": [
+        {
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
+          "type": "text",
+          "html": true
+        },
+        {
+          "text": "Speed",
           "type": "section"
         },
         {
-          "text": "Unmoving Tank (80% - Weapon)",
+          "text": "Show all 7",
           "type": "switcher",
-          "id": "bPerk60:Perks",
-          "help": "Add or remove the perk \"Unmoving Tank (80% - Weapon)\".",
+          "id": "bOpen10:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 1
         },
         {
-          "text": "Unmoving Tank (80% - Explosive)",
+          "text": "Speedy (50%)",
           "type": "switcher",
-          "id": "bPerk61:Perks",
-          "help": "Add or remove the perk \"Unmoving Tank (80% - Explosive)\".",
+          "id": "bPerk13:Perks",
+          "help": "You move 50% faster.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Speedy (100%)",
+          "type": "switcher",
+          "id": "bPerk14:Perks",
+          "help": "You move 100% faster.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "Speedy (150%)",
+          "type": "switcher",
+          "id": "bPerk15:Perks",
+          "help": "You move 150% faster.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "Speedy (200%)",
+          "type": "switcher",
+          "id": "bPerk16:Perks",
+          "help": "You move 200% faster.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "Speedy (250%)",
+          "type": "switcher",
+          "id": "bPerk17:Perks",
+          "help": "You move 250% faster.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 9,
+          "groupCondition": [
+            1,
+            9
+          ]
+        },
+        {
+          "text": "Speedy (300%)",
+          "type": "switcher",
+          "id": "bPerk18:Perks",
+          "help": "You move 300% faster.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 10,
+          "groupCondition": [
+            1,
+            10
+          ]
+        },
+        {
+          "text": "Flash",
+          "type": "switcher",
+          "id": "bPerk36:Perks",
+          "help": "While you sprint you move 300% faster and time slows to a crawl around you (1% speed). After you stop sprinting it can take a moment for time to return to normal.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 11,
+          "groupCondition": [
+            1,
+            11
+          ]
+        },
+        {
+          "text": "Jumping",
+          "type": "section"
+        },
+        {
+          "text": "Show all 6",
+          "type": "switcher",
+          "id": "bOpen11:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 2
+        },
+        {
+          "text": "Jumpy (50%)",
+          "type": "switcher",
+          "id": "bPerk19:Perks",
+          "help": "You jump higher: the 50% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 12,
+          "groupCondition": [
+            2,
+            12
+          ]
+        },
+        {
+          "text": "Jumpy (100%)",
+          "type": "switcher",
+          "id": "bPerk20:Perks",
+          "help": "You jump higher: the 100% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 13,
+          "groupCondition": [
+            2,
+            13
+          ]
+        },
+        {
+          "text": "Jumpy (150%)",
+          "type": "switcher",
+          "id": "bPerk21:Perks",
+          "help": "You jump higher: the 150% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 14,
+          "groupCondition": [
+            2,
+            14
+          ]
+        },
+        {
+          "text": "Jumpy (200%)",
+          "type": "switcher",
+          "id": "bPerk22:Perks",
+          "help": "You jump higher: the 200% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 15,
+          "groupCondition": [
+            2,
+            15
+          ]
+        },
+        {
+          "text": "Jumpy (250%)",
+          "type": "switcher",
+          "id": "bPerk23:Perks",
+          "help": "You jump higher: the 250% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 16,
+          "groupCondition": [
+            2,
+            16
+          ]
+        },
+        {
+          "text": "Jumpy (300%)",
+          "type": "switcher",
+          "id": "bPerk24:Perks",
+          "help": "You jump higher: the 300% strength of Jumpy.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 17,
+          "groupCondition": [
+            2,
+            17
+          ]
         },
         {
           "text": "Impact Landing",
           "type": "section"
         },
         {
+          "text": "Show all 6",
+          "type": "switcher",
+          "id": "bOpen12:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 3
+        },
+        {
           "text": "Impact Landing (Basic)",
           "type": "switcher",
           "id": "bPerk62:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Basic)\".",
+          "help": "When you land from a height you cause an explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 18,
+          "groupCondition": [
+            3,
+            18
+          ]
         },
         {
           "text": "Impact Landing (Cryo)",
           "type": "switcher",
           "id": "bPerk63:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Cryo)\".",
+          "help": "When you land from a height you cause a cryo explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 19,
+          "groupCondition": [
+            3,
+            19
+          ]
         },
         {
           "text": "Impact Landing (Fire)",
           "type": "switcher",
           "id": "bPerk64:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Fire)\".",
+          "help": "When you land from a height you cause a fire explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 20,
+          "groupCondition": [
+            3,
+            20
+          ]
         },
         {
           "text": "Impact Landing (Nuclear)",
           "type": "switcher",
           "id": "bPerk65:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Nuclear)\".",
+          "help": "When you land from a height you cause a nuclear explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 21,
+          "groupCondition": [
+            3,
+            21
+          ]
         },
         {
           "text": "Impact Landing (Plasma)",
           "type": "switcher",
           "id": "bPerk66:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Plasma)\".",
+          "help": "When you land from a height you cause a plasma explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 22,
+          "groupCondition": [
+            3,
+            22
+          ]
         },
         {
           "text": "Impact Landing (Pulse)",
           "type": "switcher",
           "id": "bPerk67:Perks",
-          "help": "Add or remove the perk \"Impact Landing (Pulse)\".",
+          "help": "When you land from a height you cause a pulse explosion where you land, as power armour does. You take no fall damage.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 23,
+          "groupCondition": [
+            3,
+            23
+          ]
         },
         {
-          "text": "Unaffected",
+          "text": "Stealth",
           "type": "section"
         },
         {
-          "text": "Unaffected (Explosives)",
+          "text": "Show all 5",
           "type": "switcher",
-          "id": "bPerk69:Perks",
-          "help": "Add or remove the perk \"Unaffected (Explosives)\".",
+          "id": "bOpen13:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unaffected (Rad)",
-          "type": "switcher",
-          "id": "bPerk70:Perks",
-          "help": "Add or remove the perk \"Unaffected (Rad)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unaffected (Poison)",
-          "type": "switcher",
-          "id": "bPerk71:Perks",
-          "help": "Add or remove the perk \"Unaffected (Poison)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unaffected (Electric)",
-          "type": "switcher",
-          "id": "bPerk72:Perks",
-          "help": "Add or remove the perk \"Unaffected (Electric)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unaffected (Acid)",
-          "type": "switcher",
-          "id": "bPerk73:Perks",
-          "help": "Add or remove the perk \"Unaffected (Acid)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Harder Bashing",
-          "type": "section"
-        },
-        {
-          "text": "Harder Bashing (100%)",
-          "type": "switcher",
-          "id": "bPerk75:Perks",
-          "help": "Add or remove the perk \"Harder Bashing (100%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Harder Bashing (250%)",
-          "type": "switcher",
-          "id": "bPerk76:Perks",
-          "help": "Add or remove the perk \"Harder Bashing (250%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Partial Immunity",
-          "type": "section"
-        },
-        {
-          "text": "Partial Immunity [50% - Radiation]",
-          "type": "switcher",
-          "id": "bPerk77:Perks",
-          "help": "Add or remove the perk \"Partial Immunity [50% - Radiation]\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Partial Immunity [50% - Explosives]",
-          "type": "switcher",
-          "id": "bPerk78:Perks",
-          "help": "Add or remove the perk \"Partial Immunity [50% - Explosives]\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Ghostly",
-          "type": "section"
-        },
-        {
-          "text": "Ghostly (Always)",
-          "type": "switcher",
-          "id": "bPerk88:Perks",
-          "help": "Add or remove the perk \"Ghostly (Always)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Ghostly (Crouch)",
-          "type": "switcher",
-          "id": "bPerk89:Perks",
-          "help": "Add or remove the perk \"Ghostly (Crouch)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Tracker's Sight",
-          "type": "section"
-        },
-        {
-          "text": "Tracker's Sight",
-          "type": "switcher",
-          "id": "bPerk90:Perks",
-          "help": "Add or remove the perk \"Tracker's Sight\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Tracker's Sight (Aim)",
-          "type": "switcher",
-          "id": "bPerk91:Perks",
-          "help": "Add or remove the perk \"Tracker's Sight (Aim)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Lucky Hittin'",
-          "type": "section"
-        },
-        {
-          "text": "Lucky Hittin' (10%)",
-          "type": "switcher",
-          "id": "bPerk92:Perks",
-          "help": "Add or remove the perk \"Lucky Hittin' (10%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Lucky Hittin' (25%)",
-          "type": "switcher",
-          "id": "bPerk93:Perks",
-          "help": "Add or remove the perk \"Lucky Hittin' (25%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Lucky Hittin' (50%)",
-          "type": "switcher",
-          "id": "bPerk94:Perks",
-          "help": "Add or remove the perk \"Lucky Hittin' (50%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Lucky Hittin' (75%)",
-          "type": "switcher",
-          "id": "bPerk95:Perks",
-          "help": "Add or remove the perk \"Lucky Hittin' (75%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking",
-          "type": "section"
-        },
-        {
-          "text": "Shavka's Explosive Striking",
-          "type": "switcher",
-          "id": "bPerk96:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Cryo)",
-          "type": "switcher",
-          "id": "bPerk97:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Cryo)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Fire)",
-          "type": "switcher",
-          "id": "bPerk98:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Fire)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Gauss)",
-          "type": "switcher",
-          "id": "bPerk99:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Gauss)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Nuke)",
-          "type": "switcher",
-          "id": "bPerk100:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Nuke)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Plasm)",
-          "type": "switcher",
-          "id": "bPerk101:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Plasm)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Shavka's Explosive Striking (Pulse)",
-          "type": "switcher",
-          "id": "bPerk102:Perks",
-          "help": "Add or remove the perk \"Shavka's Explosive Striking (Pulse)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Other perks",
-          "type": "section"
-        },
-        {
-          "text": "Aim Stabilized (100%)",
-          "type": "switcher",
-          "id": "bPerk0:Perks",
-          "help": "Add or remove the perk \"Aim Stabilized (100%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Dangerously Focusing (2x)",
-          "type": "switcher",
-          "id": "bPerk12:Perks",
-          "help": "Add or remove the perk \"Dangerously Focusing (2x)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Chem Duration Boost (85%)",
-          "type": "switcher",
-          "id": "bPerk25:Perks",
-          "help": "Add or remove the perk \"Chem Duration Boost (85%)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 4
         },
         {
           "text": "Undetectable",
           "type": "switcher",
           "id": "bPerk26:Perks",
-          "help": "Add or remove the perk \"Undetectable\".",
+          "help": "You become well and truly undetectable.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 24,
+          "groupCondition": [
+            4,
+            24
+          ]
         },
         {
           "text": "Sneaky",
           "type": "switcher",
           "id": "bPerk27:Perks",
-          "help": "Add or remove the perk \"Sneaky\".",
+          "help": "You become fully undetectable when you crouch.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Fiery Strikes",
-          "type": "switcher",
-          "id": "bPerk34:Perks",
-          "help": "Add or remove the perk \"Fiery Strikes\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 25,
+          "groupCondition": [
+            4,
+            25
+          ]
         },
         {
           "text": "Sneak Bonuses",
           "type": "switcher",
           "id": "bPerk35:Perks",
-          "help": "Add or remove the perk \"Sneak Bonuses\".",
+          "help": "You are much harder to detect while sneaking (+100 to your sneak skill when enemies try to detect you).",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 26,
+          "groupCondition": [
+            4,
+            26
+          ]
         },
         {
-          "text": "Flash",
+          "text": "Ghostly (Always)",
           "type": "switcher",
-          "id": "bPerk36:Perks",
-          "help": "Add or remove the perk \"Flash\".",
+          "id": "bPerk88:Perks",
+          "help": "You have become invisible to all.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 27,
+          "groupCondition": [
+            4,
+            27
+          ]
         },
         {
-          "text": "Silvertongued Businessman",
+          "text": "Ghostly (Crouch)",
           "type": "switcher",
-          "id": "bPerk37:Perks",
-          "help": "Add or remove the perk \"Silvertongued Businessman\".",
+          "id": "bPerk89:Perks",
+          "help": "You have become invisible to all when you crouch.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Sadistic Brawler's",
-          "type": "switcher",
-          "id": "bPerk38:Perks",
-          "help": "Add or remove the perk \"Sadistic Brawler's\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Spooky",
-          "type": "switcher",
-          "id": "bPerk41:Perks",
-          "help": "Add or remove the perk \"Spooky\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unfeeling",
-          "type": "switcher",
-          "id": "bPerk42:Perks",
-          "help": "Add or remove the perk \"Unfeeling\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Hardly Achin'",
-          "type": "switcher",
-          "id": "bPerk55:Perks",
-          "help": "Add or remove the perk \"Hardly Achin'\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Cat Tailed",
-          "type": "switcher",
-          "id": "bPerk56:Perks",
-          "help": "Add or remove the perk \"Cat Tailed\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Near Invincible Fortress",
-          "type": "switcher",
-          "id": "bPerk59:Perks",
-          "help": "Add or remove the perk \"Near Invincible Fortress\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Unbreakable Limbs",
-          "type": "switcher",
-          "id": "bPerk68:Perks",
-          "help": "Add or remove the perk \"Unbreakable Limbs\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Biological Hazmat",
-          "type": "switcher",
-          "id": "bPerk74:Perks",
-          "help": "Add or remove the perk \"Biological Hazmat\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Greater Lockpicking (5x)",
-          "type": "switcher",
-          "id": "bPerk79:Perks",
-          "help": "Add or remove the perk \"Greater Lockpicking (5x)\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Greater Gunbashing [5x]",
-          "type": "switcher",
-          "id": "bPerk80:Perks",
-          "help": "Add or remove the perk \"Greater Gunbashing [5x]\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Great Sight",
-          "type": "switcher",
-          "id": "bPerk81:Perks",
-          "help": "Add or remove the perk \"Great Sight\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Exploding Fists",
-          "type": "switcher",
-          "id": "bPerk82:Perks",
-          "help": "Add or remove the perk \"Exploding Fists\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Combined Bloody Mess",
-          "type": "switcher",
-          "id": "bPerk83:Perks",
-          "help": "Add or remove the perk \"Combined Bloody Mess\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Bouncing",
-          "type": "switcher",
-          "id": "bPerk84:Perks",
-          "help": "Add or remove the perk \"Bouncing\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jedi Reflexes",
-          "type": "switcher",
-          "id": "bPerk85:Perks",
-          "help": "Add or remove the perk \"Jedi Reflexes\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Jedi Reflexible Sprint",
-          "type": "switcher",
-          "id": "bPerk86:Perks",
-          "help": "Add or remove the perk \"Jedi Reflexible Sprint\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
-        },
-        {
-          "text": "Bullet Escapist",
-          "type": "switcher",
-          "id": "bPerk87:Perks",
-          "help": "Add or remove the perk \"Bullet Escapist\".",
-          "valueOptions": {
-            "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 28,
+          "groupCondition": [
+            4,
+            28
+          ]
         }
       ]
     },
@@ -2647,76 +3331,237 @@
       "pageDisplayName": "Cheat Perks",
       "content": [
         {
-          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options).</font>",
+          "text": "<font color='#AAAAAA'>Add or remove the perks of CLM's legendaries directly, without wearing the armour (the perk holotape's options). Each section lists only the perks you have; turn on its \"Show all\" to see the rest. Select a perk to read what it does.</font>",
           "type": "text",
           "html": true
         },
         {
-          "text": "Perks",
+          "text": "Cheat Perks",
           "type": "section"
+        },
+        {
+          "text": "Show all 7",
+          "type": "switcher",
+          "id": "bOpen14:Perks",
+          "help": "Off (default): this section lists only the perks you have. On: every perk of the section.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
         },
         {
           "text": "Full Invulnerability",
           "type": "switcher",
           "id": "bPerk103:Perks",
-          "help": "Add or remove the perk \"Full Invulnerability\".",
+          "help": "You are fully invulnerable to all sources of damage. It is literally impossible for you to die now.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 2,
+          "groupCondition": [
+            1,
+            2
+          ]
         },
         {
           "text": "Cheat Father's",
           "type": "switcher",
           "id": "bPerk104:Perks",
-          "help": "Add or remove the perk \"Cheat Father's\".",
+          "help": "Extremely op. You will one-hit kill your targets. It takes a will of a giant not to use this perk.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 3,
+          "groupCondition": [
+            1,
+            3
+          ]
         },
         {
           "text": "Refilling (100%)",
           "type": "switcher",
           "id": "bPerk105:Perks",
-          "help": "Add or remove the perk \"Refilling (100%)\".",
+          "help": "After emptying your entire ammo and reloading, you will have a 100% chance of refilling your clip somehow.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 4,
+          "groupCondition": [
+            1,
+            4
+          ]
         },
         {
           "text": "Combined Maximum Bloody Mess",
           "type": "switcher",
           "id": "bPerk106:Perks",
-          "help": "Add or remove the perk \"Combined Maximum Bloody Mess\".",
+          "help": "Combined version of all Combined Bloody Mess Perks with 100% chance, instead of 10% chance of causing nearby enemies to explode.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 5,
+          "groupCondition": [
+            1,
+            5
+          ]
         },
         {
           "text": "Dimensional Pocket",
           "type": "switcher",
           "id": "bPerk107:Perks",
-          "help": "Add or remove the perk \"Dimensional Pocket\".",
+          "help": "Adds 5 billion to your carry weight: you are never over-encumbered.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 6,
+          "groupCondition": [
+            1,
+            6
+          ]
         },
         {
           "text": "Pinpoint Accuracy",
           "type": "switcher",
           "id": "bPerk108:Perks",
-          "help": "Add or remove the perk \"Pinpoint Accuracy\".",
+          "help": "Your weapon's hip-fire accuracy have become pin-point accurate.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
-          }
+          },
+          "groupControl": 7,
+          "groupCondition": [
+            1,
+            7
+          ]
         },
         {
           "text": "Lucky Hittin' (100%)",
           "type": "switcher",
           "id": "bPerk109:Perks",
-          "help": "Add or remove the perk \"Lucky Hittin' (100%)\".",
+          "help": "You gain 100% chance to score critical hits, whether you're in VATS or outside. It doesn't matter.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 8,
+          "groupCondition": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Debug log",
+      "content": [
+        {
+          "text": "<font color='#AAAAAA'>For bug reports only. Off by default. Use it when you have a problem with CLM and want to send a report: turn it on, play until the problem happens, turn it off, and send the file. While it is on it writes a plain text file on your own PC; nothing is sent anywhere, and nothing is recorded while it is off.</font>",
+          "type": "text",
+          "html": true
+        },
+        {
+          "text": "Debug log",
+          "type": "section"
+        },
+        {
+          "text": "Record a debug log",
+          "type": "switcher",
+          "id": "bLog:Debug",
+          "help": "Off (default). On: CLM records what happens to a text file on your PC until you turn this off again, also after you close and restart the game. Remember to turn it off once you no longer need it.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }
+        },
+        {
+          "text": "state: recording",
+          "type": "hiddenSwitcher",
+          "id": "bLogActive:Debug",
+          "groupControl": 1,
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "text": "state: could not start",
+          "type": "hiddenSwitcher",
+          "id": "bLogFailed:Debug",
+          "groupControl": 2,
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "text": "<font color='#66CC66'>Recording now.</font> Remember to turn it off once you no longer need it.",
+          "type": "text",
+          "html": true,
+          "groupCondition": 1
+        },
+        {
+          "text": "<font color='#FF6666'>The log could not start: the game's script logging is switched off.</font> See \"If it will not turn on\" below.",
+          "type": "text",
+          "html": true,
+          "groupCondition": 2
+        },
+        {
+          "text": "Which file? Can it be written?",
+          "type": "button",
+          "help": "Shows the name of the file the log is written to, or checks that the game can write one (and says what to do if it cannot).",
+          "action": {
+            "type": "CallFunction",
+            "form": "CLM - MCM.esp|801",
+            "function": "LogStatus",
+            "params": []
+          }
+        },
+        {
+          "text": "What it records",
+          "type": "section"
+        },
+        {
+          "text": "Hits you deal and take (who, with what, power, sneak, bash or blocked, health before and after), explosions and grenades that hit you, kills, magic effects put on you and on the enemies you fight, your health, action points, rads, resistances, speed, jump height and carry weight when they change, combat starting and ending, what you equip and which CLM legendaries your gear has, the CLM effects and perks active on you, where you are (location, cell, and your position every few seconds while you move).",
+          "type": "text"
+        },
+        {
+          "text": "Every line is written to the file the moment it happens: there is no save step, so the log is kept when the game ends, however it ends (quitting, a crash, or qqq in the console). Only the very last moment before a crash can be missing: that is the game's file writing, not something a mod controls.",
+          "type": "text"
+        },
+        {
+          "text": "Where the file is",
+          "type": "section"
+        },
+        {
+          "text": "Documents\\My Games\\Fallout4\\Logs\\Script\\User\\Fallout 4 - CLM debug 0001.0.log",
+          "type": "text"
+        },
+        {
+          "text": "A new numbered file each time you start the game with the log on (0001, 0002...): the highest number is the newest, and old ones are kept until you delete them. Windows shows the date and time of each file, and every line in it starts with the real date and time. It is a plain text file: the game gives it the ending .log, and it opens in Notepad.",
+          "type": "text"
+        },
+        {
+          "text": "If it will not turn on",
+          "type": "section"
+        },
+        {
+          "text": "The game only writes script logs when its Papyrus logging is on, and a mod cannot switch that on. Add these three lines to Fallout4Custom.ini in Documents\\My Games\\Fallout4 (with Mod Organizer 2: the INI Editor in its Tools menu), restart the game, then turn the log on:",
+          "type": "text"
+        },
+        {
+          "text": "[Papyrus]",
+          "type": "text"
+        },
+        {
+          "text": "bEnableLogging=1",
+          "type": "text"
+        },
+        {
+          "text": "bEnableTrace=1",
+          "type": "text"
+        },
+        {
+          "text": "When you are done",
+          "type": "section"
+        },
+        {
+          "text": "Turn \"Record a debug log\" off again. It stays on, also in your next game sessions, until you do; the log is small work for the game, but there is no reason to keep recording. You can then take the three ini lines out again, and delete the log files you do not need.",
+          "type": "text"
         }
       ]
     }

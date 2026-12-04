@@ -28,6 +28,13 @@ data/, written to dist/PlayStation/:
 - loot mode: its drop perk was given by a scripted quest. Instead a "CLM Loot Manual" magazine (BOOK teaching the
   loot perk, as vanilla magazines teach perks) is made once at the chemistry station
   (CLM Settings) while Loot mode is on. The perk's own conditions still check the Loot mode setting.
+2.2 (2026-12-04):
+- Free crafting's loose-mod clean-up (A1ALMQUST_FreeLooseMods and its form list) is a scripted quest: left out, so
+  on PlayStation the workbench still hands back loose mods under Free crafting, as in 2.1;
+- Slaggin' needs no script but its purple glow is CLM art: the vanilla poison glow it was copied from instead;
+- Mesmerizin' is all script: its pink glow (CLM art) goes too, so nothing glows without being calmed;
+- " (PC and Xbox.)" in a description gives way to the PlayStation note;
+- check_no_clm_art: the build stops if any recipe, loot list, perk, book or quest still reaches CLM art.
 """
 from __future__ import annotations
 
@@ -80,6 +87,15 @@ MAGAZINE = 'PerkMagLiveAndLove09'          # vanilla magazine used as the Loot M
 FEATURED_ITEM = 0x001B3FAC                 # its FeaturedItem keyword (with FIMD: Live & Love's own pickup message)
 MAG_SWF = 'Components\\Magazine perks\\MP_Wasteland Survival Guide.swf'   # the HUD plays it on reading
 FN_HAS_PERK, FN_GET_HEALTH_PERCENTAGE, FN_GET_LEVEL, OP_GE, OP_LT, OP_LE = 448, 430, 80, 3 << 5, 4 << 5, 5 << 5
+FREE_LOOSE_QUEST, FREE_LOOSE_LIST = 'A1ALMQUST_FreeLooseMods', 'A1ALMFLST_LooseMods'   # tools/config/free_loose.py
+# legendaries whose one perk holds a records-only part next to a scripted ability: the reference walk would call
+# them all-script. Editor ID -> the part that needs the script.
+# Editor ID -> (the part that needs the script, for platforms.csv; the PlayStation note, replacing the general one
+# and the description's own " (... PC and Xbox only.)").
+PARTLY = {'A1ALMOMOD_Legendary_Armor_InspiringDefence': (
+    'the 15-second boost after a block (no stagger while blocking still works)',
+    ' (PlayStation: the 15-second boost needs a script, so only "cannot be staggered while blocking" works there.)')}
+SLAG_GLOW, MESMERIZE_MGEF = 'A1ALMEFSH_Slag', 'A1ALMMGEF_Target_Effect_Mesmerize'     # tools/edits/gen_new_22.py
 BEFORE_BOOK = {'GMST', 'KYWD', 'LCRT', 'AACT', 'TRNS', 'CMPO', 'TXST', 'GLOB', 'DMGT', 'CLAS', 'FACT', 'HDPT', 'EYES',
                'RACE', 'SOUN', 'ASPC', 'MGEF', 'LTEX', 'ENCH', 'SPEL', 'ACTI', 'TACT', 'ARMO'}
 
@@ -218,9 +234,26 @@ def reaches(graph, start: int, targets: set[int], stop: set[int]) -> bool:
 
 def append_desc(r: Record, note: str) -> None:
     d = r.get('DESC')
-    text = d.zstring if d else ''
+    text = re.sub(r' \([^()]*PC and Xbox[^()]*\)', '', d.zstring if d else '')   # the PlayStation note says it instead
     if note.strip() not in text:
         r.set('DESC', zstr(text + note))
+
+
+ART = re.compile(rb'[\\/]CLM[\\/][\w\\/ .-]+\.(?:dds|nif|bgsm|bgem|swf|wav|xwm|hkx)', re.I)
+
+
+def check_no_clm_art(e: Edit, left_out: list[str]) -> None:
+    """Nothing a player can get (recipes, loot lists, perks, books) may reach a record that names CLM's own art:
+    PlayStation mods have no assets. Records only reachable from left-out legendaries are fine."""
+    graph = reference_graph(e)
+    art = {f for f, r in e.own.items() if any(ART.search(s.data) for s in r.subrecords)}
+    gone = {e.main.by_edid(x).formid for x in left_out}
+    bad = []
+    for f, r in e.own.items():
+        if r.sig in ('COBJ', 'LVLI', 'PERK', 'BOOK', 'QUST') and not (graph[f] & gone) and reaches(graph, f, art, gone):
+            bad.append(r.edid)
+    if bad:
+        raise SystemExit('PlayStation build reaches CLM art from: ' + ', '.join(sorted(bad)[:20]))
 
 
 def build(game: Path) -> None:
@@ -329,10 +362,14 @@ def build(game: Path) -> None:
                        for s in m.own[f].subrecords if s.sig == 'EFID']
             effects = [x for x in effects if x in m.own]
             whole = effects and all(x in script_mgefs or reaches(graph, x, script_mgefs, set()) for x in effects)
-            append_desc(r, NOTE_SCRIPT if whole else NOTE_PART)
+            if r.edid in PARTLY:      # one perk holds both a records-only part and a scripted one
+                whole = False
+            append_desc(r, NOTE_SCRIPT if whole else PARTLY[r.edid][1] if r.edid in PARTLY else NOTE_PART)
             report.append(f'{"script" if whole else "part-script"} note: {r.get("FULL").zstring}')
             if whole:
                 platforms[r.edid] = ('PC and Xbox only', 'needs a script: does nothing on PlayStation')
+            elif r.edid in PARTLY:
+                platforms[r.edid] = ('PlayStation: partly', 'does nothing there: ' + PARTLY[r.edid][0])
             else:
                 parts = sorted({(m.own[x].get('FULL').zstring if m.own[x].get('FULL') else m.own[x].edid)
                                 for x in effects if x in script_mgefs or reaches(graph, x, script_mgefs, set())})
@@ -403,7 +440,7 @@ def build(game: Path) -> None:
         Subrecord(s.sig, zstr('CLM Perks') if s.sig == 'FULL' else s.data) for s in cat.subrecords if s.sig != 'EDID']
     cat.mark_dirty()
     m.add(cat)
-    for page, edid, name in perks:
+    for page, edid, name, _ in perks:
         perk = main.by_edid(edid)
         book_id = f'A1ALMBOOK_Perk_{edid.removeprefix("A1ALMPERK_")}'
         book = magazine_for(magazine, book_id, f'CLM Perk: {name}', perk)
@@ -430,7 +467,28 @@ def build(game: Path) -> None:
     r = main.by_edid('co_A1ALMSET_ShowAll')
     r.set('DESC', zstr('Show every legendary, as before 2.1. Without it, the concise view: one legendary per group of '
                        'similar effects; to show just one group, make its "CLM Group" item (category CLM Groups). '
-                       'PlayStation: a save from before 2.1 needs this to keep every legendary shown (spawning ones included).'))
+                       'Spawning legendaries are separate: "Show spawning legendaries". PlayStation: a save from before 2.1 '
+                       'needs this to keep every legendary shown.'))
+
+    # 2.2: Free crafting's loose-mod clean-up is a scripted quest: left out with its form list (on PlayStation the
+    # workbench still hands back loose mods under Free crafting, as in 2.1)
+    for edid in (FREE_LOOSE_QUEST, FREE_LOOSE_LIST):
+        r = main.by_edid(edid)
+        if r is not None:
+            m.remove(r)
+            report.append(f'removed {edid}')
+    # 2.2: Slaggin' works without scripts; its purple glow is CLM art: the vanilla poison glow it was copied from
+    r = main.by_edid(SLAG_GLOW)
+    r.set('NAM8', fo.by_edid('PoisonDamageFXS').get('NAM8').data)
+    report.append(f'{SLAG_GLOW}: vanilla poison glow')
+    platforms['A1ALMOMOD_Legendary_Weapon_Slagging'] = ('PlayStation: changed', 'green poison glow instead of purple')
+    # 2.2: Mesmerizin' is all script; without its shader nothing glows pink with no calm to go with it
+    r = main.by_edid(MESMERIZE_MGEF)
+    d = bytearray(r.get('DATA').data)
+    struct.pack_into('<I', d, 32, 0)
+    r.set('DATA', bytes(d))
+    report.append(f'{MESMERIZE_MGEF}: no hit shader')
+    check_no_clm_art(Edit(main, main), LEFT_OUT)      # fresh: the records as they now are
 
     for name, p in plugins.items():
         p.save(OUT / name)

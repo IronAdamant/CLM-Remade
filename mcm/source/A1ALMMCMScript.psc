@@ -109,7 +109,6 @@ Function Sync()
 	Put("bShowOP:Settings", On(2), start)
 	Put("bShowVariants:Settings", On(3), start)
 	Put("bHidePerk:Settings", On(4), start)
-	Put("bHideSpawn:Settings", On(5), start)
 	Put("bPicker:Settings", On(8), start)
 	Put("bShowAll:Settings", On(9), start)
 	Put("bLootHidden:Settings", On(10), start)
@@ -145,6 +144,18 @@ Function PutInt(string asID, int aiValue, int aiStart)
 EndFunction
 
 Function OnMCMSettingChange(string asModName, string asID)
+	; not settings: the perk pages' "Show all" switches only change what the menu lists, and the debug log's switch
+	; belongs to A1ALMMCMLogScript. Returning here also keeps them from stopping a running Sync.
+	If asID == "bLog:Debug"
+		Return
+	EndIf
+	int j = 0
+	While j < 15
+		If asID == "bOpen" + j + ":Perks"
+			Return
+		EndIf
+		j += 1
+	EndWhile
 	changes += 1
 	A1ALMMCM.SetValue(1)
 	If asID == "iCrafting:Settings"
@@ -161,8 +172,6 @@ Function OnMCMSettingChange(string asModName, string asID)
 		SetSetting(3, MCM.GetModSettingBool(ModName, asID))
 	ElseIf asID == "bHidePerk:Settings"
 		SetSetting(4, MCM.GetModSettingBool(ModName, asID))
-	ElseIf asID == "bHideSpawn:Settings"
-		SetSetting(5, MCM.GetModSettingBool(ModName, asID))
 	ElseIf asID == "bPicker:Settings"
 		SetSetting(8, MCM.GetModSettingBool(ModName, asID))
 	ElseIf asID == "bShowAll:Settings"
@@ -187,6 +196,7 @@ Function OnMCMSettingChange(string asModName, string asID)
 			If asID == "bPerk" + i + ":Perks"
 				If MCM.GetModSettingBool(ModName, asID)
 					Game.GetPlayer().AddPerk(Perks[i])
+					DropOtherVariants(i)
 				Else
 					Game.GetPlayer().RemovePerk(Perks[i])
 				EndIf
@@ -195,6 +205,61 @@ Function OnMCMSettingChange(string asModName, string asID)
 			i += 1
 		EndWhile
 	EndIf
+EndFunction
+
+; strengths of one perk (Jumpy 50% to 300%, Speedy, Refilling...): turning one on turns the others off
+Function DropOtherVariants(int aiPerk)
+	int variant = VariantGroup(aiPerk)
+	If variant == 0
+		Return
+	EndIf
+	Actor player = Game.GetPlayer()
+	int j = 0
+	While j < Perks.Length
+		If j != aiPerk && VariantGroup(j) == variant
+			If player.HasPerk(Perks[j])
+				player.RemovePerk(Perks[j])
+			EndIf
+			MCM.SetModSettingBool(ModName, "bPerk" + j + ":Perks", false)
+		EndIf
+		j += 1
+	EndWhile
+	MCM.RefreshMenu()
+EndFunction
+
+; 0: no strengths to choose between; otherwise the perks with the same number are strengths of one perk
+int Function VariantGroup(int aiPerk)
+	If aiPerk == 57 || aiPerk == 58
+		Return 1
+	EndIf
+	If aiPerk == 30 || aiPerk == 31
+		Return 2
+	EndIf
+	If aiPerk == 32 || aiPerk == 33
+		Return 3
+	EndIf
+	If aiPerk == 75 || aiPerk == 76
+		Return 4
+	EndIf
+	If aiPerk == 19 || aiPerk == 20 || aiPerk == 21 || aiPerk == 22 || aiPerk == 23 || aiPerk == 24
+		Return 5
+	EndIf
+	If aiPerk == 92 || aiPerk == 93 || aiPerk == 94 || aiPerk == 95 || aiPerk == 109
+		Return 6
+	EndIf
+	If aiPerk == 53 || aiPerk == 54
+		Return 7
+	EndIf
+	If aiPerk == 39 || aiPerk == 40 || aiPerk == 105
+		Return 8
+	EndIf
+	If aiPerk == 28 || aiPerk == 29
+		Return 9
+	EndIf
+	If aiPerk == 13 || aiPerk == 14 || aiPerk == 15 || aiPerk == 16 || aiPerk == 17 || aiPerk == 18
+		Return 10
+	EndIf
+	Return 0
 EndFunction
 
 bool Function On(int aiIndex)
@@ -327,263 +392,267 @@ Form Function PickItem(int aiIndex)
 	ElseIf aiIndex == 21
 		Return Game.GetFormFromFile(0x4AC834, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 22
-		Return Game.GetFormFromFile(0x4AC836, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD300, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 23
-		Return Game.GetFormFromFile(0x4AC838, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC836, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 24
-		Return Game.GetFormFromFile(0x4AC83A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC838, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 25
-		Return Game.GetFormFromFile(0x4ACDED, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC83A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 26
-		Return Game.GetFormFromFile(0x4AC83C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACDED, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 27
-		Return Game.GetFormFromFile(0x4AC83E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC83C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 28
-		Return Game.GetFormFromFile(0x4AC840, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD302, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 29
-		Return Game.GetFormFromFile(0x4AC842, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC83E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 30
-		Return Game.GetFormFromFile(0x4AC844, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC840, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 31
-		Return Game.GetFormFromFile(0x4AC846, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC842, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 32
-		Return Game.GetFormFromFile(0x4ACDEF, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC844, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 33
-		Return Game.GetFormFromFile(0x4AC848, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC846, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 34
-		Return Game.GetFormFromFile(0x4AC84A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACDEF, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 35
-		Return Game.GetFormFromFile(0x4AC84C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC848, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 36
-		Return Game.GetFormFromFile(0x4AC84E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC84A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 37
-		Return Game.GetFormFromFile(0x4AC850, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC84C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 38
-		Return Game.GetFormFromFile(0x4AC852, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC84E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 39
-		Return Game.GetFormFromFile(0x4AC854, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC850, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 40
-		Return Game.GetFormFromFile(0x4AC856, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC852, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 41
-		Return Game.GetFormFromFile(0x4AC858, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC854, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 42
-		Return Game.GetFormFromFile(0x4AC85A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC856, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 43
-		Return Game.GetFormFromFile(0x4AC85C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC858, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 44
-		Return Game.GetFormFromFile(0x4AC85E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD304, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 45
-		Return Game.GetFormFromFile(0x4AC860, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC85A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 46
-		Return Game.GetFormFromFile(0x4AC862, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC85C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 47
-		Return Game.GetFormFromFile(0x4AC864, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC85E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 48
-		Return Game.GetFormFromFile(0x4AC866, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC860, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 49
-		Return Game.GetFormFromFile(0x4AC868, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC862, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 50
-		Return Game.GetFormFromFile(0x4AC86A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC864, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 51
-		Return Game.GetFormFromFile(0x4AC86C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC866, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 52
-		Return Game.GetFormFromFile(0x4AC86E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC868, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 53
-		Return Game.GetFormFromFile(0x4AC870, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC86A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 54
-		Return Game.GetFormFromFile(0x4AC872, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC86C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 55
-		Return Game.GetFormFromFile(0x4AC874, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC86E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 56
-		Return Game.GetFormFromFile(0x4AC876, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC870, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 57
-		Return Game.GetFormFromFile(0x4AC878, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC872, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 58
-		Return Game.GetFormFromFile(0x4AC87A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC874, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 59
-		Return Game.GetFormFromFile(0x4AC87C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC876, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 60
-		Return Game.GetFormFromFile(0x4AC87E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC878, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 61
-		Return Game.GetFormFromFile(0x4AC880, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC87A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 62
-		Return Game.GetFormFromFile(0x4AC882, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC87C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 63
-		Return Game.GetFormFromFile(0x4AC884, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC87E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 64
-		Return Game.GetFormFromFile(0x4AC886, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC880, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 65
-		Return Game.GetFormFromFile(0x4AC888, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC882, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 66
-		Return Game.GetFormFromFile(0x4ACA10, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC884, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 67
-		Return Game.GetFormFromFile(0x4AC88A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC886, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 68
-		Return Game.GetFormFromFile(0x4AC88C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC888, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 69
-		Return Game.GetFormFromFile(0x4AC88E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA10, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 70
-		Return Game.GetFormFromFile(0x4AC890, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC88A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 71
-		Return Game.GetFormFromFile(0x4ACA11, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC88C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 72
-		Return Game.GetFormFromFile(0x4AC892, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC88E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 73
-		Return Game.GetFormFromFile(0x4AC894, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC890, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 74
-		Return Game.GetFormFromFile(0x4AC896, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA11, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 75
-		Return Game.GetFormFromFile(0x4ACAF8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC892, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 76
-		Return Game.GetFormFromFile(0x4AC898, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC894, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 77
-		Return Game.GetFormFromFile(0x4AC89A, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC896, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 78
-		Return Game.GetFormFromFile(0x4AC89C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACAF8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 79
-		Return Game.GetFormFromFile(0x4AC89E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC898, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 80
-		Return Game.GetFormFromFile(0x4AC8A0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC89A, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 81
-		Return Game.GetFormFromFile(0x4AC8A2, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC89C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 82
-		Return Game.GetFormFromFile(0x4AC8A4, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC89E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 83
-		Return Game.GetFormFromFile(0x4AC8A6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8A0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 84
-		Return Game.GetFormFromFile(0x4AC8A8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8A2, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 85
-		Return Game.GetFormFromFile(0x4AC8AA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8A4, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 86
-		Return Game.GetFormFromFile(0x4AC8AC, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8A6, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 87
-		Return Game.GetFormFromFile(0x4AC8AE, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8A8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 88
-		Return Game.GetFormFromFile(0x4AC8B0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8AA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 89
-		Return Game.GetFormFromFile(0x4AC8B2, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8AC, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 90
-		Return Game.GetFormFromFile(0x4AC8B4, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8AE, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 91
-		Return Game.GetFormFromFile(0x4AC9A0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8B0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 92
-		Return Game.GetFormFromFile(0x4AC8B6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8B2, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 93
-		Return Game.GetFormFromFile(0x4ACEC6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8B4, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 94
-		Return Game.GetFormFromFile(0x4ACA12, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC9A0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 95
-		Return Game.GetFormFromFile(0x4AC8B8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8B6, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 96
-		Return Game.GetFormFromFile(0x4AC8BA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACEC6, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 97
-		Return Game.GetFormFromFile(0x4AC8BC, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA12, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 98
-		Return Game.GetFormFromFile(0x4AC8BE, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8B8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 99
-		Return Game.GetFormFromFile(0x4ACEC8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8BA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 100
-		Return Game.GetFormFromFile(0x4AC8C0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8BC, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 101
-		Return Game.GetFormFromFile(0x4ACA9E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8BE, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 102
-		Return Game.GetFormFromFile(0x4ACA9F, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACEC8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 103
-		Return Game.GetFormFromFile(0x4AC8C2, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8C0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 104
-		Return Game.GetFormFromFile(0x4AC8C4, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA9E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 105
-		Return Game.GetFormFromFile(0x4AC8C6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA9F, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 106
-		Return Game.GetFormFromFile(0x4AC8C8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8C2, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 107
-		Return Game.GetFormFromFile(0x4AC8CA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8C4, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 108
-		Return Game.GetFormFromFile(0x4AC8CC, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8C6, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 109
-		Return Game.GetFormFromFile(0x4AC8CE, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8C8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 110
-		Return Game.GetFormFromFile(0x4AC8D0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8CA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 111
-		Return Game.GetFormFromFile(0x4AC8D2, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8CC, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 112
-		Return Game.GetFormFromFile(0x4AC8D4, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8CE, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 113
-		Return Game.GetFormFromFile(0x4ACA13, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8D0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 114
-		Return Game.GetFormFromFile(0x4AC8D6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8D2, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 115
-		Return Game.GetFormFromFile(0x4AC8D8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8D4, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 116
-		Return Game.GetFormFromFile(0x4AC8DA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACA13, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 117
-		Return Game.GetFormFromFile(0x4ACAF9, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8D6, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 118
-		Return Game.GetFormFromFile(0x4ACF7B, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8D8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 119
-		Return Game.GetFormFromFile(0x4ACF7E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AC8DA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 120
-		Return Game.GetFormFromFile(0x4AD05E, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACAF9, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 121
-		Return Game.GetFormFromFile(0x4ACF8D, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF7B, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 122
-		Return Game.GetFormFromFile(0x4ACF96, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF7E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 123
-		Return Game.GetFormFromFile(0x4ACF99, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD05E, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 124
-		Return Game.GetFormFromFile(0x4ACF9C, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF8D, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 125
-		Return Game.GetFormFromFile(0x4ACF9F, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF96, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 126
-		Return Game.GetFormFromFile(0x4ACFA2, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF99, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 127
-		Return Game.GetFormFromFile(0x4ACFA5, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF9C, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 128
-		Return Game.GetFormFromFile(0x4ACFA8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACF9F, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 129
-		Return Game.GetFormFromFile(0x4ACFAB, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFA2, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 130
-		Return Game.GetFormFromFile(0x4ACFAE, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFA5, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 131
-		Return Game.GetFormFromFile(0x4ACFB1, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFA8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 132
-		Return Game.GetFormFromFile(0x4ACFB4, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFAB, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 133
-		Return Game.GetFormFromFile(0x4ACFB7, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFAE, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 134
-		Return Game.GetFormFromFile(0x4ACFBA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFB1, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 135
-		Return Game.GetFormFromFile(0x4ACFBD, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFB4, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 136
-		Return Game.GetFormFromFile(0x4ACFC0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFB7, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 137
-		Return Game.GetFormFromFile(0x4AD061, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFBA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 138
-		Return Game.GetFormFromFile(0x4ACFC9, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFBD, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 139
-		Return Game.GetFormFromFile(0x4ACFCC, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFC0, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 140
-		Return Game.GetFormFromFile(0x4AD064, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD061, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 141
-		Return Game.GetFormFromFile(0x4ACFD8, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFC9, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 142
-		Return Game.GetFormFromFile(0x4ACFDB, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFCC, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 143
-		Return Game.GetFormFromFile(0x4ACFDE, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4AD064, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 144
-		Return Game.GetFormFromFile(0x4ACFE1, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFD8, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 145
-		Return Game.GetFormFromFile(0x4ACFE7, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFDB, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 146
-		Return Game.GetFormFromFile(0x4ACFEA, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFDE, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 147
-		Return Game.GetFormFromFile(0x4ACFED, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFE1, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 148
-		Return Game.GetFormFromFile(0x4ACFF0, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFE7, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 149
-		Return Game.GetFormFromFile(0x4ACFF3, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFEA, "Custom Legendary Modifications Remade.esp")
 	ElseIf aiIndex == 150
-		Return Game.GetFormFromFile(0x4ACFF6, "Custom Legendary Modifications Remade.esp")
+		Return Game.GetFormFromFile(0x4ACFED, "Custom Legendary Modifications Remade.esp")
+	ElseIf aiIndex == 151
+		Return Game.GetFormFromFile(0x4ACFF0, "Custom Legendary Modifications Remade.esp")
+	ElseIf aiIndex == 152
+		Return Game.GetFormFromFile(0x4ACFF3, "Custom Legendary Modifications Remade.esp")
 	EndIf
 	Return None
 EndFunction

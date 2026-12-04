@@ -27,7 +27,7 @@ JUMP, RUSH = 'A1ALMSPEL_Ability_Armor_Jumpers_Boost', 'A1ALMSPEL_Ability_Armor_M
 EDITS = [
     f'rec.copy | A1ALMSPEL_Ability_Armor_Jumpers | {JUMP}', f"text.set | {JUMP} | FULL | CLM: Jumper's (jump)",
     f'field.set | {JUMP} | Effects\\[0]\\EFID | @A1ALMMGEF_Fortify_Effect_Movement_Jump_Height_Mult',
-    f'effect.magnitude | {JUMP} | 0 | 4',
+    f'effect.magnitude | {JUMP} | 0 | 3',    # four times as high = +300% (tools/edits/fix_jump_22.py)
     f'rec.copy | A1ALMSPEL_Ability_Armor_Momentum | {RUSH}', f'text.set | {RUSH} | FULL | CLM: Momentum (rush)',
     f'field.set | {RUSH} | Effects\\[0]\\EFID | @A1ALMMGEF_Fortify_Effect_Movement_Speed_Mult',
     f'effect.magnitude | {RUSH} | 0 | 20',

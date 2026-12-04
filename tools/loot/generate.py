@@ -73,6 +73,13 @@ def holotape_edid(kind: str, family: str) -> str:
     return f'A1ALMMISC_Unlock_{kind.capitalize()}_{slug(family)}'
 
 
+def can_drop(r: dict) -> bool:
+    """Summoning legendaries (families "Spawn: ...") never drop, neither their loose mods nor their family holotapes,
+    in either chain (author's decision, 2026-12-04, after a player found one in loot and was surrounded by legendary
+    creatures in a settlement). Their items and unlocked recipes still exist; Free and Costly crafting are unchanged."""
+    return not r['family'].startswith('Spawn: ')
+
+
 def loose_edid(omod: str) -> str:
     return 'A1ALMMISC_LooseMod_' + omod.removeprefix('A1ALMOMOD_Legendary_')
 
@@ -132,7 +139,7 @@ def write_spec(plan: list[dict], data: Path, ack: Path) -> Path:
               f'copy | @{costly[r["edid"]]} | co_{r["edid"]}_Unlocked']
     hide = concise_hidden(p)
     for chain in CHAINS:
-        sizes = pool_sizes([r for r in plan if chain or r['edid'] not in hide], plan)
+        sizes = pool_sizes([r for r in plan if can_drop(r) and (chain or r['edid'] not in hide)], plan)
         for kind in KINDS:
             s.append(f'new | LVLI | {PRE}LL_Pool_{kind}{chain}')
             s += [f'new | LVLI | {PRE}LL_Pool_{kind}{chain}_Part{i + 1}' for i in range(pool_parts(sizes[kind]))
@@ -186,11 +193,11 @@ def pool_parts(n: int) -> int:
 
 
 def pool_sizes(rows: list[dict], plan: list[dict]) -> dict:
-    """rows: the legendaries that drop in this chain; plan: all of them (every family keeps its holotape)."""
+    """rows: the legendaries that drop in this chain; plan: all of them (every family that drops keeps its holotape)."""
     sizes = defaultdict(int)
     for r in rows:
         sizes[{'common': 'Common', 'uncommon': 'Uncommon', 'rare': 'Rare', 'OP': 'OP'}[r['tier']]] += 1
-    sizes['Holotape'] = len({(r['kind'], r['family']) for r in plan})
+    sizes['Holotape'] = len({(r['kind'], r['family']) for r in plan if can_drop(r)})
     sizes['Catalyst'] = len(CATALYSTS)
     return sizes
 
@@ -259,10 +266,10 @@ def write_raw(plan: list[dict], data: Path, ack: Path) -> None:
     for chain in CHAINS:
         pools = {'Common': [], 'Uncommon': [], 'Rare': [], 'OP': [], 'Holotape': [], 'Catalyst': []}
         for r in plan:
-            if chain or r['edid'] not in hide:
+            if can_drop(r) and (chain or r['edid'] not in hide):
                 pools[{'common': 'Common', 'uncommon': 'Uncommon', 'rare': 'Rare', 'OP': 'OP'}[r['tier']]].append(
                     (ref(loose_edid(r['edid'])), 1))
-        for kind, fam in sorted({(r['kind'], r['family']) for r in plan}):
+        for kind, fam in sorted({(r['kind'], r['family']) for r in plan if can_drop(r)}):
             pools['Holotape'].append((ref(holotape_edid(kind, fam)), 1))
         pools['Catalyst'] = [(ref(e), 1) for e, _, _ in CATALYSTS.values()]
         for kind, items in pools.items():

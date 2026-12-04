@@ -36,13 +36,21 @@ RECORDER = 'CLM - Debug Recorder.esp'
 QUEST = 'A1ALMDBG_Recorder'
 SCRIPT = 'A1ALMDBG_RecorderScript'
 VALUES = ['JumpHeightMult', 'SpeedMult', 'Strength', 'DamageResist', 'EnergyResist', 'RadResistExposure',
-          'CarryWeight']  # not Health/ActionPoints: they change constantly in play
+          'CarryWeight', 'AddictionCount']  # not Health/ActionPoints: they change constantly in play
 TRACED = ['A1ALMMGEF_BurstFireEffect', 'A1ALMMGEF_CinematicCameraEffect', 'A1ALMMGEF_DragonDashEffect',
           'A1ALMMGEF_DrainOnHitScript', 'A1ALMMGEF_ExplodeAfterDeathScript',
           'A1ALMMGEF_OnHealthUseStim', 'A1ALMMGEF_OnHitArmourEffect', 'A1ALMMGEF_OnKillArmourEffect',
           'A1ALMMGEF_OnMeleeEffect', 'A1ALMMGEF_PercentDamageEffect', 'A1ALMMGEF_CleaveEffect',
           'A1ALMMGEF_NecromancerEffect', 'A1ALMMGEF_RisenEffect', 'A1ALMMGEF_PolymorphEffect', 'A1ALMMGEF_ShrinkEffect',
-          'A1ALMMGEF_ExplodeOnHitEffect', 'A1ALMMGEF_ImplodeEffect']
+          'A1ALMMGEF_ExplodeOnHitEffect', 'A1ALMMGEF_ImplodeEffect',
+          # 2.2 (tools/edits/gen_new_22.py)
+          'A1ALMMGEF_DelayedStrikeEffect', 'A1ALMMGEF_CastOnCasterEffect', 'A1ALMMGEF_ExplodeOnDeathEffect',
+          'A1ALMMGEF_FractureEffect', 'A1ALMMGEF_CrowdEffect', 'A1ALMMGEF_ReloadNovaEffect', 'A1ALMMGEF_ChargeEffect',
+          'A1ALMMGEF_SummonAlliesEffect', 'A1ALMMGEF_AdaptEffect', 'A1ALMMGEF_OnConsumeEffect',
+          'A1ALMMGEF_OnBlockEffect', 'A1ALMMGEF_OnHitNovaEffect', 'A1ALMMGEF_OnHitRestoreEffect',
+          'A1ALMMGEF_OnHitFromBehindEffect', 'A1ALMMGEF_OnHitBlinkEffect', 'A1ALMMGEF_KillStreakEffect',
+          'A1ALMMGEF_OnHitMarkEffect', 'A1ALMMGEF_OnBlockElementsEffect', 'A1ALMMGEF_MesmerizeEffect',
+          'A1ALMFreeLooseModsScript']   # tools/config/free_loose.py
 
 
 def watch_lists(main_path: Path, ack: Path) -> tuple[list[str], list[str], list[str]]:

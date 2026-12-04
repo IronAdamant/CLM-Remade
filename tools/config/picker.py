@@ -46,7 +46,7 @@ CATEGORIES = {
     ('armor', 'Armour: Defence'): ['Plating', 'Juggernaut', 'Shields', 'Immunities', 'Bouncing and Jedi',
                                    'Forbidden (armour)'],
     ('armor', 'Armour: Retaliation'): ['Untouchable', 'Punching', "Shavka's Explosive Striking", 'Flaming', "Radiatin'",
-                                       'Brawlers', 'Impact Landing'],
+                                       'Brawlers', 'Impact Landing', 'Parrying', 'Reflexes'],
     ('armor', 'Armour: Movement'): ["Jumpy and Flyin'", 'Speedy', 'Nimble', 'Combined Speed and Jump'],
     ('armor', 'Armour: Stealth and Sight'): ['Ghostly and Camouflaged', 'Sight', 'Steady aim'],
     ('armor', 'Armour: Combat'): ["Fisto's", "Lucky Hittin'", 'Murderous', 'Factional Damaging', "One Punch Man's",
@@ -55,7 +55,7 @@ CATEGORIES = {
                                     'Surroundings'],
     ('weapon', 'Weapon: Damage'): ["Hurtin'", 'Heavy hitters', "Destroyer's", 'Savage', 'Forcible', 'Fury',
                                    "Slayer's", 'Backstabbing', "Limb Breaker's", 'Relentless', 'Forbidden (weapon)',
-                                   'RoomClearing'],
+                                   'RoomClearing', 'Conditional damage'],
     ('weapon', 'Weapon: Elemental'): ['Elemental', 'Fire', 'Cold', 'Shock', 'Poison and acid', 'Bleeding', 'Energy',
                                       'Alien tech'],
     ('weapon', 'Weapon: Explosive Rounds'): ['BioReactive Explosive', 'Havoc', 'Rebounding', 'Spikes', "Garm's",
@@ -223,13 +223,12 @@ def write_raw(fams: dict, data: Path, ack: Path) -> None:
                  ctda(OP_EQ, 0.0, FN_GET_GLOBAL_VALUE, ref(home, MCM_GLOBAL))]
         n = total[(kind, family)]
         all_op = n and needs[(kind, family)][('op', 3)] == n
-        for key, op in (('op', OP_GE), ('noperk', OP_EQ), ('nospawn', OP_EQ)):
+        for key, op in (('op', OP_GE), ('noperk', OP_EQ)):
             if n and needs[(kind, family)][(key, op >> 5)] == n:
                 conds += setting(key, op == OP_GE)
         if family.startswith('Spawn: '):     # spawns hidden by default (2.1): picks only once they can show
-            either = [(FN_GET_ITEM_COUNT, ITEMS['spawn'][0]), (FN_GET_GLOBAL_VALUE, setting_global('spawn')),
-                      (FN_GET_ITEM_COUNT, ITEMS['all'][0]), (FN_GET_GLOBAL_VALUE, setting_global('all'))]
-            conds += [ctda((OP_GE if fn == FN_GET_ITEM_COUNT else OP_EQ) | (FLAG_OR if i < 3 else 0), 1.0, fn,
+            either = [(FN_GET_ITEM_COUNT, ITEMS['spawn'][0]), (FN_GET_GLOBAL_VALUE, setting_global('spawn'))]
+            conds += [ctda((OP_GE if fn == FN_GET_ITEM_COUNT else OP_EQ) | (FLAG_OR if i < 1 else 0), 1.0, fn,
                            ref(home, e)) for i, (fn, e) in enumerate(either)]
         cats = [keyword(f['category'])] + ([keyword(OP_CATEGORY)] if all_op else [])
         text = (f'Picker mode: show the {family.removeprefix("Spawn: ")} {"spawning " if family.startswith("Spawn: ") else ""}'

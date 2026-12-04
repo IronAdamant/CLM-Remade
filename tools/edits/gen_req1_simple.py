@@ -37,7 +37,7 @@ for pct in (10, 25):
     ench = f'A1ALMEnch_Fortify_Effect_JumpHeightMult_{pct}'
     lines += [f'rec.copy | A1ALMEnch_Fortify_Effect_JumpHeightMult_50 | {ench}',
               f'text.set | {ench} | FULL | CLM: Fortify Effect [{pct}% Jump Height Boost]',
-              f'field.set | {ench} | Effects\\[0]\\EFIT\\Magnitude | {1 + pct / 100}']
+              f'field.set | {ench} | Effects\\[0]\\EFIT\\Magnitude | {pct / 100}']  # a bonus: 0.1 = +10%
     new = f'Armor_PerkV_Fortify_Jumpy_{pct}'
     legendary(new, 'Armor_PerkV_Fortify_Jumpy_50', 'Armor_PerkV_Fortify_Jumpy_50', f'CLM: Jumpy ({pct}%)',
               f'This mod increases your Jump Height by {pct}%')

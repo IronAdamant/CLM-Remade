@@ -322,16 +322,6 @@ set | A1ALMGRP_Armor_ExplodingKills | DATA\Weight | 0
 set | A1ALMGRP_Armor_ExplodingKills | DATA\Value | 0
 new | COBJ | co_A1ALMGRP_Armor_ExplodingKills
 new | GLOB | A1ALMGRPG_Armor_ExplodingKills
-copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMGRP_Weapon_LegendaryAndBossSpawns
-set | A1ALMGRP_Weapon_LegendaryAndBossSpawns | FULL | CLM Group: Legendary and boss spawns
-set | A1ALMGRP_Weapon_LegendaryAndBossSpawns | Model\MODL | Props\Holotape_Prop.nif
-remove | A1ALMGRP_Weapon_LegendaryAndBossSpawns | Model\MODT
-remove | A1ALMGRP_Weapon_LegendaryAndBossSpawns | KWDA
-remove | A1ALMGRP_Weapon_LegendaryAndBossSpawns | KSIZ
-set | A1ALMGRP_Weapon_LegendaryAndBossSpawns | DATA\Weight | 0
-set | A1ALMGRP_Weapon_LegendaryAndBossSpawns | DATA\Value | 0
-new | COBJ | co_A1ALMGRP_Weapon_LegendaryAndBossSpawns
-new | GLOB | A1ALMGRPG_Weapon_LegendaryAndBossSpawns
 prunerecords | A1ALMGRP_
 prunerecords | co_A1ALMGRP_
 prunerecords | A1ALMGRPG_

@@ -78,7 +78,7 @@ def fomod(version: str) -> tuple[str, str]:
   <Name>Custom Legendary Modifications Remade</Name>
   <Author>Deadmansprice</Author>
   <Version>{version}</Version>
-  <Description>Over 650 legendary effects to craft at the workbench, or to hunt for as loot. Set up at any chemistry station, with a holotape, or (optional, F4SE) from the pause menu.</Description>
+  <Description>Over 700 legendary effects to craft at the workbench, or to hunt for as loot. Set up at any chemistry station, with a holotape, or (optional, F4SE) from the pause menu.</Description>
   <Groups><element>Weapons</element><element>Armour</element><element>Gameplay</element></Groups>
 </fomod>
 """
@@ -167,6 +167,8 @@ def main():
     shutil.rmtree(tmp)
     import playstation                                  # dist/PlayStation: plugins only, no scripts or assets
     playstation.build(game)
+    import xbox                                         # the Creation Kit's Generate list, kept with the release
+    xbox.write_achlist(DIST / 'Xbox' / f'CLM Remade {a.version} Xbox.achlist')
     for f in sorted(DIST.rglob('*')):
         if f.is_file():
             print(f'{f.relative_to(DIST)}  {f.stat().st_size // 1024} KB')

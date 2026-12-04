@@ -1,12 +1,11 @@
-CUSTOM LEGENDARY MODIFICATIONS REMADE 2.1 (PLAYSTATION)
+CUSTOM LEGENDARY MODIFICATIONS REMADE 2.2 (PLAYSTATION)
 
 Over 600 legendary effects for weapons and armour. Craft them at the workbench, or hunt for them as loot.
 
-WHAT'S NEW IN 2.1
-- Concise view: the workbench shows one balanced legendary per group of similar effects (82 instead of 316). Nothing is removed.
-- Over 70 new legendaries, new armour effects among them.
-- Rebalanced: 56 very strong legendaries moved to OP; weak ones were brought up.
-- Spawning legendaries are hidden by default. Reading a CLM Perk magazine no longer crashes.
+WHAT'S NEW IN 2.2
+- 52 new legendaries. Those that need scripts do nothing on PlayStation (their descriptions say so); Slaggin', Lady Luck's, Mercy Killin', Bone Collectin', Long Shot'n, Junkie's Platin' and more work.
+- Fixed: jump legendaries jumped far too high; spawning legendaries dropped in loot mode; several perks did not do what their names say; "X% less damage" was nearly immunity.
+- "Show spawning legendaries" alone shows or hides the spawning legendaries.
 
 REQUIREMENTS
 Automatron, Far Harbor, Contraptions Workshop and Nuka-World.
@@ -25,8 +24,7 @@ PLAYSTATION DIFFERENCES
 PlayStation mods can't use scripts or new art, so:
 - No holotapes. CLM perks are "CLM Perk" magazines (chemistry station).
 - Left out: the new laser colours and the Kellogg spawn.
-- Changed: Vampiric's family heals on hits but not kills; Auto-Medical and Aid Patch regenerate health; BioReactive explodes on kills only; Midas' leaves ordinary ash.
 - Some effects that need a script do nothing or lose a part. Their descriptions say so.
 
 UPGRADING
-Your gear keeps its legendaries. Saves from before 2.1: make "Show all legendaries" to keep everything shown, and "Show OP legendaries" to keep crafting those now OP.
+Your gear keeps its legendaries. From 2.1: drop "Hide spawning legendaries" if you carry it. Saves from before 2.1: make "Show all legendaries" to keep everything shown.

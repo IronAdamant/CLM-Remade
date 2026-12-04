@@ -10,9 +10,10 @@ Run after tools/config/settings.py (the "Show all" and "Hidden legendaries drop 
 - A hidden legendary's costly and FREE recipes also need one of: "Show all legendaries" (setting item or global), or
   its group's "CLM Group" item (or global, from the F4SE menu). Loot recipes (_Unlocked) also accept "Hidden
   legendaries drop too". Records only, so PlayStation works the same (items at the chemistry station).
-- Spawns: each creature's Legendary and Boss spawns form one group; the plain Random spawns stay. Since 2.1 every
-  spawn's costly and FREE recipes also need "Show spawning legendaries", "Show all legendaries" or that group
-  (hidden by default; author's decision 2026-10-15). Loot recipes do not: a spawn found in loot mode shows.
+- Spawns: every spawn's costly and FREE recipes need "Show spawning legendaries" (item or global), and nothing else
+  shows them (author's decision 2026-12-04: one switch; before, "Show all legendaries" and a "Legendary and boss
+  spawns" group showed them too, and "Hide spawning legendaries" hid them again). Spawns are in no group. They
+  never drop in loot mode (tools/loot/generate.py, can_drop).
 - Existing saves keep everything shown, as before 2.1: a start-game quest (PC/Xbox) gives "Show all legendaries" to
   a save that is past the Vault 111 exit (MQ102 stage 6). New games start with the concise view. PlayStation saves
   cannot run it: players there craft "Show all legendaries" if they want the full list back.
@@ -46,7 +47,7 @@ OP_EQ, OP_GE, FLAG_OR = 0, 3 << 5, 1
 
 
 def groups() -> list[tuple[str, str]]:
-    return [('weapon', g[0]) for g in WEAPON] + [('armor', g[0]) for g in ARMOUR] + [SPAWNS]
+    return [('weapon', g[0]) for g in WEAPON] + [('armor', g[0]) for g in ARMOUR]
 
 
 def item(kind: str, group: str) -> str:
@@ -74,7 +75,6 @@ def hidden(p) -> dict[str, tuple[str, str]]:
                 for s in c.subrecords):
             op.add(struct.unpack('<I', cn.data)[0])
     index: dict[tuple[str, str], list[str]] = {}
-    spawn_tiers = []
     for fid, r in omods.items():
         full = r.get('FULL')
         if full is None or fid in op:
@@ -82,8 +82,6 @@ def hidden(p) -> dict[str, tuple[str, str]]:
         name = re.sub(r'^[CZ]LM: ', '', full.zstring)
         form = {b'WEAP': 'weapon', b'ARMO': 'armor'}.get(r.get('DATA').data[10:14])
         index.setdefault((form, name), []).append(r.edid)
-        if '_Custom_Spawning_' in r.edid and re.search(r'Legendary|Boss', name):
-            spawn_tiers.append(r.edid)
     out = {}
     for kind, table in (('weapon', WEAPON), ('armor', ARMOUR)):
         for group, _, shown, members in table:
@@ -92,8 +90,6 @@ def hidden(p) -> dict[str, tuple[str, str]]:
                 assert found, f'{kind} "{name}" not found'
                 for e in (found if name != shown else found[1:]):
                     out[e] = (kind, group)
-    for e in spawn_tiers:
-        out[e] = SPAWNS
     return out
 
 
@@ -163,8 +159,9 @@ def write_raw(data: Path, ack: Path) -> None:
     all_item, all_glob = fid(ITEMS['all'][0]), fid(setting_global('all'))
     loot_item, loot_glob = fid(ITEMS['loothidden'][0]), fid(setting_global('loothidden'))
     spawn_item, spawn_glob = fid(ITEMS['spawn'][0]), fid(setting_global('spawn'))
+    nospawn_item, nospawn_glob = fid(ITEMS['nospawn'][0]), fid(setting_global('nospawn'))   # retired 2.2: dropped
     spawns = {r.formid for r in p.records('OMOD') if p.is_own(r.formid) and '_Custom_Spawning_' in (r.edid or '')}
-    mine = {all_item, all_glob, loot_item, loot_glob, spawn_item, spawn_glob} | {fid(item(k, g)) for k, g in groups()} | \
+    mine = {all_item, all_glob, loot_item, loot_glob, spawn_item, spawn_glob, nospawn_item, nospawn_glob} | {fid(item(k, g)) for k, g in groups()} | \
         {fid(glob(k, g)) for k, g in groups()}
     # items and globals of groups that were renamed or merged away (pruned by the build): drop their conditions too
     own = len(p.masters)
@@ -198,9 +195,7 @@ def write_raw(data: Path, ack: Path) -> None:
             at = next(i for i, s in enumerate(subs) if s.sig == 'CNAM')
             subs[at:at] = conds
         if struct.unpack('<I', cn.data)[0] in spawns and not c.edid.endswith('_Unlocked'):
-            pairs = [(FN_GET_ITEM_COUNT, spawn_item), (FN_GET_GLOBAL_VALUE, spawn_glob), (FN_GET_ITEM_COUNT, all_item),
-                     (FN_GET_GLOBAL_VALUE, all_glob), (FN_GET_ITEM_COUNT, fid(item(*SPAWNS))),
-                     (FN_GET_GLOBAL_VALUE, fid(glob(*SPAWNS)))]
+            pairs = [(FN_GET_ITEM_COUNT, spawn_item), (FN_GET_GLOBAL_VALUE, spawn_glob)]
             at = next(i for i, s in enumerate(subs) if s.sig == 'CNAM')
             subs[at:at] = [Subrecord('CTDA', ctda((OP_GE if fn == FN_GET_ITEM_COUNT else OP_EQ) |
                                                   (FLAG_OR if i < len(pairs) - 1 else 0), 1.0, fn, param))
