@@ -29,7 +29,8 @@ Run it again only if something changes.
 
 ## 3. Bethesda.net (Creation Kit)
 
-Follow `BETHESDA_NET.md`: PC first, then Xbox, then PlayStation. The texts:
+Follow `BETHESDA_NET.md`: PC first, then Xbox, then PlayStation. First copy the three files of `dist/PC/` into
+`Fallout 4\Data` (checked 2026-12-10: the archives there were 2.2's and 2.1's). The texts:
 
 | Upload | Overview (180) | Description | Changelog |
 |---|---|---|---|

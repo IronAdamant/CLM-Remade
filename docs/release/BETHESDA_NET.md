@@ -17,13 +17,14 @@ for PlayStation.
 
 ## PC and Xbox
 
-1. `Fallout 4\Data` holds the PC plugin and PC archives from `dist/PC/`.
+1. `Fallout 4\Data` holds the PC plugin and PC archives from `dist/PC/`: copy all three over (the archives in
+   `Data` are left from earlier releases until you do).
 2. `python tools/release/xbox.py stage`: copies CLM's loose files into `Data` for Generate, and writes
    `work/CLM_xbox.achlist`.
 3. In the upload dialog, PC: Include Archives ticked, the existing `- Main.ba2` / `- Textures.ba2`. Do not
    Generate for PC: it would replace the version-1 archives.
 4. Xbox: **always Generate**, never Archive2's XBoxDDS (it keeps the PC texture layout: pink textures on Xbox).
-   In Generate's file list, Import `work/CLM_xbox.achlist` (125 files in 2.1; more in 2.2, with its new scripts), so no vanilla scripts get in and nothing
+   In Generate's file list, Import `work/CLM_xbox.achlist` (125 files in 2.1, 145 in 2.2, 196 in 2.3), so no vanilla scripts get in and nothing
    is missed.
 5. Before uploading: `python tools/release/xbox.py check`. Upload only when it prints "Xbox archives OK".
 6. After uploading: `python tools/release/xbox.py unstage` (removes the staged files and moves the `_xbox`
