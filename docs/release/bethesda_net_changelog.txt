@@ -1,18 +1,14 @@
-2.2.0
+2.3.0
 
 NEW
-- 52 new legendaries. Those that need scripts say so (PC and Xbox).
-  - Weapons: Doom-Bringin', Archimedes Callin' (OP), Party Poppin', Mesmerizin', Charged Up, Fracturin', Ghostin', Killin' Spree, Slaggin', Lady Luck's, Mercy Killin', Long Shot'n, Point Blank, Protectron's Glare...
-  - Armour: Adaptin', Adrenaline Rushin', Callin' in a Favour, Cloakin', Cold Shoulder, Panic Button, Snitchin', Stinkin', Streakin', Snack-Powered, Junkie's Platin'...
-  - Blocking: Barbed Wirin', Razor-Plated (OP), Inspirin' Defence, and Parryin' in 12 kinds.
-
-FIXED
-- Jump legendaries jumped a full 100% higher than they say. Jumpy and the rest now give what they say.
-- Spawning legendaries dropped in loot mode. They never drop now.
-- Perks that did not match their names: Unfeeling, Admantium, Spooky, Hardly Achin', Unmoving Tank, Explosive Resistant (30%), Jedi Reflexible Sprint, Bullet Escapist, Slow / Freeze Time.
-- "X% less damage" effects were nearly immunity. They now do what they say, so you take more damage from them.
+- Five flame legendaries for guns: your weapon shoots a stream of fire that reaches far.
+  - Cookin' (1,536 units), Grillin' (2,048, +25% damage), Scorchin' (3,072, +50%, green), Meltin' (4,096, +75%, blue), Infernal (15,360, +100%, purple).
+  - The coloured ones burn in colour all the way through: the stream, the fires it leaves, enemies burning.
 
 CHANGED
-- "Show spawning legendaries" is the one switch for spawning legendaries; "Show all legendaries" no longer shows them. The old "Hide spawning legendaries" does nothing: drop it.
-- Free crafting no longer hands out loose mods.
-- Spooky's description says what it does.
+- Gun and melee legendaries kept apart: 357 for guns only, 12 for melee only, 100 for any weapon. Gear you have keeps its legendary.
+- The 1.09 "Highlighting" armour legendary is now Recon Highlighting.
+- Speed legendaries say the boost works walking and running, not sprinting.
+
+FIXED
+- Radiatin' (Cryo) and (Elements) could leave enemies faster than normal, faster each time. Enemies already sped up stay fast until they die or their area resets.

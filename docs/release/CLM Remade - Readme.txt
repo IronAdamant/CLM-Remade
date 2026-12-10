@@ -1,13 +1,25 @@
-CUSTOM LEGENDARY MODIFICATIONS REMADE 2.2
+CUSTOM LEGENDARY MODIFICATIONS REMADE 2.3
 by Deadmansprice
 
 Over 700 legendary effects for weapons and armour: craft them at the workbench, or hunt for them as loot.
 Everything is set up in game, at any chemistry station (or with the configuration holotape on PC and Xbox).
 
 
+WHAT'S NEW IN 2.3
+- Five flame legendaries (PC and Xbox, any gun): your weapon shoots a stream of fire that reaches far. Cookin'
+  (1,536 units, balanced), Grillin' (2,048, +25% damage), Scorchin' (3,072, +50%, burns green), Meltin' (4,096,
+  +75%, burns blue), Infernal (15,360, +100%, burns purple). The coloured ones are coloured all the way through:
+  the stream, the fires it leaves, and the enemies burning.
+- Gun and melee legendaries kept apart: 357 are for guns only, 12 for melee only, 100 for any weapon.
+- Fixed: Radiatin' (Cryo) and (Elements) could leave enemies faster than normal, faster each time.
+- Speed legendaries now say the boost works when walking or running, not when sprinting.
+- The 1.09 "Highlighting" armour legendary is now Recon Highlighting (two had the same name).
+The full list is in the changelog.
+
+
 WHAT'S NEW IN 2.2
 - 52 new legendaries: Doom-Bringin', Archimedes Callin', Party Poppin', Mesmerizin', Slaggin', Lady Luck's, Long
-  Shot'n, Adaptin', Cold Shoulder, Snitchin', Stinkin', Streakin', Barbed Wirin', 12 kinds of Parryin' (effects on a
+  Shot'n, Adaptin', Cold Shoulder, Snitchin', Stinkin', Streakin', Barbed Wirin', 13 kinds of Parryin' (effects on a
   melee hit you block), Inspirin' Defence and more. Many need scripts: PC and Xbox only (their descriptions say so).
 - Fixes: every jump legendary jumped a full 100% higher than it says; spawning legendaries dropped in loot mode;
   several perks did not do what their names say; "X% less damage" effects were nearly immunity (you now take the
@@ -167,8 +179,8 @@ PlayStation mods cannot use scripts or new assets, so this version differs a lit
 - Saves made before 2.1: make "Show all legendaries" to keep every legendary shown.
 - Loot mode: also make the CLM Loot Manual (CLM Settings) once to start getting drops. If nothing drops, drop the
   manual and pick it up again.
-- Left out: the new laser colours (Energized and Disintegratin' Green, Purple, Gold, Orange, Pink, Deep Blue) and
-  the Kellogg spawn.
+- Left out: the new laser colours (Energized and Disintegratin' Green, Purple, Gold, Orange, Pink, Deep Blue), the
+  flame range legendaries (Cookin', Grillin', Scorchin', Meltin', Infernal) and the Kellogg spawn.
 - Vampiric and its family heal on every hit except killing blows. Auto-Medical and Aid Patch regenerate health
   quickly while you are low instead of using stimpaks. Face Bustin' does not blow targets apart. BioReactive
   Explosive and Singularity explode on killing hits only. Midas' leaves ordinary ash, not gold dust.

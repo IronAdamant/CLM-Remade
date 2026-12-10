@@ -2760,6 +2760,11 @@ set | A1ALMMISC_LooseMod_Weapon_IncendiaryStriking | FULL | CLM: Incendiary Stri
 set | A1ALMMISC_LooseMod_Weapon_IncendiaryStriking | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Weapon_IncendiaryStriking | LNAM | @A1ALMMISC_LooseMod_Weapon_IncendiaryStriking
 copy | @co_A1ALMOMOD_Legendary_Weapon_IncendiaryStriking | co_A1ALMOMOD_Legendary_Weapon_IncendiaryStriking_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_FlamerReach_Cookin
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Cookin | FULL | CLM: Cookin'
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Cookin | DATA\Value | 200
+set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin | LNAM | @A1ALMMISC_LooseMod_Weapon_FlamerReach_Cookin
+copy | @co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin | co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Flaming
 set | A1ALMMISC_LooseMod_Weapon_Flaming | FULL | CLM: Flamin'
 set | A1ALMMISC_LooseMod_Weapon_Flaming | DATA\Value | 200
@@ -2775,6 +2780,26 @@ set | A1ALMMISC_LooseMod_Weapon_BurningHellish | FULL | CLM: Burning Hellish
 set | A1ALMMISC_LooseMod_Weapon_BurningHellish | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Weapon_BurningHellish | LNAM | @A1ALMMISC_LooseMod_Weapon_BurningHellish
 copy | @co_A1ALMOMOD_Legendary_Weapon_BurningHellish | co_A1ALMOMOD_Legendary_Weapon_BurningHellish_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_FlamerReach_Grillin
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Grillin | FULL | CLM: Grillin'
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Grillin | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin | LNAM | @A1ALMMISC_LooseMod_Weapon_FlamerReach_Grillin
+copy | @co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin | co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_FlamerReach_Infernal
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Infernal | FULL | CLM: Infernal
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Infernal | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal | LNAM | @A1ALMMISC_LooseMod_Weapon_FlamerReach_Infernal
+copy | @co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal | co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_FlamerReach_Meltin
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Meltin | FULL | CLM: Meltin'
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Meltin | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin | LNAM | @A1ALMMISC_LooseMod_Weapon_FlamerReach_Meltin
+copy | @co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin | co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin_Unlocked
+copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_FlamerReach_Scorchin
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Scorchin | FULL | CLM: Scorchin'
+set | A1ALMMISC_LooseMod_Weapon_FlamerReach_Scorchin | DATA\Value | 1500
+set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin | LNAM | @A1ALMMISC_LooseMod_Weapon_FlamerReach_Scorchin
+copy | @co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin | co_A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Cheaters
 set | A1ALMMISC_LooseMod_Weapon_Cheaters | FULL | CLM: Cheater's
 set | A1ALMMISC_LooseMod_Weapon_Cheaters | DATA\Value | 1500
@@ -3171,7 +3196,7 @@ set | A1ALMMISC_LooseMod_Weapon_MajesticSwagger_Variant_50P | DATA\Value | 1500
 set | A1ALMOMOD_Legendary_Weapon_MajesticSwagger_Variant_50P | LNAM | @A1ALMMISC_LooseMod_Weapon_MajesticSwagger_Variant_50P
 copy | @co_A1ALMOMOD_Legendary_Weapon_MajesticSwagger_Variant_50P | co_A1ALMOMOD_Legendary_Weapon_MajesticSwagger_Variant_50P_Unlocked
 copy | @miscmod_mod_RailwayRifle_Scope_ScopeShort_Recon | A1ALMMISC_LooseMod_Weapon_Highlighting
-set | A1ALMMISC_LooseMod_Weapon_Highlighting | FULL | CLM: Highlighting
+set | A1ALMMISC_LooseMod_Weapon_Highlighting | FULL | CLM: Recon Highlighting
 set | A1ALMMISC_LooseMod_Weapon_Highlighting | DATA\Value | 75
 set | A1ALMOMOD_Legendary_Weapon_Highlighting | LNAM | @A1ALMMISC_LooseMod_Weapon_Highlighting
 copy | @co_A1ALMOMOD_Legendary_Weapon_Highlighting | co_A1ALMOMOD_Legendary_Weapon_Highlighting_Unlocked

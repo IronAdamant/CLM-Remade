@@ -1,5 +1,49 @@
 # Changelog
 
+## 2.3.0 (2026-12-10)
+
+Five flame legendaries that reach far and burn in colour, gun and melee legendaries kept apart at the workbench, and
+a fix for Radiatin' (Cryo) speeding enemies up.
+
+### New
+- **Five flame legendaries** (any gun, not melee; PC/Xbox): your weapon shoots a stream of fire that reaches far.
+  On a flamer they replace the nozzle and barrel range (a flamer reaches 1,024 units).
+  - **Cookin'** (balanced): 1,536 units.
+  - **Grillin'** (OP): 2,048 units, +25% damage.
+  - **Scorchin'** (OP): 3,072 units, +50% damage, burns **green**.
+  - **Meltin'** (OP): 4,096 units, +75% damage, burns **blue**.
+  - **Infernal** (OP): 15,360 units, +100% damage, burns **purple**.
+  - The coloured ones are coloured all the way through: the stream and its glow, the impact flash, the fires left on
+    the ground and their sparks, enemies burning (the flames on them, a critical hit's immolation, its char and
+    death sparks). The Flamer's own orange burn can't be taken off the weapon; the coloured burn switches it off.
+  - Loot: family Fire. Cookin' sits in the concise view's "Recoil and range" group (hidden unless shown).
+
+### Changed
+- **Gun and melee legendaries kept apart.** Before, every CLM weapon legendary was offered on every weapon. Now 357
+  are for guns only (anything about projectiles, ammo, range, aiming, recoil or reloading, and effects about shots),
+  12 for melee only (Charged Up, Cleavin', DragonBlade, Grand Slam, One Man Punchin', the seven Shavka's Explosive
+  Striking) and 100 stay on any weapon (damage, criticals, effects on hit). Checked against every base game and DLC
+  weapon. Gear you already have keeps its legendary.
+- **Recon Highlighting:** two armour legendaries were both called "Highlighting". The 1.09 one (it also adds the
+  recon scope's marking) is now Recon Highlighting.
+- **Speed legendaries say when they work:** the speed boost works when walking or running, not when sprinting (the
+  game's sprint speed is fixed). Speed, Combined Speed and Jump Boosts, Nimble, Poisoner's Nimble, NMU, Flash, One
+  Punch Man's, Nightly Training, Brutish, Storm Chasin', Amphibious, Momentum, Enraged, Adrenaline Rushin' and
+  Snack-Powered (Nuka).
+- F4SE menu, debug log: also watches anyone you hit (not only enemies in combat), and marks the base game's orange
+  fire effects.
+
+### Fixed
+- **Radiatin' (Cryo)** (a player's report) and **Radiatin' (Elements)**: an enemy that left the aura could end up
+  faster than normal, faster each time. The slow was never undone; it is now. Enemies already sped up in a save
+  stay fast until they die or their area resets.
+- Texts: Parryin' comes in 13 kinds, not 12.
+
+### Kept
+- CLM's one edit to a base-game record, the name it gives the legendary slot keyword (`ap_Legendary`, since 1.09),
+  was reviewed: still needed. The workbench shows only slots whose keyword has a name, and every CLM legendary
+  goes in that slot.
+
 ## 2.2.0 (2026-12-04)
 
 52 new legendaries (many of them Xiroim's requests), fixes from jtzeal's Nexus report, perks that now do what their
@@ -32,7 +76,7 @@ names say, and a simpler F4SE menu.
     **Snack-Powered (Food)** and **(Nuka)** (PC/Xbox), **Junkie's Platin'** (+10 damage and energy resistance per
     addiction in withdrawal), **Light-Fingered** (+25% pickpocket), **Part Pickin'** (robots and synths carry extra
     parts).
-  - Blocking: **Barbed Wirin'** and **Razor-Plated** (OP) (melee attackers bleed) (PC/Xbox); **Parryin'** in 12
+  - Blocking: **Barbed Wirin'** and **Razor-Plated** (OP) (melee attackers bleed) (PC/Xbox); **Parryin'** in 13
     kinds (Bleed, Disarm, Elements, Fire, Freeze, Frenzy, Knockdown, Pacify (OP), Paralyzed (OP), Poison, Rad, Shock,
     Spook): a melee hit you block does Untouchable's effect to the attacker (PC/Xbox); **Inspirin' Defence** (after a
     block: faster unarmed attacks and half damage for 15 s (PC/Xbox); no stagger while blocking).

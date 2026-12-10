@@ -354,9 +354,14 @@ Energy,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weap
 Energy,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Searing,Searing,OP,Custom Legendary Modifications Remade.esp
 Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Burning,Burning,common,Custom Legendary Modifications Remade.esp
 Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_IncendiaryStriking,Incendiary Striking,common,Custom Legendary Modifications Remade.esp
+Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin,Cookin',uncommon,Custom Legendary Modifications Remade.esp
 Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Flaming,Flamin',uncommon,Custom Legendary Modifications Remade.esp
 Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Hinokagutsuchi,Hinokagutsuchi,uncommon,Custom Legendary Modifications Remade.esp
 Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_BurningHellish,Burning Hellish,OP,Custom Legendary Modifications Remade.esp
+Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin,Grillin',OP,Custom Legendary Modifications Remade.esp
+Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal,Infernal,OP,Custom Legendary Modifications Remade.esp
+Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin,Meltin',OP,Custom Legendary Modifications Remade.esp
+Fire,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin,Scorchin',OP,Custom Legendary Modifications Remade.esp
 Forbidden (weapon),weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Cheaters,Cheater's,OP,Custom Legendary Modifications Remade.esp
 Forbidden (weapon),weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_InstantKilling,Instant Killin',OP,Custom Legendary Modifications Remade.esp
 Forbidden (weapon),weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Suicidal,Suicidal,OP,Custom Legendary Modifications Remade.esp
@@ -436,7 +441,7 @@ Lobbin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Wea
 Lobbin',weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Lobbing_Variant_Mine_Nuke,Lobbin' (Nuke Mine),OP,Custom Legendary Modifications Remade.esp
 Majestically Swaggering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_MajesticSwagger_Base,Majestically Swaggering,uncommon,Custom Legendary Modifications Remade.esp
 Majestically Swaggering,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_MajesticSwagger_Variant_50P,Majestically Swaggering (Dangerously),OP,Custom Legendary Modifications Remade.esp
-Marksman,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Highlighting,Highlighting,common,Custom Legendary Modifications Remade.esp
+Marksman,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_Highlighting,Recon Highlighting,common,Custom Legendary Modifications Remade.esp
 Marksman,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_VATSPenetrating,VATS Penetratin',common,Custom Legendary Modifications Remade.esp
 Marksman,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_VATasticallyPenetrating,Vatastically Penetrating,common,Custom Legendary Modifications Remade.esp
 Marksman,weapon,Custom Legendary Modifications Remade.esp,A1ALMOMOD_Legendary_Weapon_HighVelocityFulllTitanium,High Velocity Full Titanium,uncommon,Custom Legendary Modifications Remade.esp

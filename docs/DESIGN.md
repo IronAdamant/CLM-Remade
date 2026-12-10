@@ -49,8 +49,14 @@ The **Perk Holotape** adds and removes CLM's perk versions of legendaries. Each 
 CLM's only edit to a base-game record gives the `ap_Legendary` attach-point keyword a name ("Not Legendary"). The
 workbench appears to show an attach slot only when its keyword has a name, which is what makes the legendary slot
 visible (teaLz's Legendary Modification uses the same approach). A mod that also edits that keyword and loads later can
-hide the slot again; players reported fixing missing CLM recipes by changing load order. *(Still to be confirmed with
-an in-game test.)*
+hide the slot again; players reported fixing missing CLM recipes by changing load order.
+
+Reviewed for 2.3 (2026-12-10): still needed. In Fallout4.esm the slots the workbench shows (barrel, grip, scope,
+magazine, muzzle, lining, paint, material) carry a name (FULL or NNAM); `ap_Legendary` has neither, and the base game
+offers no legendary slot at the workbench. All 741 CLM legendaries attach to `ap_Legendary`, so without the name
+their recipes would have no slot to appear under. Legendary Effect Overhaul does the same (it names the keyword
+"L1: Legendary Mod Slot", and wins when it loads after CLM). The edit only adds a name: nothing else in the record
+changes, and it cannot conflict with anything but another name.
 
 ## Techniques worth knowing
 

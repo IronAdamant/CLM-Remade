@@ -1,0 +1,6 @@
+rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Green
+field.set | A1ALMEFSH_FlamerChar_Green | NAM8 | Effects\Gradients\CLM\CritCharGradGreen.dds
+rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Blue
+field.set | A1ALMEFSH_FlamerChar_Blue | NAM8 | Effects\Gradients\CLM\CritCharGradBlue.dds
+rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Purple
+field.set | A1ALMEFSH_FlamerChar_Purple | NAM8 | Effects\Gradients\CLM\CritCharGradPurple.dds

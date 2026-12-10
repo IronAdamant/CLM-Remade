@@ -9,7 +9,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Adapting "CLM: Adaptin'
 ```
 
 ### CLM: Adrenaline Rushin'  `A1ALMOMOD_Legendary_Armor_AdrenalineRushing`
-> You heal 2 health and lose 2 rads every second. Below 40% health that becomes 4 each, you run 20% faster and you jump 50% higher.
+> You heal 2 health and lose 2 rads every second. Below 40% health that becomes 4 each, you run 20% faster and you jump 50% higher. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_AdrenalineRushing "CLM: Adrenaline Rushin'" [ENCH:084AD141] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_AdrenalineRushing (, )
@@ -49,7 +49,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_AlienNanoCoated "CLM: A
 ```
 
 ### CLM: Amphibious  `A1ALMOMOD_Legendary_Armor_Amphibious`
-> You can breathe underwater. In water you move 10% faster and take 25% less damage (the damage part counts once, however many pieces have it).
+> You can breathe underwater. In water you move 10% faster and take 25% less damage (the damage part counts once, however many pieces have it). The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Amphibious "CLM: Amphibious" [ENCH:084ACD3C] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_Amphibious (, )
@@ -143,7 +143,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_BrutalResist "CLM: Brut
 ```
 
 ### CLM: Brutish  `A1ALMOMOD_Legendary_Armor_Brutish`
-> 7x armour health, +20 to all resistances, +40 carry weight, and you heal when enemies hit you. At 80% health or less you are wreathed in flame: +25 melee damage, 5% faster and immune to fire. Below half health, as with Burning Rage, your hits also burn for 5 fire damage.
+> 7x armour health, +20 to all resistances, +40 carry weight, and you heal when enemies hit you. At 80% health or less you are wreathed in flame: +25 melee damage, 5% faster and immune to fire. Below half health, as with Burning Rage, your hits also burn for 5 fire damage. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Brutish "CLM: Brutish" [ENCH:0836783B] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_Brutish (, )
@@ -428,7 +428,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Enlightened "CLM: Enlig
 ```
 
 ### CLM: Enraged  `A1ALMOMOD_Legendary_Armor_Enraged`
-> In combat you move 15% faster and act 20% quicker. When your health drops below half you explode in rage: enemies near you burn (10 fire damage a second) and flee from you in fear.
+> In combat you move 15% faster and act 20% quicker. When your health drops below half you explode in rage: enemies near you burn (10 fire damage a second) and flee from you in fear. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Enraged "CLM: Enraged" [ENCH:084ACF48] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_Enraged (, )
@@ -666,7 +666,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_ConstantFlamingCloaked 
 ```
 
 ### CLM: Flash  `A1ALMOMOD_Legendary_Armor_Flash`
-> Your armour piece has become imbued with Speed Force somehow drawn from another universe. You run fast and time slows down around you for twenty seconds after you start running.
+> Your armour piece has become imbued with Speed Force somehow drawn from another universe. You run fast and time slows down around you for twenty seconds after you start running. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed300_ConstantEffect_SlowTime "CLM: Flash" [ENCH:0816F427] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed300_ConstantEffect_SlowTime (, )
@@ -1168,7 +1168,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_MightilyManly "CLM: Mig
 ```
 
 ### CLM: Momentum  `A1ALMOMOD_Legendary_Armor_Momentum`
-> Every kill makes you move 20% faster and regain Action Points faster for 10 seconds. Counts once, however many pieces have it.
+> Every kill makes you move 20% faster and regain Action Points faster for 10 seconds. Counts once, however many pieces have it. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Momentum "CLM: Momentum" [ENCH:084ACDB6] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_Momentum (, )
@@ -1176,7 +1176,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Momentum "CLM: Momentum
 ```
 
 ### CLM: Mighty Nearly Unbreakable  `A1ALMOMOD_Legendary_Armor_NMU`
-> Additional 25k armour health, 25% faster movement speed, 75% AP reduction in cost of power attacks and sprint, 75% AP regeneration.
+> Additional 25k armour health, 25% faster movement speed, 75% AP reduction in cost of power attacks and sprint, 75% AP regeneration. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_MNU "CLM: Mightily Nearly Unbreakable" [ENCH:081E6E7C] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_MNU (, )
@@ -1224,7 +1224,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_NightOwls "CLM: Night O
 ```
 
 ### CLM: Nightly Training  `A1ALMOMOD_Legendary_Armor_NightlyTraining`
-> 5x Armor Health, +40 unarmed damage. Burns your targets when you hit them melee. 100+ to all resistances. On kill, you heal yourself up. +2% movement speed. 10% chance to deflect all non-explosive attack back at your target.
+> 5x Armor Health, +40 unarmed damage. Burns your targets when you hit them melee. 100+ to all resistances. On kill, you heal yourself up. +2% movement speed. 10% chance to deflect all non-explosive attack back at your target. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_NightlyTraining "CLM: Nightly Training" [ENCH:0835EF63] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_NightlyTraining (, )
@@ -1260,7 +1260,7 @@ Health MUL+ADD 4.000000 / 0.000000
 ```
 
 ### CLM: Nimble (100%)  `A1ALMOMOD_Legendary_Armor_Nimble_100`
-> You move 100% faster while you aim.
+> You move 100% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_100WhileAim "CLM: Fortify Effect [100% Movement Speed]" [ENCH:081D5D13] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_100WhileAim (, )
@@ -1269,7 +1269,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_100WhileAim "CLM: Fortif
 ```
 
 ### CLM: Nimble (150%)  `A1ALMOMOD_Legendary_Armor_Nimble_150`
-> You move 150% faster while you aim.
+> You move 150% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_150WhileAim "CLM: Fortify Effect [150% Movement Speed]" [ENCH:081D5D15] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_150WhileAim (, )
@@ -1278,7 +1278,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_150WhileAim "CLM: Fortif
 ```
 
 ### CLM: Nimble (200%)  `A1ALMOMOD_Legendary_Armor_Nimble_200`
-> You move 200% faster while you aim.
+> You move 200% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_200WhileAim "CLM: Fortify Effect [200% Movement Speed]" [ENCH:081D5D17] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_200WhileAim (, )
@@ -1287,7 +1287,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_200WhileAim "CLM: Fortif
 ```
 
 ### CLM: Nimble (25%)  `A1ALMOMOD_Legendary_Armor_Nimble_25`
-> You move 25% faster while you aim.
+> You move 25% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_25WhileAim "CLM: Fortify Effect [25% Movement Speed While Aiming]" [ENCH:084ACE0A] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_25WhileAim (, )
@@ -1296,7 +1296,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_25WhileAim "CLM: Fortify
 ```
 
 ### CLM: Nimble (250%)  `A1ALMOMOD_Legendary_Armor_Nimble_250`
-> You move 250% faster while you aim.
+> You move 250% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_250WhileAim "CLM: Fortify Effect [250% Movement Speed]" [ENCH:081D5D19] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_250WhileAim (, )
@@ -1305,7 +1305,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_250WhileAim "CLM: Fortif
 ```
 
 ### CLM: Nimble (300%)  `A1ALMOMOD_Legendary_Armor_Nimble_300`
-> You move 300% faster while you aim.
+> You move 300% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_300WhileAim "CLM: Fortify Effect [300% Movement Speed]" [ENCH:081D5D1B] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_300WhileAim (, )
@@ -1314,7 +1314,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_300WhileAim "CLM: Fortif
 ```
 
 ### CLM: Nimble (50%)  `A1ALMOMOD_Legendary_Armor_Nimble_50`
-> You move 50% faster while you aim.
+> You move 50% faster while you aim. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_50WhileAim "CLM: Fortify Effect [50% Movement Speed]" [ENCH:081D5D1D] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_50WhileAim (, )
@@ -1337,7 +1337,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_NoBraking "CLM: No Brak
 ```
 
 ### CLM: One Punch Man's  `A1ALMOMOD_Legendary_Armor_OnePunchMans`
-> Massively increases your strength (+100). You jump ten times higher and run three times faster. Like Saitama, you're immune to everything. Life's boring without a worthy foe, eh?
+> Massively increases your strength (+100). You jump ten times higher and run three times faster. Like Saitama, you're immune to everything. Life's boring without a worthy foe, eh? The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_OnePunchMans "CLM: Saitama's" [ENCH:0832FEEB] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_OnePunchMans (, )
@@ -1653,7 +1653,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_Carry_Weight_5Billion "CLM: Fortify Ef
 ```
 
 ### CLM: Combined Speed and Jump Boosts (10%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_10`
-> This mod increases your movement speed and your jump height by 10%.
+> This mod increases your movement speed and your jump height by 10%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_10 "CLM: Combined Fortify Effect (10% Speed and Jump Boost)" [ENCH:084ACDFE] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_10 (, )
@@ -1662,7 +1662,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_10 "CLM: Combine
 ```
 
 ### CLM: Combined Speed and Jump Boosts (100%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_100`
-> This mod increases your movement speed and your jump height by 100%.
+> This mod increases your movement speed and your jump height by 100%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_100 "CLM: Combined Fortify Effect (100% Speed and Jump Boost)" [ENCH:0816F42B] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_100 (, )
@@ -1671,7 +1671,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_100 "CLM: Combin
 ```
 
 ### CLM: Combined Speed and Jump Boosts (150%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_150`
-> This mod increases your movement speed and your jump height by 150%.
+> This mod increases your movement speed and your jump height by 150%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_150 "CLM: Combined Fortify Effect (150% Speed and Jump Boost)" [ENCH:0816F42C] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_150 (, )
@@ -1680,7 +1680,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_150 "CLM: Combin
 ```
 
 ### CLM: Combined Speed and Jump Boosts (200%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_200`
-> This mod increases your movement speed and your jump height by 200%.
+> This mod increases your movement speed and your jump height by 200%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_200 "CLM: Combined Fortify Effect (200% Speed and Jump Boost)" [ENCH:0816F42E] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_200 (, )
@@ -1689,7 +1689,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_200 "CLM: Combin
 ```
 
 ### CLM: Combined Speed and Jump Boosts (25%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_25`
-> This mod increases your movement speed and your jump height by 25%.
+> This mod increases your movement speed and your jump height by 25%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_25 "CLM: Combined Fortify Effect (25% Speed and Jump Boost)" [ENCH:084ACE06] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_25 (, )
@@ -1698,7 +1698,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_25 "CLM: Combine
 ```
 
 ### CLM: Combined Speed and Jump Boosts (250%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_250`
-> This mod increases your movement speed and your jump height by 250%.
+> This mod increases your movement speed and your jump height by 250%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_250 "CLM: Combined Fortify Effect (250% Speed and Jump Boost)" [ENCH:0816F430] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_250 (, )
@@ -1707,7 +1707,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_250 "CLM: Combin
 ```
 
 ### CLM: Combined Speed and Jump Boosts (300%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_300`
-> This mod increases your movement speed and your jump height by 300%.
+> This mod increases your movement speed and your jump height by 300%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_300 "CLM: Combined Fortify Effect (300% Speed and Jump Boost)" [ENCH:0816F432] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_300 (, )
@@ -1716,7 +1716,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_300 "CLM: Combin
 ```
 
 ### CLM: Combined Speed and Jump Boosts (50%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_CombinedSpeedJump_50`
-> This mod increases your movement speed and your jump height by 50%.
+> This mod increases your movement speed and your jump height by 50%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_50 "CLM: Combined Fortify Effect (50% Speed and Jump Boost)" [ENCH:0816F428] / 431
   ENCH A1ALMEnch_Fortify_Effect_CombinedSpeedJumpMult_50 (, )
@@ -1847,7 +1847,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_ReloadSpeed_50 "CLM: Fortify Effect [5
 ```
 
 ### CLM: Speedy (10%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_10`
-> This mod increases your movement speed by 10%.
+> This mod increases your movement speed by 10%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_10 "CLM: Fortify Effect [10% Movement Speed]" [ENCH:084ACDFA] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_10 (, )
@@ -1855,7 +1855,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_10 "CLM: Fortify Effect 
 ```
 
 ### CLM: Speedy (100%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_100`
-> This mod increases your movement speed by 100%
+> This mod increases your movement speed by 100%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_100 "CLM: Fortify Effect [100% Movement Speed]" [ENCH:08088A0E] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_100 (, )
@@ -1863,7 +1863,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_100 "CLM: Fortify Effect
 ```
 
 ### CLM: Speedy (150%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_150`
-> This mod increases your movement speed by 150%
+> This mod increases your movement speed by 150%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_150 "CLM: Fortify Effect [150% Movement Speed]" [ENCH:08088A12] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_150 (, )
@@ -1871,7 +1871,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_150 "CLM: Fortify Effect
 ```
 
 ### CLM: Speedy (200%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_200`
-> This mod increases your movement speed by 200%
+> This mod increases your movement speed by 200%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_200 "CLM: Fortify Effect [200% Movement Speed]" [ENCH:08088A16] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_200 (, )
@@ -1879,7 +1879,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_200 "CLM: Fortify Effect
 ```
 
 ### CLM: Speedy (25%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_25`
-> This mod increases your movement speed by 25%.
+> This mod increases your movement speed by 25%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_25 "CLM: Fortify Effect [25% Movement Speed]" [ENCH:084ACE02] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_25 (, )
@@ -1887,7 +1887,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_25 "CLM: Fortify Effect 
 ```
 
 ### CLM: Speedy (250%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_250`
-> This mod increases your movement speed by 250%
+> This mod increases your movement speed by 250%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_250 "CLM: Fortify Effect [250% Movement Speed]" [ENCH:08088A18] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_250 (, )
@@ -1895,7 +1895,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_250 "CLM: Fortify Effect
 ```
 
 ### CLM: Speedy (300%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_300`
-> This mod increases your movement speed by 300%
+> This mod increases your movement speed by 300%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD NULL - Null Reference [00000000] / 0
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_300 "CLM: Fortify Effect [300% Movement Speed]" [ENCH:08088A1A] / 431
@@ -1904,7 +1904,7 @@ Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_300 "CLM: Fortify Effect
 ```
 
 ### CLM: Speedy (50%)  `A1ALMOMOD_Legendary_Armor_PerkV_Fortify_Speed_50`
-> This mod increases your movement speed by 50%
+> This mod increases your movement speed by 50%. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Fortify_Effect_MovementSpeed_50 "CLM: Fortify Effect [50% Movement Speed]" [ENCH:08088A0B] / 431
   ENCH A1ALMEnch_Fortify_Effect_MovementSpeed_50 (, )
@@ -2654,7 +2654,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_SnackPowered_Food "CLM:
 ```
 
 ### CLM: Snack-Powered (Nuka)  `A1ALMOMOD_Legendary_Armor_SnackPowered_Nuka`
-> Every Nuka-Cola gives you a 30-second sugar rush: 15% faster and +10% damage. (PC and Xbox.)
+> Every Nuka-Cola gives you a 30-second sugar rush: 15% faster and +10% damage. The speed boost works when walking or running, not when sprinting. (PC and Xbox.)
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_SnackPowered_Nuka "CLM: Snack-Powered (Nuka)" [ENCH:084AD259] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_SnackPowered_Nuka (, )
@@ -2744,7 +2744,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Stinking "CLM: Stinkin'
 ```
 
 ### CLM: Storm Chasin'  `A1ALMOMOD_Legendary_Armor_StormChasing`
-> In rain or a radstorm: +20 energy and radiation resistance, and you move 5% faster.
+> In rain or a radstorm: +20 energy and radiation resistance, and you move 5% faster. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_StormChasing "CLM: Storm Chasin'" [ENCH:084ACD30] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_StormChasing (, )
@@ -5612,6 +5612,81 @@ OverrideProjectile SET A1ALMPROJ_Variant_Type_Firework_Variant_PeonyYellow [PROJ
     explosion DLC05FireworkExplosionPeonyYellow (vanilla)
 ```
 
+### CLM: Cookin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin`
+> Your weapon shoots a stream of fire that reaches 1,536 units, 1.5 times a flamer's (1,024). On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+```
+MinRange SET 1536.000000 / 0.000000
+MaxRange SET 1536.000000 / 0.000000
+OverrideProjectile SET A1ALMPROJ_FlamerReach_Cookin [PROJ:084AD337] / 431
+  PROJ type Flame, speed 1000.000000, gravity 0.300000
+    explosion BloodBugSpitRedExplosion (vanilla)
+```
+
+### CLM: Grillin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin`
+> Your weapon shoots a stream of fire that reaches 2,048 units, 2 times a flamer's (1,024), and deals 25% more damage. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+```
+MinRange SET 2048.000000 / 0.000000
+MaxRange SET 2048.000000 / 0.000000
+AttackDamage MUL+ADD 0.250000 / 0.000000
+OverrideProjectile SET A1ALMPROJ_FlamerReach_Grillin [PROJ:084AD33B] / 431
+  PROJ type Flame, speed 1000.000000, gravity 0.300000
+    explosion BloodBugSpitRedExplosion (vanilla)
+```
+
+### CLM: Infernal  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal`
+> Your weapon shoots a stream of fire that reaches 15,360 units, 15 times a flamer's (1,024), and deals 100% more damage. Burns purple. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+```
+MinRange SET 15360.000000 / 0.000000
+MaxRange SET 15360.000000 / 0.000000
+AttackDamage MUL+ADD 1.000000 / 0.000000
+ImpactDataSet SET A1ALMIPDS_Flamer_Purple [IPDS:084AD378] / 431
+CritEffect SET A1ALMSPEL_FlamerImmolate_Purple [SPEL:084AD396] / 431
+Enchantments ADD A1ALMEnch_FlamerBurn_Purple [ENCH:084AD38F] / 431
+  ENCH A1ALMEnch_FlamerBurn_Purple (, )
+    A1ALMMGEF_FlamerBurn_Purple: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+      script A1ALMMGEF_FlamerBurnColourScript
+Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
+OverrideProjectile SET A1ALMPROJ_FlamerReach_Infernal [PROJ:084AD347] / 431
+  PROJ type Flame, speed 1000.000000, gravity 0.300000
+    explosion BloodBugSpitRedExplosion (vanilla)
+```
+
+### CLM: Meltin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin`
+> Your weapon shoots a stream of fire that reaches 4,096 units, 4 times a flamer's (1,024), and deals 75% more damage. Burns blue. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+```
+MinRange SET 4096.000000 / 0.000000
+MaxRange SET 4096.000000 / 0.000000
+AttackDamage MUL+ADD 0.750000 / 0.000000
+ImpactDataSet SET A1ALMIPDS_Flamer_Blue [IPDS:084AD370] / 431
+CritEffect SET A1ALMSPEL_FlamerImmolate_Blue [SPEL:084AD38C] / 431
+Enchantments ADD A1ALMEnch_FlamerBurn_Blue [ENCH:084AD385] / 431
+  ENCH A1ALMEnch_FlamerBurn_Blue (, )
+    A1ALMMGEF_FlamerBurn_Blue: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+      script A1ALMMGEF_FlamerBurnColourScript
+Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
+OverrideProjectile SET A1ALMPROJ_FlamerReach_Meltin [PROJ:084AD343] / 431
+  PROJ type Flame, speed 1000.000000, gravity 0.300000
+    explosion BloodBugSpitRedExplosion (vanilla)
+```
+
+### CLM: Scorchin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin`
+> Your weapon shoots a stream of fire that reaches 3,072 units, 3 times a flamer's (1,024), and deals 50% more damage. Burns green. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+```
+MinRange SET 3072.000000 / 0.000000
+MaxRange SET 3072.000000 / 0.000000
+AttackDamage MUL+ADD 0.500000 / 0.000000
+ImpactDataSet SET A1ALMIPDS_Flamer_Green [IPDS:084AD368] / 431
+CritEffect SET A1ALMSPEL_FlamerImmolate_Green [SPEL:084AD382] / 431
+Enchantments ADD A1ALMEnch_FlamerBurn_Green [ENCH:084AD37B] / 431
+  ENCH A1ALMEnch_FlamerBurn_Green (, )
+    A1ALMMGEF_FlamerBurn_Green: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+      script A1ALMMGEF_FlamerBurnColourScript
+Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
+OverrideProjectile SET A1ALMPROJ_FlamerReach_Scorchin [PROJ:084AD33F] / 431
+  PROJ type Flame, speed 1000.000000, gravity 0.300000
+    explosion BloodBugSpitRedExplosion (vanilla)
+```
+
 ### CLM: Flamin'  `A1ALMOMOD_Legendary_Weapon_Flaming`
 > This mod turns your weapon into one of the favourite tools in the pyromaniac's arsenal: it shoots a flamer stream, fully automatic, so hold the trigger, and sets targets on fire like the Incendiary legendary. Your ammo does not change.
 ```
@@ -6187,10 +6262,10 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Penetrating_100P "CLM: Penetrating (1
       values: 0.000000
 ```
 
-### CLM: Highlighting  `A1ALMOMOD_Legendary_Weapon_Highlighting`
+### CLM: Recon Highlighting  `A1ALMOMOD_Legendary_Weapon_Highlighting`
 > No one can hide from your sight.
 ```
-Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Highlighting "CLM: Highlighting" [ENCH:081AF5E4] / 431
+Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_Highlighting "CLM: Recon Highlighting" [ENCH:081AF5E4] / 431
   ENCH A1ALMEnch_Constant_Effect_Custom_Effect_Highlighting (, )
     MGEF PA_TargetingHUD_Cloak (vanilla) magnitude 1000.000000 duration 0
     MGEF ReconScopeEquippedEffect (vanilla) magnitude 0.000000 duration 0
@@ -7201,7 +7276,7 @@ Enchantments ADD A1ALMEnch_Constant_Effect_Custom_Effect_PointBlank "CLM: Point 
 ```
 
 ### CLM: Poisoner's Nimble  `A1ALMOMOD_Legendary_Weapon_PoisonersNimble`
-> You move 75% faster while you aim, and your hits poison the target for 25 damage over 5 seconds.
+> You move 75% faster while you aim, and your hits poison the target for 25 damage over 5 seconds. The speed boost works when walking or running, not when sprinting.
 ```
 Enchantments ADD A1ALMEnch_FaF_Contact_Effect_Target_Hostile_Poison_PoisonersNimble "CLM: Poisoner's Nimble" [ENCH:084ACE4A] / 431
   ENCH A1ALMEnch_FaF_Contact_Effect_Target_Hostile_Poison_PoisonersNimble (, )

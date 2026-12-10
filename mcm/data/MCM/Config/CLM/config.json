@@ -660,7 +660,7 @@
           "text": "Fire",
           "type": "switcher",
           "id": "bPick51:Picks",
-          "help": "Show the 5 Fire legendaries (weapon) while Picker mode is on.",
+          "help": "Show the 10 Fire legendaries (weapon) while Picker mode is on.",
           "valueOptions": {
             "sourceType": "ModSettingBool"
           }

@@ -1,4 +1,4 @@
-# Custom Legendary Modifications Remade 2.2
+# Custom Legendary Modifications Remade 2.3
 
 *Over 700 legendary effects for weapons and armour - craft them, or hunt for them.*
 
@@ -6,11 +6,21 @@
 
 CLM adds hundreds of legendary modifications you attach at a weapons or armour workbench: elemental hits, spawned allies and enemies, grenade and mine launchers, coloured lasers, movement and stealth effects, and some that are gloriously overpowered. Simple settings decide what you get: everything free, a costly crafting game, balanced legendaries only, or a loot hunt - and a picker to show only the legendaries you want.
 
-## What's new in 2.2
+## What's new in 2.3
+
+- **Five flame legendaries** (PC and Xbox, any gun): your weapon shoots a stream of fire that reaches far - **Cookin'** (1,536 units, balanced), **Grillin'** (2,048, +25% damage), **Scorchin'** (3,072, +50%, burns **green**), **Meltin'** (4,096, +75%, burns **blue**) and **Infernal** (15,360, +100%, burns **purple**). The coloured ones are coloured all the way through: the stream, the fires it leaves, and the enemies burning.
+- **Gun and melee legendaries kept apart:** a gun no longer offers melee legendaries, nor a sword ranged ones. 357 are for guns, 12 for melee, 100 for any weapon.
+- **Radiatin' (Cryo) and (Elements) fixed:** enemies leaving the aura could end up faster than normal, faster each time (thank you for the report).
+- **Speed legendaries say when they work:** walking and running, not sprinting (the game's sprint speed is fixed).
+- **Recon Highlighting:** the second armour legendary called "Highlighting" has its own name now.
+
+The full list is in the changelog.
+
+## What was new in 2.2
 
 - **52 new legendaries**, many of them players' requests (thank you, Xiroim). Weapons: Doom-Bringin', Archimedes Callin' (OP: the sky answers three seconds after you paint a target), Party Poppin' (kills go out with a firework), Mesmerizin', Charged Up, Fracturin', Ghostin', Killin' Spree, Outnumbered, Shockin' Reloads, Slaggin', Lady Luck's, Mercy Killin', Kindlin', Venom Chasin', Frostbitin', Bone Collectin', Long Shot'n, Point Blank, Protectron's Glare.
 - **New armour:** Adaptin', Adrenaline Rushin', Better Part of Valour, Callin' in a Favour, Cloakin', Cold Shoulder, Pain-Fuelled, Panic Button, Snitchin', Stinkin', Streakin', Snack-Powered (Food, Nuka), Junkie's Platin', Light-Fingered, Part Pickin'.
-- **New for blocking:** Barbed Wirin', Razor-Plated (OP), Inspirin' Defence, and **Parryin'** in 12 kinds: block a melee hit and the attacker is frozen, burned, shocked, disarmed, knocked down, frightened...
+- **New for blocking:** Barbed Wirin', Razor-Plated (OP), Inspirin' Defence, and **Parryin'** in 13 kinds: block a melee hit and the attacker is frozen, burned, shocked, disarmed, knocked down, frightened...
 - Many of the new legendaries need scripts: PC and Xbox only. Their descriptions say so.
 - **Fixes from your reports (thank you, jtzeal):** every jump legendary jumped a full 100% higher than it says (Jumpy (50%) cleared houses); spawning legendaries dropped in loot mode and filled settlements with summons. Both fixed.
 - **Perks that now do what their names say:** Unfeeling, Admantium, Spooky, Hardly Achin', Unmoving Tank, Explosive Resistant (30%), Jedi Reflexible Sprint, Bullet Escapist, and the Slow / Freeze Time perks.
@@ -119,7 +129,7 @@ CLM is also on Bethesda.net for PS4/PS5. PlayStation mods cannot use scripts or 
 
 - Settings are made at the chemistry station (no holotapes); loot mode also needs the CLM Loot Manual, made once there. CLM's perks are "CLM Perk" magazines there too (category CLM Perks): reading one adds the perk.
 - Saves made before 2.1: make "CLM Setting: Show all legendaries" to keep every legendary shown.
-- The new laser colours and the Kellogg spawn are left out.
+- The new laser colours, the flame range legendaries (Cookin' to Infernal) and the Kellogg spawn are left out.
 - Vampiric and its family heal on every hit except killing blows; Auto-Medical and Aid Patch regenerate health instead of using stimpaks; Face Bustin' does not blow targets apart; BioReactive Explosive and Singularity explode on killing hits only; Midas' leaves ordinary ash.
 - Effects that are scripts do nothing there: Untouchable, Shavka's Explosive Striking, Ridiculously Absorbin', Sadistic Brawlers, Phoenix, Bloodthirsty, Momentum, Static Charged, CQC, Cinematic Excellence, Cleavin', Decimatin', Necromancer's, Radroachin', and most of 2.2's new ones (Doom-Bringin', Archimedes Callin', Party Poppin', Mesmerizin', Charged Up, Parryin', Barbed Wirin', Snitchin', Stinkin'...). A few others lose one scripted part (Inspirin' Defence keeps "no stagger while blocking"). Their descriptions say so.
 - Slaggin' glows green instead of purple, and Free crafting still hands back loose mods.

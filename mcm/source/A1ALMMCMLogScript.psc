@@ -13,8 +13,10 @@ enemies he fights to a Papyrus user log, the only file a script can write:
   game quits, so there is nothing to "save" at the end and no last line can be written then.
 Compiled without -release (the Debug script is DebugOnly: a release build strips every call to it).
 Hit, magic effect and radiation events are single registrations (renewed after each event), so of several in the
-same moment some can be missed. Hits on other actors only come from actors that are watched: the player's combat
-targets and whoever hit the player, 8 at a time.}
+same moment some can be missed. Hits on other actors only come from actors that are watched, 8 at a time: the
+player's combat targets, whoever hit the player and (2.3) living actors in front of the player while his weapon is
+drawn (range targets are never in combat), from the first hit the player lands on them. Every magic effect put on a watched actor is written with its editor ID
+and its caster; the base game's orange fire looks are marked (2.3, coloured flamer legendaries).}
 
 ActorValue[] Property Values Auto Const Mandatory
 {In the order: Health, ActionPoints, Rads, DamageResist, EnergyResist, RadResistExposure, PoisonResist, FireResist, FrostResist, ElectricResist, SpeedMult, JumpHeightMult, CarryWeight}
@@ -22,12 +24,18 @@ MagicEffect[] Property Effects Auto Const Mandatory
 {Every magic effect of the main plugin}
 Perk[] Property Perks Auto Const Mandatory
 {The perks of the perk pages}
+Keyword[] Property ActorTypes Auto Const
+{Actors found near the player by these keywords are watched while the player's weapon is drawn (2.3)}
+MagicEffect[] Property FireLooks Auto Const
+{The base game's magic effects that put orange flames on their target (2.3)}
 GlobalVariable Property A1ALMMCM Auto Const Mandatory
 {A record of the main plugin: its load order index tells CLM's records from the others}
 
 string Property ModName = "CLM" AutoReadOnly
 string Property Folder = "Documents\\My Games\\Fallout4\\Logs\\Script\\User\\" AutoReadOnly
 float Property Interval = 2.0 AutoReadOnly
+float Property WatchRadius = 4096.0 AutoReadOnly
+float Property WatchAngle = 40.0 AutoReadOnly
 {Seconds between checks of the player's values, combat state and gear; position and the volatile values every third}
 
 bool started
@@ -39,6 +47,8 @@ string[] valueNames
 float[] last
 Actor[] targets
 float[] targetHealth
+Actor[] seen
+int nextSeen
 int nextSlot
 int tick
 int gearDue
@@ -124,6 +134,7 @@ Function StartLog(bool abFromMenu)
 	last = new float[13]
 	targets = new Actor[8]
 	targetHealth = new float[8]
+	seen = new Actor[32]
 	nextSlot = 0
 	tick = 0
 	gearDue = 0
@@ -181,6 +192,7 @@ Function Unregister()
 	UnregisterForAllRadiationDamageEvents()
 	targets = None
 	targetHealth = None
+	seen = None
 	lastCell = None
 EndFunction
 
@@ -333,7 +345,40 @@ Function Track(Actor akActor)
 	targetHealth[slot] = akActor.GetValue(Values[0])
 	RegisterForHitEvent(akActor)
 	RegisterForMagicEffectApplyEvent(akActor)
+	ListenForFire(akActor)
 	Line("WATCHING " + RefName(akActor) + " | health " + Health(akActor) + ", damage resistance " + (akActor.GetValue(Values[3]) as int) + ", energy resistance " + (akActor.GetValue(Values[4]) as int))
+EndFunction
+
+; 2.3: living actors in front of the player get a hit and a magic effect registration (not a slot): the first hit
+; the player lands on one makes it watched, so the actors that are fought are the ones followed
+Function WatchAhead(Actor akPlayer)
+	int k = 0
+	While active && seen && ActorTypes && k < ActorTypes.Length
+		ObjectReference[] near = akPlayer.FindAllReferencesWithKeyword(ActorTypes[k], WatchRadius)
+		int i = 0
+		While near && i < near.Length
+			Actor a = near[i] as Actor
+			If a && a != akPlayer && !a.IsDead() && seen.Find(a) < 0 && Math.Abs(akPlayer.GetHeadingAngle(a)) < WatchAngle
+				seen[nextSeen] = a
+				nextSeen = (nextSeen + 1) % seen.Length
+				RegisterForHitEvent(a)
+				RegisterForMagicEffectApplyEvent(a)
+				ListenForFire(a)
+			EndIf
+			i += 1
+		EndWhile
+		k += 1
+	EndWhile
+EndFunction
+
+; 2.3: one registration per base-game fire look besides the general one: registrations are used up one event at a
+; time, so an orange fire landing in the same moment as another effect would otherwise go unheard
+Function ListenForFire(ObjectReference akRef)
+	int i = 0
+	While FireLooks && i < FireLooks.Length
+		RegisterForMagicEffectApplyEvent(akRef, None, FireLooks[i])
+		i += 1
+	EndWhile
 EndFunction
 
 Function Untrack(int aiSlot)
@@ -377,6 +422,10 @@ Event OnHit(ObjectReference akTarget, ObjectReference akAggressor, Form akSource
 	EndIf
 	Actor victim = akTarget as Actor
 	int slot = Slot(victim)
+	If slot < 0 && victim && akAggressor == player && !victim.IsDead()
+		Track(victim)
+		slot = Slot(victim)
+	EndIf
 	If slot < 0
 		Return
 	EndIf
@@ -399,11 +448,19 @@ Event OnMagicEffectApply(ObjectReference akTarget, ObjectReference akCaster, Mag
 	If !active
 		Return
 	EndIf
-	Line("EFFECT on " + RefName(akTarget) + ": " + FormName(akEffect) + " from " + RefName(akCaster))
+	string look = ""
+	If FireLooks && FireLooks.Find(akEffect) >= 0
+		look = " | BASE GAME ORANGE FIRE"
+	EndIf
+	Line("EFFECT on " + RefName(akTarget) + ": " + FormName(akEffect) + " from " + RefName(akCaster) + look)
 	If akTarget == Game.GetPlayer()
 		RegisterForMagicEffectApplyEvent(akTarget)
-	ElseIf Slot(akTarget as Actor) >= 0 && !(akTarget as Actor).IsDead()
+	ElseIf akTarget as Actor && !(akTarget as Actor).IsDead() && (Slot(akTarget as Actor) >= 0 || (seen && seen.Find(akTarget as Actor) >= 0))
+		; which registration this came from is not told: renew both (one already in place is not doubled)
 		RegisterForMagicEffectApplyEvent(akTarget)
+		If look != ""
+			RegisterForMagicEffectApplyEvent(akTarget, None, akEffect)
+		EndIf
 	EndIf
 EndEvent
 
@@ -479,6 +536,9 @@ Event OnTimer(int aiTimerID)
 			Track(foes[i])
 			i += 1
 		EndWhile
+	EndIf
+	If player.IsWeaponDrawn()
+		WatchAhead(player)
 	EndIf
 	; actors that died or are gone are not kept
 	int slot = 0

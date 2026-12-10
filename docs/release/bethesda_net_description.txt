@@ -1,11 +1,12 @@
-CUSTOM LEGENDARY MODIFICATIONS REMADE 2.2
+CUSTOM LEGENDARY MODIFICATIONS REMADE 2.3
 
 Over 700 legendary effects for weapons and armour. Craft them at the workbench, or hunt for them as loot.
 
-WHAT'S NEW IN 2.2
-- 52 new legendaries: Doom-Bringin', Archimedes Callin', Party Poppin', Mesmerizin', Slaggin', Lady Luck's, Adaptin', Snitchin', Stinkin', 12 kinds of Parryin' (effects on a melee hit you block) and more.
-- Fixed: jump legendaries jumped far too high; spawning legendaries dropped in loot mode; several perks did not do what their names say; "X% less damage" was nearly immunity.
-- "Show spawning legendaries" alone shows or hides the spawning legendaries.
+WHAT'S NEW IN 2.3
+- Five flame legendaries for guns: a stream of fire that reaches far. Cookin', Grillin', and Scorchin', Meltin' and Infernal, which burn green, blue and purple.
+- Gun and melee legendaries kept apart at the workbench.
+- Fixed: Radiatin' (Cryo) could leave enemies faster than normal.
+- Speed legendaries say the boost works walking and running, not sprinting.
 
 REQUIREMENTS
 Automatron, Far Harbor, Contraptions Workshop and Nuka-World.

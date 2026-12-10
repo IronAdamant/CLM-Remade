@@ -5,7 +5,7 @@ it shows that family's recipes at the workbench. Each legendary can also drop as
 how often it drops (common / uncommon / rare); **OP** legendaries also need the unique OP item for weapons or
 armour to craft.
 
-**732 legendaries in 121 families.** Tiers: common 137, uncommon 292, rare 40, OP 263.
+**737 legendaries in 121 families.** Tiers: common 137, uncommon 293, rare 40, OP 267.
 
 Left out of loot: Camouflaged (Always) (duplicate, hidden in 2.1), Camouflaged (Crouch) (duplicate, hidden in 2.1).
 
@@ -30,7 +30,7 @@ Never dropped: the 115 summoning legendaries (the "Spawn: ..." families), neithe
 | Elemental | Elemental Strikin' (uncommon); Nature's Wrath (uncommon); Achlys' Poisoning (OP); Achlys' Poisoning (Limited) (OP); Harshly Radioactive (OP); Harshly Radioactive (Limited) (OP); Prometheus' Fiery (OP); Prometheus' Fiery (Limited) (OP); Zeus' Shocking (OP); Zeus' Shocking (Limited) (OP) |
 | Energized | Energized (Blue Laser) (common); Energized (Deep Blue Laser) (common); Energized (Gauss) (common); Energized (Gold Laser) (common); Energized (Green Laser) (common); Energized (Orange Laser) (common); Energized (Pink Laser) (common); Energized (Plasma) (common); Energized (Purple Laser) (common); Energized (Red Laser) (common) |
 | Energy | Improved Plasma Infused (common); Apotheistic (OP); Overchargin' (OP); Searing (OP) |
-| Fire | Burning (common); Incendiary Striking (common); Flamin' (uncommon); Hinokagutsuchi (uncommon); Burning Hellish (OP) |
+| Fire | Burning (common); Incendiary Striking (common); Cookin' (uncommon); Flamin' (uncommon); Hinokagutsuchi (uncommon); Burning Hellish (OP); Grillin' (OP); Infernal (OP); Meltin' (OP); Scorchin' (OP) |
 | Forbidden (weapon) | Cheater's (OP); Instant Killin' (OP); Suicidal (OP); Zeus Crafted (OP); Zeus Crafted (Limited) (OP) |
 | Forcible | Forcible (uncommon); Deadlier Forcible (OP); Lethally Forcible (OP) |
 | Fury | Fury (OP); Wrathful (OP) |
@@ -46,7 +46,7 @@ Never dropped: the 115 summoning legendaries (the "Spawn: ..." families), neithe
 | Limb Breaker's | Limb Breaker's (25%) (common); Limb Breaker's (50%) (common); Limb Breaker's (75%) (uncommon); Limb Breaker's (100%) (rare) |
 | Lobbin' | Lobbin' (Cryo Grenade) (uncommon); Lobbin' (Cryo Mine) (uncommon); Lobbin' (Frag Grenade) (uncommon); Lobbin' (Frag Mine) (uncommon); Lobbin' (HalluciGen Grenade) (uncommon); Lobbin' (Molotov Cocktail) (uncommon); Lobbin' (Plasma Grenade) (uncommon); Lobbin' (Plasma Mine) (uncommon); Lobbin' (Pulse Grenade) (uncommon); Lobbin' (Pulse Mine) (uncommon); Shockingly Lobbin' (uncommon); Lobbin' (Nuke Mine) (OP) |
 | Majestically Swaggering | Majestically Swaggering (uncommon); Majestically Swaggering (Dangerously) (OP) |
-| Marksman | Highlighting (common); VATS Penetratin' (common); Vatastically Penetrating (common); High Velocity Full Titanium (uncommon); Blitzkrieg (OP); Eagle Eyed (OP); Widowmaker's Sight (OP) |
+| Marksman | Recon Highlighting (common); VATS Penetratin' (common); Vatastically Penetrating (common); High Velocity Full Titanium (uncommon); Blitzkrieg (OP); Eagle Eyed (OP); Widowmaker's Sight (OP) |
 | Mine launchin' | Sticky Bottlecap Mine launchin' (uncommon); Sticky Cryo Mine launchin' (uncommon); Sticky Frag Mine launchin' (uncommon); Sticky Plasma Mine launchin' (uncommon); Sticky Pulse Mine launchin' (uncommon); Sticky Nuke Mine launchin' (OP) |
 | Moby-Dick's | Moby-Dick's (uncommon) |
 | Multi-shot | Double Tappin' (uncommon); Carbonatin' (rare); Bird Shootin' (OP); Four Shot (OP); High Explosive (OP) |

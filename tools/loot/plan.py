@@ -28,6 +28,8 @@ MAIN = 'Custom Legendary Modifications Remade.esp'
 
 # (kind, family from editor ID) -> theme family name. Unlisted families keep their own name.
 THEMES = {
+    # --- 2.3 (tools/edits/gen_flamer_reach_23.py) ---
+    ('weapon', 'FlamerReach'): 'Fire',
     # --- 2.2 (tools/edits/gen_new_22.py) ---
     **{('weapon', k): 'Conditional damage' for k in (
         'MercyKilling', 'Kindling', 'VenomChasing', 'Frostbiting', 'BoneCollecting', 'LongShot',
@@ -187,7 +189,7 @@ TIER = {
     # weapons
     'Beginner': 'common', 'Compacted': 'common', 'Pre-Suppressed': 'common', 'Lesser Bleeding': 'common',
     'Acidic': 'common', 'Burning': 'common', 'Incendiary Striking': 'common', 'Slightly Freezing': 'common',
-    'Highlighting': 'common', 'Prototype Optimized': 'common', 'Improved Plasma Infused': 'common',
+    'Recon Highlighting': 'common', 'Prototype Optimized': 'common', 'Improved Plasma Infused': 'common',
     "Devil's Due": 'common', 'Vatastically Penetrating': 'common', "Rayden's Fury": 'common',
     'Bloody Messy': 'common', 'Crippingly Rapid': 'common', 'Devastating': 'common', 'Greater Poisoning': 'common',
     'Searing': 'rare', 'Four Shot': 'rare', "Carbonatin'": 'rare', 'High Explosive': 'rare',
@@ -201,7 +203,7 @@ TIER = {
     'Pushing (Ranged)': 'common', "Operator's Enhanced Arsenal": 'rare', "Reaper's Embrace:": 'rare',
     # armour
     'Cat Tailed': 'common', 'Waterbreathing': 'common', "Fiddlin'": 'common', "Sensin'": 'common',
-    'Aid Patch': 'common', 'Highlighting ': 'common', 'Titanium': 'common',
+    'Aid Patch': 'common', 'Highlighting': 'common', 'Titanium': 'common',
     'Ballistic Protection (Basic)': 'common', 'Ballistic Protection (Master-crafted)': 'rare',
     "Battery Regeneratin' (Slow)": 'common', "Tracker's Focused Sight": 'rare',
     "One Punch Man's": 'rare', "Tradin' Jack's": 'rare', 'Sadistic Brawlers': 'rare',

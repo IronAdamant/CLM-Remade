@@ -165,7 +165,7 @@ AURA_EFFECTS = {
     'Fire': ('CLM: Aura [Fire]', '@dtFire', '@FireHitFXS', True),
     'Shock': ('CLM: Aura [Shock]', '@dtElectrical', None, True),
     'Rads': ('CLM: Aura [Rads]', '@dtRadiationExposure', None, True),
-    'Slow': ('CLM: Aura [Cryo slow]', 'SpeedMult', '@CryoDamageFXS', True),     # an actor value: Value Modifier
+    'Slow': ('CLM: Aura [Cryo slow]', 'SpeedMult', '@CryoDamageFXS', True),     # Value Modifier; needs Recover (fix_aura_slow_23.py)
     'Heal': ('CLM: Aura [Healing]', 'Health', None, False),
 }
 

@@ -13,7 +13,7 @@ data/, written to dist/PlayStation/:
   (adding only: removing a perk needs a script);
 - legendaries that need CLM assets are left out (recipes and loot drops removed): the six new laser colours
   (Energized) and the five new Disintegratin' colours; Disintegratin' (Green) goes back to the plasma "goo" (vanilla
-  CritPlasma); the Kellogg spawn (custom face files);
+  CritPlasma); the Kellogg spawn (custom face files); the five flamer range legendaries (stretched flame models, 2.3);
 - Midas' borrows Disintegratin' (Gold)'s gold dust (CLM art): vanilla red ash instead, caps unchanged;
 - BioReactive (all) and Singularity: vanilla Fortune Finder's script instead of CLM's on-hit ones: they explode on
   killing hits only;
@@ -61,7 +61,9 @@ SCRIPTS = REPO / 'data' / 'SCRIPTS'
 COLOURS = ['Green', 'Purple', 'Gold', 'Orange', 'Pink', 'DeepBlue']
 LEFT_OUT = ([f'A1ALMOMOD_Legendary_Weapon_Energized_Laser_{c}' for c in COLOURS] +
             [f'A1ALMOMOD_Legendary_Weapon_Contact_Disintegration_Variant_{c}' for c in COLOURS if c != 'Green'] +
-            ['A1ALMOMOD_Legendary_Weapon_Custom_Spawning_Hostile_UniqueNPC_Kellog'])
+            ['A1ALMOMOD_Legendary_Weapon_Custom_Spawning_Hostile_UniqueNPC_Kellog'] +
+            [f'A1ALMOMOD_Legendary_Weapon_FlamerReach_{k}' for k in    # 2.3: stretched flame models
+             ('Cookin', 'Grillin', 'Scorchin', 'Meltin', 'Infernal')])
 DISINTEGRATIN_GREEN = 'A1ALMOMOD_Legendary_Weapon_Contact_Disintegration_Variant_Green'
 GREEN_SWAPS = {'A1ALMSPEL_CritLaserGreen': 0x00139F8C, 'A1ALMEFSH_CritLaserGreen': 0x00139F97,   # CritPlasma, CritPlasmaFXS
                'A1ALMACTI_AshPileGreen': 0x00139F8D}                                             # GooPile01
