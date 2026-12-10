@@ -8,7 +8,7 @@ CLM adds hundreds of legendary modifications you attach at a weapons or armour w
 
 ## What's new in 2.3
 
-- **Five flame legendaries** (PC and Xbox, any gun): your weapon shoots a stream of fire that reaches far - **Cookin'** (1,536 units, balanced), **Grillin'** (2,048, +25% damage), **Scorchin'** (3,072, +50%, burns **green**), **Meltin'** (4,096, +75%, burns **blue**) and **Infernal** (15,360, +100%, burns **purple**). The coloured ones are coloured all the way through: the stream, the fires it leaves, and the enemies burning.
+- **Five flame legendaries** (PC and Xbox, any gun): your weapon shoots a stream of fire that reaches far - **Cookin'** (1,536 units, balanced, burns for 2.5 damage a second), **Grillin'** (2,048, +25% damage, burns for 5 a second), **Scorchin'** (3,072, +50%, burns **green** for 10 damage a second), **Meltin'** (4,096, +75%, burns **blue** for 20 a second) and **Infernal** (15,360, +100%, burns **purple** for 40 a second). The coloured ones are coloured all the way through: the stream, the fires it leaves, and the enemies burning.
 - **Gun and melee legendaries kept apart:** a gun no longer offers melee legendaries, nor a sword ranged ones. 357 are for guns, 12 for melee, 100 for any weapon.
 - **Radiatin' (Cryo) and (Elements) fixed:** enemies leaving the aura could end up faster than normal, faster each time (thank you for the report).
 - **Speed legendaries say when they work:** walking and running, not sprinting (the game's sprint speed is fixed).

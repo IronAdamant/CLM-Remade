@@ -2,7 +2,7 @@
 
 NEW
 - Five flame legendaries for guns: your weapon shoots a stream of fire that reaches far.
-  - Cookin' (1,536 units), Grillin' (2,048, +25% damage), Scorchin' (3,072, +50%, green), Meltin' (4,096, +75%, blue), Infernal (15,360, +100%, purple).
+  - Cookin' (1,536 units, burn 2.5/s), Grillin' (2,048, +25% damage, burn 5/s), Scorchin' (3,072, +50%, green burn 10/s), Meltin' (4,096, +75%, blue burn 20/s), Infernal (15,360, +100%, purple burn 40/s).
   - The coloured ones burn in colour all the way through: the stream, the fires it leaves, enemies burning.
 
 CHANGED

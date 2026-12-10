@@ -8,11 +8,11 @@ lifetime and a stretched spray model (tools/assets/flamer_reach.py), and win ove
 in game 2026-12-10). Any weapon (owner, 2026-12-10: "other people will want them"): on a gun the shots become this
 flame stream. Guns only (not melee): tools/edits/weapon_types_23.py sets the target keywords, run it afterwards.
 
-    Cookin'     1,536  (1.5x)                         balanced
-    Grillin'    2,048  (2x)   +25% damage             OP
-    Scorchin'   3,072  (3x)   +50% damage, green      OP
-    Meltin'     4,096  (4x)   +75% damage, blue       OP
-    Infernal   15,360  (15x)  +100% damage, purple    OP
+    Cookin'     1,536  (1.5x)                orange burn 2.5/s   balanced
+    Grillin'    2,048  (2x)   +25% damage,   orange burn 5/s     OP
+    Scorchin'   3,072  (3x)   +50% damage,   green burn 10/s     OP
+    Meltin'     4,096  (4x)   +75% damage,   blue burn 20/s      OP
+    Infernal   15,360  (15x)  +100% damage,  purple burn 40/s    OP
 
 Works on the main plugin in the game's Data folder (FO4Edit must not have it open), in two steps like
 gen_new_22.py: 1. tools/edits/flamer_reach_23.txt (apply_edits), 2. raw: ma_Flamer target keyword, OP flags.
@@ -89,6 +89,15 @@ TIERS = {
     'Infernal': ('Infernal', 15360, 1.0, 'purple'),
 }
 OP = {'Grillin', 'Scorchin', 'Meltin', 'Infernal'}
+# Each tier's burn, damage over time: (damage a second, seconds). Each hit renews it (Extend Duration On Recast), so
+# it burns while the stream is on the target and for the duration after the last hit. Owner, 2026-12-10 (after
+# testing on Deathclaws and Super Mutants): the coloured tiers need a damage-over-time boost as well, not just the
+# weapon damage; then Grillin' 5 and Cookin' 2.5 "to make it stand out". Cookin' and Grillin' burn orange
+# (A1ALMMGEF_FlamerBurn_Orange, the vanilla fire shader). The vanilla FXFireHitVisuals our burns are copied from
+# applies only to targets wearing a flame lining (condition WornHasKeyword dn_HasLining_FlameResistance), so the
+# copies drop its conditions.
+BURN_DOT = {'Cookin': (2.5, 5), 'Grillin': (5, 5), 'Scorchin': (10, 5), 'Meltin': (20, 5), 'Infernal': (40, 5)}
+ORANGE = ('Cookin', 'Grillin')
 
 
 def omod(key):
@@ -103,11 +112,13 @@ def proj(key):
     return f'A1ALMPROJ_FlamerReach_{key}'
 
 
-def description(name, rng, dmg, colour):
+def description(key, name, rng, dmg, colour):
     text = (f'Your weapon shoots a stream of fire that reaches {rng:,} units, {rng / 1024:g} times a flamer\'s '
             f'(1,024)')
     text += f', and deals {dmg:.0%} more damage' if dmg else ''
-    text += f'. Burns {colour}.' if colour else '.'
+    dps, secs = BURN_DOT[key]
+    text += (f'. Burns {colour}: ' if colour else '. Sets targets on fire: ') + \
+        f'{dps:g} damage a second while the stream is on the target and for {secs} seconds after.'
     return text + ' On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)'
 
 
@@ -123,7 +134,7 @@ def edits() -> list[str]:
             f'field.remove | {p} | Model{BS}MODT',
             f'rec.copy | {OM}{TEMPLATE} | {o}',
             f'text.set | {o} | FULL | CLM: {name}',
-            f'text.set | {o} | DESC | {description(name, rng, dmg, colour)}',
+            f'text.set | {o} | DESC | {description(key, name, rng, dmg, colour)}',
             f'field.set | {o} | DATA{BS}Properties{BS}[0]{BS}Value 1 | @{p}',
             f'prop.add | {o} | MinRange | SET | {rng} | A1ALMTMP_FlamerReachRange',
             f'prop.add | {o} | MaxRange | SET | {rng} | A1ALMTMP_FlamerReachRange',
@@ -132,7 +143,8 @@ def edits() -> list[str]:
             lines.append(f'prop.add | {o} | AttackDamage | MUL+ADD | {dmg} | {DAMAGE_TEMPLATE}')
         lines += [f'rec.copy | {CO}{TEMPLATE} | {c}', f'rec.copy | {CO}{TEMPLATE}FREE | {c}FREE',
                   f'field.set | {c} | CNAM | @{o}', f'field.set | {c}FREE | CNAM | @{o}']
-    return lines + ['rec.delete | A1ALMTMP_FlamerReachRange'] + colour_edits() + burn_edits() + char_edits() + hazard_burn_edits() + highlighting_edits()
+    return (lines + ['rec.delete | A1ALMTMP_FlamerReachRange'] + colour_edits() + burn_edits() + char_edits()
+            + hazard_burn_edits() + highlighting_edits() + orange_burn_edits() + dot_edits())
 
 
 def colour_edits() -> list[str]:
@@ -156,7 +168,7 @@ def colour_edits() -> list[str]:
                 lines.append(f'prop.add | {omod(key)} | ImpactDataSet | SET | 431 | {IMPACT_TEMPLATE} | '
                              f'@A1ALMIPDS_Flamer_{colour}')
     for key, (name, rng, dmg, colour) in TIERS.items():
-        lines.append(f'text.set | {omod(key)} | DESC | {description(name, rng, dmg, colour)}')
+        lines.append(f'text.set | {omod(key)} | DESC | {description(key, name, rng, dmg, colour)}')
     return lines
 
 
@@ -197,6 +209,32 @@ def burn_edits() -> list[str]:
                 lines += [f'prop.add | {omod(key)} | Enchantments | ADD | 431 | {ENCH_TEMPLATE} | @{ench}',
                           f'prop.add | {omod(key)} | Enchantments | REM | 431 | {ENCH_TEMPLATE} | @FlamerFXEnchFireHit',
                           f'prop.add | {omod(key)} | CritEffect | SET | 431 | {CRIT_TEMPLATE} | @{spel}']
+    return lines
+
+
+def burn_ench(key, colour):
+    return f'A1ALMEnch_FlamerBurn_{colour.capitalize() if colour else key}'
+
+
+def dot_edits() -> list[str]:
+    """Every tier's burn damage over time (BURN_DOT) and the descriptions that state it. Safe to re-run."""
+    lines = []
+    for key, (name, rng, dmg, colour) in TIERS.items():
+        dps, secs = BURN_DOT[key]
+        lines += [f'field.set | {burn_ench(key, colour)} | Effects{BS}[0]{BS}EFIT{BS}Magnitude | {dps}',
+                  f'field.set | {burn_ench(key, colour)} | Effects{BS}[0]{BS}EFIT{BS}Duration | {secs}',
+                  f'text.set | {omod(key)} | DESC | {description(key, name, rng, dmg, colour)}']
+    return lines
+
+
+def orange_burn_edits() -> list[str]:
+    """Cookin' and Grillin's orange burn (see BURN_DOT). Run once (prop.add adds a property each run)."""
+    mgef = 'A1ALMMGEF_FlamerBurn_Orange'
+    lines = [f'rec.copy | FXFireHitVisuals | {mgef}']
+    for key in ORANGE:
+        ench = burn_ench(key, None)
+        lines += [f'rec.copy | FlamerFXEnchFireHit | {ench}', f'field.set | {ench} | Effects{BS}[0]{BS}EFID | @{mgef}',
+                  f'prop.add | {omod(key)} | Enchantments | ADD | 431 | {ENCH_TEMPLATE} | @{ench}']
     return lines
 
 
@@ -262,6 +300,26 @@ def impact_edits(colour: str) -> list[str]:
     lines += [f'field.set | A1ALMIPCT_Flamer_{colour} | NAM2 | @{hazard}',
               f'rec.copy | FlameThrowerImpactSet | {ipds}']
     return lines
+
+
+def strip_burn_conditions(data: Path, ack: Path) -> None:
+    """The burns copy FXFireHitVisuals, whose condition (WornHasKeyword dn_HasLining_FlameResistance) lets it apply
+    only to targets wearing a flame lining: drop the copies' conditions (see BURN_DOT). FO4Edit's field.remove
+    can't reach an MGEF's Conditions, so the CTDA subrecords go here. Safe to re-run."""
+    sys.path.insert(0, str(ack))
+    from ack.plugin import Plugin
+
+    p = Plugin.load(data / MAIN)
+    n = 0
+    for colour in [*BURN, 'Orange']:
+        r = p.by_edid(f'A1ALMMGEF_FlamerBurn_{colour}')
+        before = len(r.subrecords)
+        r.subrecords[:] = [x for x in r.subrecords if x.sig not in ('CTDA', 'CIS1', 'CIS2')]
+        if len(r.subrecords) != before:
+            n += before - len(r.subrecords)
+            r.mark_dirty()
+    p.save(data / MAIN)
+    print(f'burn conditions removed: {n}')
 
 
 def write_raw(data: Path, ack: Path) -> None:
@@ -351,6 +409,9 @@ def main():
     ap.add_argument('--raw-only', action='store_true')
     ap.add_argument('--list', action='store_true')
     ap.add_argument('--char-only', action='store_true', help='only the char shaders (safe to re-run)')
+    ap.add_argument('--orange-burn', action='store_true',
+                    help='only the orange burn of Cookin\' and Grillin\', the burns\' conditions removed, then --dot-only; run it once')
+    ap.add_argument('--dot-only', action='store_true', help='only the burns\' damage over time and the descriptions (safe to re-run)')
     ap.add_argument('--hazard-only', action='store_true', help='only the burning-patch spells (safe to re-run)')
     ap.add_argument('--burning-only', action='store_true',
                     help='only the burning records and properties, and the Highlighting rename; run it once')
@@ -360,14 +421,16 @@ def main():
     ack, data = Path(a.ack), Path(a.game) / 'Data'
     path = HERE / 'flamer_reach_23.txt'
     lines = (colour_edits() if a.colours_only else burn_edits() + highlighting_edits() if a.burning_only
-             else hazard_burn_edits() if a.hazard_only else char_edits() if a.char_only else edits())
+             else orange_burn_edits() + dot_edits() if a.orange_burn else dot_edits() if a.dot_only else hazard_burn_edits() if a.hazard_only else char_edits() if a.char_only else edits())
     path.write_text('\n'.join(lines) + '\n', encoding='utf8')
     print(f'{len(lines)} edits')
     if a.list:
         return
     if not a.raw_only:
         apply(ack, path)
-    if not a.colours_only and not a.list:
+    if not a.list and not a.colours_only and not a.hazard_only and not a.char_only:
+        strip_burn_conditions(data, ack)
+    if not (a.colours_only or a.dot_only or a.orange_burn) and not a.list:
         write_raw(data, ack)
 
 

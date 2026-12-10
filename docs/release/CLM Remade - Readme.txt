@@ -7,9 +7,10 @@ Everything is set up in game, at any chemistry station (or with the configuratio
 
 WHAT'S NEW IN 2.3
 - Five flame legendaries (PC and Xbox, any gun): your weapon shoots a stream of fire that reaches far. Cookin'
-  (1,536 units, balanced), Grillin' (2,048, +25% damage), Scorchin' (3,072, +50%, burns green), Meltin' (4,096,
-  +75%, burns blue), Infernal (15,360, +100%, burns purple). The coloured ones are coloured all the way through:
-  the stream, the fires it leaves, and the enemies burning.
+  (1,536 units, balanced, burns for 2.5 damage a second), Grillin' (2,048, +25% damage, burns for 5 a second),
+  Scorchin' (3,072, +50%, burns green for 10 a second), Meltin' (4,096, +75%, burns blue for 20 a second),
+  Infernal (15,360, +100%, burns purple for 40 a second). The coloured ones are coloured all the way through: the stream, the fires it leaves, and the enemies
+  burning.
 - Gun and melee legendaries kept apart: 357 are for guns only, 12 for melee only, 100 for any weapon.
 - Fixed: Radiatin' (Cryo) and (Elements) could leave enemies faster than normal, faster each time.
 - Speed legendaries now say the boost works when walking or running, not when sprinting.

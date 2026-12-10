@@ -5613,28 +5613,34 @@ OverrideProjectile SET A1ALMPROJ_Variant_Type_Firework_Variant_PeonyYellow [PROJ
 ```
 
 ### CLM: Cookin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin`
-> Your weapon shoots a stream of fire that reaches 1,536 units, 1.5 times a flamer's (1,024). On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+> Your weapon shoots a stream of fire that reaches 1,536 units, 1.5 times a flamer's (1,024). Sets targets on fire: 2.5 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
 ```
 MinRange SET 1536.000000 / 0.000000
 MaxRange SET 1536.000000 / 0.000000
+Enchantments ADD A1ALMEnch_FlamerBurn_Cookin [ENCH:084AD3A4] / 431
+  ENCH A1ALMEnch_FlamerBurn_Cookin (, )
+    A1ALMMGEF_FlamerBurn_Orange: Value Modifier Health, magnitude 2.500000, duration 5 (Fire and Forget, Touch)
 OverrideProjectile SET A1ALMPROJ_FlamerReach_Cookin [PROJ:084AD337] / 431
   PROJ type Flame, speed 1000.000000, gravity 0.300000
     explosion BloodBugSpitRedExplosion (vanilla)
 ```
 
 ### CLM: Grillin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin`
-> Your weapon shoots a stream of fire that reaches 2,048 units, 2 times a flamer's (1,024), and deals 25% more damage. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+> Your weapon shoots a stream of fire that reaches 2,048 units, 2 times a flamer's (1,024), and deals 25% more damage. Sets targets on fire: 5 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
 ```
 MinRange SET 2048.000000 / 0.000000
 MaxRange SET 2048.000000 / 0.000000
 AttackDamage MUL+ADD 0.250000 / 0.000000
+Enchantments ADD A1ALMEnch_FlamerBurn_Grillin [ENCH:084AD3A5] / 431
+  ENCH A1ALMEnch_FlamerBurn_Grillin (, )
+    A1ALMMGEF_FlamerBurn_Orange: Value Modifier Health, magnitude 5.000000, duration 5 (Fire and Forget, Touch)
 OverrideProjectile SET A1ALMPROJ_FlamerReach_Grillin [PROJ:084AD33B] / 431
   PROJ type Flame, speed 1000.000000, gravity 0.300000
     explosion BloodBugSpitRedExplosion (vanilla)
 ```
 
 ### CLM: Infernal  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal`
-> Your weapon shoots a stream of fire that reaches 15,360 units, 15 times a flamer's (1,024), and deals 100% more damage. Burns purple. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+> Your weapon shoots a stream of fire that reaches 15,360 units, 15 times a flamer's (1,024), and deals 100% more damage. Burns purple: 40 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
 ```
 MinRange SET 15360.000000 / 0.000000
 MaxRange SET 15360.000000 / 0.000000
@@ -5643,7 +5649,7 @@ ImpactDataSet SET A1ALMIPDS_Flamer_Purple [IPDS:084AD378] / 431
 CritEffect SET A1ALMSPEL_FlamerImmolate_Purple [SPEL:084AD396] / 431
 Enchantments ADD A1ALMEnch_FlamerBurn_Purple [ENCH:084AD38F] / 431
   ENCH A1ALMEnch_FlamerBurn_Purple (, )
-    A1ALMMGEF_FlamerBurn_Purple: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+    A1ALMMGEF_FlamerBurn_Purple: Value Modifier Health, magnitude 40.000000, duration 5 (Fire and Forget, Touch)
       script A1ALMMGEF_FlamerBurnColourScript
 Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
 OverrideProjectile SET A1ALMPROJ_FlamerReach_Infernal [PROJ:084AD347] / 431
@@ -5652,7 +5658,7 @@ OverrideProjectile SET A1ALMPROJ_FlamerReach_Infernal [PROJ:084AD347] / 431
 ```
 
 ### CLM: Meltin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin`
-> Your weapon shoots a stream of fire that reaches 4,096 units, 4 times a flamer's (1,024), and deals 75% more damage. Burns blue. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+> Your weapon shoots a stream of fire that reaches 4,096 units, 4 times a flamer's (1,024), and deals 75% more damage. Burns blue: 20 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
 ```
 MinRange SET 4096.000000 / 0.000000
 MaxRange SET 4096.000000 / 0.000000
@@ -5661,7 +5667,7 @@ ImpactDataSet SET A1ALMIPDS_Flamer_Blue [IPDS:084AD370] / 431
 CritEffect SET A1ALMSPEL_FlamerImmolate_Blue [SPEL:084AD38C] / 431
 Enchantments ADD A1ALMEnch_FlamerBurn_Blue [ENCH:084AD385] / 431
   ENCH A1ALMEnch_FlamerBurn_Blue (, )
-    A1ALMMGEF_FlamerBurn_Blue: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+    A1ALMMGEF_FlamerBurn_Blue: Value Modifier Health, magnitude 20.000000, duration 5 (Fire and Forget, Touch)
       script A1ALMMGEF_FlamerBurnColourScript
 Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
 OverrideProjectile SET A1ALMPROJ_FlamerReach_Meltin [PROJ:084AD343] / 431
@@ -5670,7 +5676,7 @@ OverrideProjectile SET A1ALMPROJ_FlamerReach_Meltin [PROJ:084AD343] / 431
 ```
 
 ### CLM: Scorchin'  `A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin`
-> Your weapon shoots a stream of fire that reaches 3,072 units, 3 times a flamer's (1,024), and deals 50% more damage. Burns green. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+> Your weapon shoots a stream of fire that reaches 3,072 units, 3 times a flamer's (1,024), and deals 50% more damage. Burns green: 10 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
 ```
 MinRange SET 3072.000000 / 0.000000
 MaxRange SET 3072.000000 / 0.000000
@@ -5679,7 +5685,7 @@ ImpactDataSet SET A1ALMIPDS_Flamer_Green [IPDS:084AD368] / 431
 CritEffect SET A1ALMSPEL_FlamerImmolate_Green [SPEL:084AD382] / 431
 Enchantments ADD A1ALMEnch_FlamerBurn_Green [ENCH:084AD37B] / 431
   ENCH A1ALMEnch_FlamerBurn_Green (, )
-    A1ALMMGEF_FlamerBurn_Green: Value Modifier Health, magnitude 3.000000, duration 3 (Fire and Forget, Touch)
+    A1ALMMGEF_FlamerBurn_Green: Value Modifier Health, magnitude 10.000000, duration 5 (Fire and Forget, Touch)
       script A1ALMMGEF_FlamerBurnColourScript
 Enchantments REM FlamerFXEnchFireHit [ENCH:0023A168] / 431
 OverrideProjectile SET A1ALMPROJ_FlamerReach_Scorchin [PROJ:084AD33F] / 431

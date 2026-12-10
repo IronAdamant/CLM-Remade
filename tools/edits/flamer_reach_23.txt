@@ -1,6 +1,26 @@
-rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Green
-field.set | A1ALMEFSH_FlamerChar_Green | NAM8 | Effects\Gradients\CLM\CritCharGradGreen.dds
-rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Blue
-field.set | A1ALMEFSH_FlamerChar_Blue | NAM8 | Effects\Gradients\CLM\CritCharGradBlue.dds
-rec.copy | CritFireCharFXS | A1ALMEFSH_FlamerChar_Purple
-field.set | A1ALMEFSH_FlamerChar_Purple | NAM8 | Effects\Gradients\CLM\CritCharGradPurple.dds
+rec.copy | FXFireHitVisuals | A1ALMMGEF_FlamerBurn_Orange
+field.remove | A1ALMMGEF_FlamerBurn_Orange | Conditions
+rec.copy | FlamerFXEnchFireHit | A1ALMEnch_FlamerBurn_Cookin
+field.set | A1ALMEnch_FlamerBurn_Cookin | Effects\[0]\EFID | @A1ALMMGEF_FlamerBurn_Orange
+prop.add | A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin | Enchantments | ADD | 431 | A1ALMOMOD_Legendary_Weapon_Burning | @A1ALMEnch_FlamerBurn_Cookin
+rec.copy | FlamerFXEnchFireHit | A1ALMEnch_FlamerBurn_Grillin
+field.set | A1ALMEnch_FlamerBurn_Grillin | Effects\[0]\EFID | @A1ALMMGEF_FlamerBurn_Orange
+prop.add | A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin | Enchantments | ADD | 431 | A1ALMOMOD_Legendary_Weapon_Burning | @A1ALMEnch_FlamerBurn_Grillin
+field.remove | A1ALMMGEF_FlamerBurn_Green | Conditions
+field.remove | A1ALMMGEF_FlamerBurn_Blue | Conditions
+field.remove | A1ALMMGEF_FlamerBurn_Purple | Conditions
+field.set | A1ALMEnch_FlamerBurn_Cookin | Effects\[0]\EFIT\Magnitude | 2.5
+field.set | A1ALMEnch_FlamerBurn_Cookin | Effects\[0]\EFIT\Duration | 5
+text.set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Cookin | DESC | Your weapon shoots a stream of fire that reaches 1,536 units, 1.5 times a flamer's (1,024). Sets targets on fire: 2.5 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+field.set | A1ALMEnch_FlamerBurn_Grillin | Effects\[0]\EFIT\Magnitude | 5
+field.set | A1ALMEnch_FlamerBurn_Grillin | Effects\[0]\EFIT\Duration | 5
+text.set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Grillin | DESC | Your weapon shoots a stream of fire that reaches 2,048 units, 2 times a flamer's (1,024), and deals 25% more damage. Sets targets on fire: 5 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+field.set | A1ALMEnch_FlamerBurn_Green | Effects\[0]\EFIT\Magnitude | 10
+field.set | A1ALMEnch_FlamerBurn_Green | Effects\[0]\EFIT\Duration | 5
+text.set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Scorchin | DESC | Your weapon shoots a stream of fire that reaches 3,072 units, 3 times a flamer's (1,024), and deals 50% more damage. Burns green: 10 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+field.set | A1ALMEnch_FlamerBurn_Blue | Effects\[0]\EFIT\Magnitude | 20
+field.set | A1ALMEnch_FlamerBurn_Blue | Effects\[0]\EFIT\Duration | 5
+text.set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Meltin | DESC | Your weapon shoots a stream of fire that reaches 4,096 units, 4 times a flamer's (1,024), and deals 75% more damage. Burns blue: 20 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)
+field.set | A1ALMEnch_FlamerBurn_Purple | Effects\[0]\EFIT\Magnitude | 40
+field.set | A1ALMEnch_FlamerBurn_Purple | Effects\[0]\EFIT\Duration | 5
+text.set | A1ALMOMOD_Legendary_Weapon_FlamerReach_Infernal | DESC | Your weapon shoots a stream of fire that reaches 15,360 units, 15 times a flamer's (1,024), and deals 100% more damage. Burns purple: 40 damage a second while the stream is on the target and for 5 seconds after. On a flamer it overrides the nozzle and barrel range. (PC and Xbox.)

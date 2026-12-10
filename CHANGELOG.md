@@ -8,11 +8,12 @@ a fix for Radiatin' (Cryo) speeding enemies up.
 ### New
 - **Five flame legendaries** (any gun, not melee; PC/Xbox): your weapon shoots a stream of fire that reaches far.
   On a flamer they replace the nozzle and barrel range (a flamer reaches 1,024 units).
-  - **Cookin'** (balanced): 1,536 units.
-  - **Grillin'** (OP): 2,048 units, +25% damage.
-  - **Scorchin'** (OP): 3,072 units, +50% damage, burns **green**.
-  - **Meltin'** (OP): 4,096 units, +75% damage, burns **blue**.
-  - **Infernal** (OP): 15,360 units, +100% damage, burns **purple**.
+  - **Cookin'** (balanced): 1,536 units, sets targets on fire for 2.5 damage a second.
+  - **Grillin'** (OP): 2,048 units, +25% damage, sets targets on fire for 5 damage a second.
+  - **Scorchin'** (OP): 3,072 units, +50% damage, burns **green** for 10 damage a second.
+  - **Meltin'** (OP): 4,096 units, +75% damage, burns **blue** for 20 damage a second.
+  - **Infernal** (OP): 15,360 units, +100% damage, burns **purple** for 40 damage a second.
+  - The burn lasts while the stream is on the target and 5 seconds after.
   - The coloured ones are coloured all the way through: the stream and its glow, the impact flash, the fires left on
     the ground and their sparks, enemies burning (the flames on them, a critical hit's immolation, its char and
     death sparks). The Flamer's own orange burn can't be taken off the weapon; the coloured burn switches it off.
